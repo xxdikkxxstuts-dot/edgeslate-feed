@@ -1,185 +1,185 @@
 {
   "schemaVersion": 2,
-  "slateDate": "2026-12-28",
-  "generatedAt": "2026-12-27T22:10:40Z",
-  "title": "Monday Deep-Edge Slate",
+  "slateDate": "2026-12-29",
+  "generatedAt": "2026-12-29T07:01:40Z",
+  "title": "Tuesday Deep-Edge Slate",
   "methodologyVersion": "EdgeModel v2.0",
   "matchups": [
     {
-      "id": "por-mar-scb-20261228",
+      "id": "epl-hul-lee-20261229",
       "sport": "football",
-      "league": "Primeira Liga",
-      "leagueBadge": "POR",
-      "kickoff": "2026-12-28T18:00:00Z",
-      "venue": "Estádio do Marítimo, Funchal",
+      "league": "Premier League",
+      "leagueBadge": "EPL",
+      "kickoff": "2026-12-29T19:30:00Z",
+      "venue": "MKM Stadium, Hull",
       "homeTeam": {
-        "name": "Marítimo",
-        "shortName": "MAR",
-        "formIndex": 34
+        "name": "Hull City",
+        "shortName": "HUL",
+        "formIndex": 55
       },
       "awayTeam": {
-        "name": "SC Braga",
-        "shortName": "SCB",
+        "name": "Leeds United",
+        "shortName": "LEE",
+        "formIndex": 60
+      },
+      "projectedWinner": "away",
+      "edgeConfidence": 55,
+      "edgeIndex": 1.94,
+      "greenTeam": {
+        "name": "Leeds United",
+        "strengths": [
+          "Captain Ethan Ampadu returns from suspension to anchor midfield",
+          "Near-full squad: only Brenden Aaronson and Mateo Joseph confirmed out",
+          "Hull's makeshift back line has no recognised fit full-back"
+        ],
+        "weaknesses": [
+          "Coming off a 2-0 defeat at Aston Villa",
+          "Anton Stach (rib) and Gabriel Gudmundsson (adductor) face late fitness checks",
+          "Road trip into a first-ever top-flight Yorkshire meeting with a hostile home crowd"
+        ]
+      },
+      "redTeam": {
+        "name": "Hull City",
+        "strengths": [
+          "Strong home form, including a 2-0 win over Tottenham this month",
+          "Took a 1-1 draw off Liverpool on Saturday",
+          "Sit two points ahead of Leeds in the top half"
+        ],
+        "weaknesses": [
+          "Around 11 players unavailable through injury and suspension",
+          "No recognised fit full-back: Coyle, Targett and Giles injured, Norton-Cuffy suspended",
+          "Top scorer Oli McBurnie (7 goals in 14) sidelined with a thigh/quad problem"
+        ]
+      },
+      "summary": "Kick-off: 29 December, 20:30 CET. Hull have been one of the season's surprise packages, but an absentee list of around 11 players, including every recognised full-back and top scorer Oli McBurnie, tilts this Yorkshire meeting toward a near-complete Leeds side with Ampadu back.",
+      "evaluation": {
+        "modelScore": 60,
+        "marketImpliedProb": 51,
+        "modelProjectedProb": 55,
+        "valueDelta": "+4%",
+        "stakesTier": "High",
+        "stakesNote": "Two places and two points apart in the Premier League top half, in the first-ever top-flight Hull v Leeds Yorkshire meeting.",
+        "conditionNote": "Hull are without Gourna-Douath and Norton-Cuffy (both suspended) plus Morita, McBurnie, Matazo, Iroegbunam, Coyle, Targett and Stroud, with Mendy and Giles doubtful; Leeds miss only Aaronson and Joseph, with Stach and Gudmundsson late calls.",
+        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+        "riskFlags": [
+          "Draw probability is high in a tight top-half meeting",
+          "Leeds lost 2-0 at Villa last time out",
+          "Hull's home crowd and derby intensity could offset the absences"
+        ],
+        "logicVerdict": "The consensus barely separates the sides, but Hull's depleted defence, with no fit specialist full-back and no McBurnie up front, is a structural weakness that Leeds' near-full XI is built to exploit.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 78,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Hull have around 11 absentees including every recognised full-back; Leeds miss only two long-term players."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 55,
+            "weight": 25,
+            "advantage": "even",
+            "detail": "Hull's home results are strong, but their makeshift flanks are a clear target for a near-full Leeds XI."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 50,
+            "weight": 20,
+            "advantage": "even",
+            "detail": "Both sides are chasing top-half status in a high-intensity Yorkshire meeting."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 50,
+            "weight": 15,
+            "advantage": "even",
+            "detail": "No verified off-field or personal disruptions reported for either side."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 62,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Model 55% vs 51% consensus baseline once Hull's absences are weighted."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nba-lal-hou-20261229",
+      "sport": "basketball",
+      "league": "NBA",
+      "leagueBadge": "NBA",
+      "kickoff": "2026-12-30T03:30:00Z",
+      "venue": "Crypto.com Arena, Los Angeles",
+      "homeTeam": {
+        "name": "Los Angeles Lakers",
+        "shortName": "LAL",
+        "formIndex": 58
+      },
+      "awayTeam": {
+        "name": "Houston Rockets",
+        "shortName": "HOU",
         "formIndex": 74
       },
       "projectedWinner": "away",
-      "edgeConfidence": 58,
-      "edgeIndex": 1.73,
+      "edgeConfidence": 60,
+      "edgeIndex": 1.72,
       "greenTeam": {
-        "name": "SC Braga",
+        "name": "Houston Rockets",
         "strengths": [
-          "Ricardo Horta has five goal contributions in his last three matches, including a late winner against Académico Viseu",
-          "Can climb into the Europa League qualification spots with three points in Funchal",
-          "Clear attacking edge through Horta, Pau Víctor, Gabriel Silva, and Fran Navarro against a relegation-zone defense"
+          "+9.2 point differential over their last five games",
+          "Won the first meeting 110-105 on November 30",
+          "Healthier rotation than a Lakers side managing Luka Doncic's quad"
         ],
         "weaknesses": [
-          "Missing key spine players: Sikou Niakaté, Gustaf Lagerbielke, Jonas Wind, Adrian Barišić, and Tommy Marqués are sidelined",
-          "Manager Franclim Carvalho publicly described Braga's away league record as painful and demanded an immediate response",
-          "Long island trip to Madeira against a host side showing improved resilience"
+          "Inconsistent: home loss to a depleted Oklahoma City side",
+          "Road game against the West's second seed",
+          "Only one day of rest"
         ]
       },
       "redTeam": {
-        "name": "Marítimo",
+        "name": "Los Angeles Lakers",
         "strengths": [
-          "Improved competitiveness since coach João Pereira arrived three weeks ago, losing only once in that span",
-          "Rodrigo Andrade returns to contention after serving a suspension against Estrela da Amadora",
-          "Home urgency in Funchal while fighting to climb out of the relegation zone"
+          "24-8 record, second in the West",
+          "Austin Reaves coming off a 40-point game",
+          "Beat Memphis 110-98 to snap a two-game skid"
         ],
         "weaknesses": [
-          "Winless in 12 consecutive Primeira Liga matches and sitting in the relegation zone",
-          "Long-term absentee Jesús Santiago Pérez (knee) is out, with Ibrahim Alani and Raphael Guzzo major fitness doubts",
-          "Persistent defensive vulnerability that has kept them near the foot of the table"
+          "Luka Doncic (right quad) missed the last two games and is only questionable",
+          "-4.6 point differential over the last five games",
+          "Heavy recent home defeats to Denver and Philadelphia"
         ]
       },
-      "summary": "Kick-off: 28 December, 19:00 CET. Braga retain a narrow multi-factor edge in Funchal behind Ricardo Horta's scoring form and Marítimo's 12-match league winless drought, but defensive absences and Braga's poor road record make this a cautious play rather than a runaway mismatch.",
+      "summary": "Tip-off: 30 December, 04:30 CET. Houston carry the stronger recent efficiency profile into a West top-three clash, while the Lakers' outcome hinges on whether Luka Doncic returns from a quad injury that has kept him out of two games.",
       "evaluation": {
         "modelScore": 59,
         "marketImpliedProb": 56,
-        "modelProjectedProb": 58,
-        "valueDelta": "+2%",
+        "modelProjectedProb": 60,
+        "valueDelta": "+4%",
         "stakesTier": "High",
-        "stakesNote": "Braga can move into the Europa League qualification spots with a win, while penultimate-placed Marítimo urgently need home points in their Primeira Liga relegation battle.",
-        "conditionNote": "Braga are missing Sikou Niakaté, Gustaf Lagerbielke, Adrian Barišić, Tommy Marqués, and Jonas Wind on a flight to Madeira; Marítimo miss Jesús Santiago Pérez with Alani and Guzzo doubtful, while Rodrigo Andrade returns from suspension.",
+        "stakesNote": "Second-place Lakers vs third-place Rockets, a game and a half apart in the West, in a playoff-rematch atmosphere.",
+        "conditionNote": "Luka Doncic (right quad, injured Dec 23) missed two games and was upgraded to questionable; both teams are on one day of rest.",
         "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
         "riskFlags": [
-          "Braga missing key defensive spine players (Niakaté, Lagerbielke, Barišić) plus striker Jonas Wind on a Madeira trip",
-          "Coach Franclim Carvalho warned about Braga's poor away record against a Marítimo side that has lost just once since appointing João Pereira"
+          "Doncic returning at full capacity would erase most of the edge",
+          "Houston's inconsistency after a home loss to a short-handed Thunder side"
         ],
-        "logicVerdict": "Braga's superior final-third quality and Marítimo's 12-game league winless run keep the visitors slightly ahead, though Braga's depleted backline and road struggles cap the edge at +2% over consensus.",
+        "logicVerdict": "Houston's +9.2 recent differential against the Lakers' -4.6 and Doncic's uncertain status make the visitors the structurally stronger side, beyond what the consensus baseline credits.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 52,
-            "weight": 25,
-            "advantage": "even",
-            "detail": "Braga's five injury absences down the spine and flight to Madeira offset Marítimo's fitness doubts for Alani and Guzzo."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 72,
+            "score": 64,
             "weight": 25,
             "advantage": "green",
-            "detail": "Braga's attack (led by Horta's 5 goal contributions in 3 games) faces a Marítimo side winless in 12 straight Primeira Liga outings."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 60,
-            "weight": 20,
-            "advantage": "green",
-            "detail": "European qualification pressure keeps Braga fully engaged against a desperate relegation-zone opponent."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 50,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "No verified off-field or personal disruptions reported for either side; Marítimo's recent coaching change has stabilized the dressing room."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 54,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "Model projects 58% win probability for Braga against a 56% consensus baseline (+2% modest value)."
-          }
-        ]
-      }
-    },
-    {
-      "id": "nba-tor-nop-20261228",
-      "sport": "basketball",
-      "league": "NBA",
-      "leagueBadge": "NBA",
-      "kickoff": "2026-12-29T00:30:00Z",
-      "venue": "Scotiabank Arena, Toronto",
-      "homeTeam": {
-        "name": "Toronto Raptors",
-        "shortName": "TOR",
-        "formIndex": 44
-      },
-      "awayTeam": {
-        "name": "New Orleans Pelicans",
-        "shortName": "NOP",
-        "formIndex": 22
-      },
-      "projectedWinner": "home",
-      "edgeConfidence": 57,
-      "edgeIndex": 1.53,
-      "greenTeam": {
-        "name": "Toronto Raptors",
-        "strengths": [
-          "Superior season scoring differential (-1.4 vs -6.2) and home-court comfort at Scotiabank Arena (7-8 home vs NOP 4-10 road)",
-          "Rank second in the Eastern Conference in offensive rebounding (13.2 per game, led by Jakob Poeltl)",
-          "Face a Pelicans defense conceding 118.5 points and 13.7 made three-pointers per game"
-        ],
-        "weaknesses": [
-          "Severely depleted per official Dec 27 NBA injury report: Scottie Barnes (right knee), Kawhi Leonard (left knee), and Trayce Jackson-Davis (left ankle) are all ruled out",
-          "Wing shooter Jamison Battle is listed questionable with a left ankle sprain",
-          "Enter on a three-game losing streak (4-6 in last 10, averaging 106.2 PPG on 42.6% shooting)"
-        ]
-      },
-      "redTeam": {
-        "name": "New Orleans Pelicans",
-        "strengths": [
-          "Zero main-rotation players on the official Dec 28 NBA injury report (only four G League/Two-Way players out)",
-          "Zion Williamson (22.7 PPG, 5.5 RPG) is cleared and active after returning from a Dec 23 personal-reasons absence",
-          "Both teams are rested after having Sunday, Dec 27 off"
-        ],
-        "weaknesses": [
-          "Sitting 8-25 (13th in the West) on a seven-game losing streak and 1-9 across their last 10 outings",
-          "Poor 4-10 road record and 4-11 mark in games decided by 10 or more points",
-          "Defensive lapses producing a -6.2 average scoring differential"
-        ]
-      },
-      "summary": "Tip-off: 29 December, 01:30 CET. Anti-trap alert: while New Orleans's seven-game skid leaves Toronto slightly favored at home, official injury reports rule out Scottie Barnes, Kawhi Leonard, and Trayce Jackson-Davis against a healthy Pelicans rotation led by Zion Williamson. Consensus overprices Toronto here.",
-      "evaluation": {
-        "modelScore": 51,
-        "marketImpliedProb": 63,
-        "modelProjectedProb": 57,
-        "valueDelta": "-6%",
-        "stakesTier": "Moderate",
-        "stakesNote": "Both clubs sit outside the play-in bracket (12th East at 12-19 vs 13th West at 8-25), though Toronto have a cleaner path to stay in the Eastern play-in chase at home while New Orleans try to end a seven-game skid.",
-        "conditionNote": "Both sides are rested (neither played Dec 27), but Toronto are heavily shorthanded with Scottie Barnes (knee), Kawhi Leonard (knee), and Trayce Jackson-Davis (ankle) ruled out and Jamison Battle questionable; New Orleans have zero main-rotation injuries.",
-        "offFieldNote": "Verified public reporting notes Zion Williamson missed New Orleans's Dec 23 game against Oklahoma City for personal reasons, though he is back on the active roster and off the injury report for Monday. No verified off-field disruptions reported for Toronto.",
-        "riskFlags": [
-          "ANTI-TRAP FLAG: Consensus prices Toronto at 63% despite Barnes, Leonard, and Jackson-Davis all being officially ruled out",
-          "New Orleans bring a completely healthy main rotation with Zion Williamson (22.7 PPG) cleared to play",
-          "Toronto have lost three straight (4-6 in last 10) and list Jamison Battle questionable"
-        ],
-        "logicVerdict": "New Orleans's 1-9 slide and 4-10 road record keep Toronto marginally projected to win at home, but Toronto's severe injury absences create a -6% negative value gap against consensus—this is the slate's primary caution spot.",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 36,
-            "weight": 25,
-            "advantage": "red",
-            "detail": "Raptors are missing Barnes, Leonard, and Jackson-Davis (Battle questionable) while the Pelicans have zero main-rotation injuries."
+            "detail": "Doncic has missed two games with a quad injury and is only questionable; Houston have no major absences reported."
           },
           {
             "key": "form_tactics",
@@ -187,230 +187,339 @@
             "score": 66,
             "weight": 25,
             "advantage": "green",
-            "detail": "Pelicans are 8-25 on a 7-game losing streak (1-9 last 10, -6.2 diff), giving Toronto's rebounding edge and home floor an advantage."
+            "detail": "Houston +9.2 vs Lakers -4.6 point differential over the last five, plus a 110-105 win in the first meeting."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 52,
+            "weight": 20,
+            "advantage": "even",
+            "detail": "High-leverage seeding game for both sides, so no motivation gap."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 50,
+            "weight": 15,
+            "advantage": "even",
+            "detail": "No verified off-field or personal disruptions reported for either side."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 60,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Model 60% vs 56% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "epl-eve-mci-20261229",
+      "sport": "football",
+      "league": "Premier League",
+      "leagueBadge": "EPL",
+      "kickoff": "2026-12-29T20:15:00Z",
+      "venue": "Hill Dickinson Stadium, Liverpool",
+      "homeTeam": {
+        "name": "Everton",
+        "shortName": "EVE",
+        "formIndex": 30
+      },
+      "awayTeam": {
+        "name": "Manchester City",
+        "shortName": "MCI",
+        "formIndex": 76
+      },
+      "projectedWinner": "away",
+      "edgeConfidence": 60,
+      "edgeIndex": 1.67,
+      "greenTeam": {
+        "name": "Manchester City",
+        "strengths": [
+          "Three straight wins across all competitions",
+          "Only Mateo Kovacic unavailable",
+          "Deep bench (Foden, Cherki, Ndiaye, Nunes) to absorb rotation"
+        ],
+        "weaknesses": [
+          "Maresca confirmed rotation for a second game in three days",
+          "Goalkeeper Donnarumma's form is under scrutiny after another error",
+          "Inconsistent away form this season"
+        ]
+      },
+      "redTeam": {
+        "name": "Everton",
+        "strengths": [
+          "James Garner back from a one-match suspension",
+          "Short absentee list",
+          "Moyes demanding a response at home"
+        ],
+        "weaknesses": [
+          "Seven Premier League games without a win",
+          "Conceded twice in each of their last five matches",
+          "Jack Grealish ineligible against his parent club and Christian Norgaard (Achilles) out"
+        ]
+      },
+      "summary": "Kick-off: 29 December, 21:15 CET. Everton's seven-game league winless run and leaky defence meet a City side on a three-game winning streak, but Maresca's openly signalled rotation keeps this a disciplined edge rather than a runaway projection.",
+      "evaluation": {
+        "modelScore": 57,
+        "marketImpliedProb": 59,
+        "modelProjectedProb": 60,
+        "valueDelta": "+1%",
+        "stakesTier": "Moderate",
+        "stakesNote": "City look to extend a three-game winning run; Everton sit five points above the drop zone under crowd pressure after being booed in a 2-0 loss to Sunderland.",
+        "conditionNote": "Second game in three days for both sides; City miss only Kovacic but will rotate; Everton lose Grealish (ineligible) and Norgaard (Achilles) and regain Garner.",
+        "offFieldNote": "No verified personal disruptions; Everton supporters booed the team during the Boxing Day loss, and Ait-Nouri is linked with a January move from City.",
+        "riskFlags": [
+          "Maresca has publicly signalled lineup rotation",
+          "Donnarumma's recent errors in goal",
+          "Everton's home reaction after crowd frustration"
+        ],
+        "logicVerdict": "Everton's defensive leak (two conceded in each of the last five) and missing creativity without Grealish outweigh City's rotation risk, leaving a slim edge over consensus.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 54,
+            "weight": 25,
+            "advantage": "even",
+            "detail": "City are near full strength but rotating on a two-day turnaround; Everton lose Grealish and Norgaard."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 70,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "City on a three-win run vs an Everton side winless in seven and conceding twice in each of their last five."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
             "score": 54,
             "weight": 20,
-            "advantage": "green",
-            "detail": "Low-tier conference standings for both teams, with slightly stronger home urgency for 12-19 Toronto."
+            "advantage": "even",
+            "detail": "Everton are under home pressure to end a seven-game winless run, while City's openly signalled rotation slightly dilutes their intensity."
           },
           {
             "key": "off_field",
             "label": "Off-Field & Personal",
-            "score": 54,
+            "score": 52,
             "weight": 15,
-            "advantage": "green",
-            "detail": "Zion Williamson missed Dec 23 for verified personal reasons before returning to the active lineup; no verified off-field issues for Toronto."
+            "advantage": "even",
+            "detail": "Everton crowd unrest is a verified mood factor; no personal absences reported for either side."
           },
           {
             "key": "market_edge",
             "label": "Model vs Consensus",
-            "score": 42,
+            "score": 52,
             "weight": 15,
-            "advantage": "red",
-            "detail": "Model projects 57% for Toronto versus a 63% consensus baseline (-6% value delta), flagging an overpriced favorite."
+            "advantage": "even",
+            "detail": "Model 60% vs 59% consensus baseline; rotation keeps the gap narrow."
           }
         ]
       }
     },
     {
-      "id": "nba-phx-gsw-20261228",
+      "id": "nba-atl-chi-20261229",
       "sport": "basketball",
       "league": "NBA",
       "leagueBadge": "NBA",
-      "kickoff": "2026-12-29T02:00:00Z",
-      "venue": "Footprint Center, Phoenix",
+      "kickoff": "2026-12-30T00:00:00Z",
+      "venue": "State Farm Arena, Atlanta",
       "homeTeam": {
-        "name": "Phoenix Suns",
-        "shortName": "PHX",
-        "formIndex": 62
+        "name": "Atlanta Hawks",
+        "shortName": "ATL",
+        "formIndex": 56
       },
       "awayTeam": {
-        "name": "Golden State Warriors",
-        "shortName": "GSW",
-        "formIndex": 38
+        "name": "Chicago Bulls",
+        "shortName": "CHI",
+        "formIndex": 42
+      },
+      "projectedWinner": "home",
+      "edgeConfidence": 65,
+      "edgeIndex": 1.5,
+      "greenTeam": {
+        "name": "Atlanta Hawks",
+        "strengths": [
+          "18-13, fifth in the East, at home",
+          "Dyson Daniels' two-way impact (8.4 rebounds, 2.9 steals)",
+          "Nickeil Alexander-Walker averaging 20.1 points"
+        ],
+        "weaknesses": [
+          "Jalen Johnson (ankle) is out",
+          "Lost the last two, including 132-96 at San Antonio",
+          "CJ McCollum (calf) day-to-day"
+        ]
+      },
+      "redTeam": {
+        "name": "Chicago Bulls",
+        "strengths": [
+          "Josh Giddey's 8.9 assists per game",
+          "Buddy Hield shooting 46% from three",
+          "Beat Miami 143-110 last week"
+        ],
+        "weaknesses": [
+          "Patrick Williams (hamstring) and leading rebounder Jalen Smith (calf) out",
+          "Nic Claxton (foot) day-to-day",
+          "First leg of a back-to-back, with Boston next night"
+        ]
+      },
+      "summary": "Tip-off: 30 December, 01:00 CET. Both sides are banged up, but Chicago's frontcourt is hit harder and they play the first night of a back-to-back, keeping Atlanta's home edge intact despite Jalen Johnson's absence.",
+      "evaluation": {
+        "modelScore": 55,
+        "marketImpliedProb": 64,
+        "modelProjectedProb": 65,
+        "valueDelta": "+1%",
+        "stakesTier": "Moderate",
+        "stakesNote": "Fifth-place Atlanta vs tenth-place Chicago in an East play-in-zone battle; the Bulls face Boston the following night.",
+        "conditionNote": "Atlanta: Jalen Johnson, Mouhamed Gueye, Asa Newell, Aaron Wiggins out, McCollum day-to-day. Chicago: Patrick Williams and Jalen Smith out, Claxton day-to-day, on the front end of a back-to-back.",
+        "offFieldNote": "Atlanta's Corey Kispert is listed day-to-day for personal reasons; no other verified off-field disruptions.",
+        "riskFlags": [
+          "Jalen Johnson's absence trims Atlanta's ceiling",
+          "Atlanta lost their last two, including a 36-point defeat in San Antonio"
+        ],
+        "logicVerdict": "Chicago's missing frontcourt bodies and back-to-back load management are a bigger structural hit than Atlanta's own absences, which keeps the hosts marginally above consensus.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 58,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Bulls lose their top rebounder and Williams and start a back-to-back; Hawks are without Jalen Johnson."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 56,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Hawks 18-13 with an 8-7 home record vs a 13-18 Bulls side that has lost three of five."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 56,
+            "weight": 20,
+            "advantage": "green",
+            "detail": "Bulls may manage minutes with Boston up next; Hawks need to stop a two-game slide."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 48,
+            "weight": 15,
+            "advantage": "even",
+            "detail": "Kispert is day-to-day for verified personal reasons on Atlanta's side."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 52,
+            "weight": 15,
+            "advantage": "even",
+            "detail": "Model 65% vs 64% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nba-ind-lac-20261229",
+      "sport": "basketball",
+      "league": "NBA",
+      "leagueBadge": "NBA",
+      "kickoff": "2026-12-30T00:00:00Z",
+      "venue": "Gainbridge Fieldhouse, Indianapolis",
+      "homeTeam": {
+        "name": "Indiana Pacers",
+        "shortName": "IND",
+        "formIndex": 64
+      },
+      "awayTeam": {
+        "name": "LA Clippers",
+        "shortName": "LAC",
+        "formIndex": 15
       },
       "projectedWinner": "home",
       "edgeConfidence": 74,
-      "edgeIndex": 1.4,
+      "edgeIndex": 1.37,
       "greenTeam": {
-        "name": "Phoenix Suns",
+        "name": "Indiana Pacers",
         "strengths": [
-          "Major rest advantage at Footprint Center while Golden State arrive on the second night of a travel back-to-back",
-          "Healthier overall rotation facing a Warriors roster missing four key contributors",
-          "Direct Pacific Division and Western play-in seeding leverage with both clubs tied at 15-16"
+          "8-4 in December with the league's best three-point percentage (.420) this month",
+          "Third in offensive rating (120.1) in December",
+          "Start of a four-game homestand; beat the Clippers 132-124 on Dec 20"
         ],
         "weaknesses": [
-          "Wing defender Dillon Brooks (left knee) and center Mark Williams (left shoulder) remain out, with Koa Peat day-to-day",
-          "Enter on a two-game skid (5-5 in last 10) and dropped the Nov 2 meeting to Golden State 116-113"
+          "Tyrese Haliburton (leg) out",
+          "Pascal Siakam day-to-day for personal reasons",
+          "Heavy loss in Denver on the second night of a back-to-back"
         ]
       },
       "redTeam": {
-        "name": "Golden State Warriors",
+        "name": "LA Clippers",
         "strengths": [
-          "Stephen Curry has committed to playing through his right elbow issue and remains a high-ceiling perimeter threat",
-          "Won the previous head-to-head matchup against Phoenix 116-113 on Nov 2"
+          "Brandon Ingram adds 16.1 points per game",
+          "Brook Lopez shooting 43.9% from three",
+          "Beat Golden State last week"
         ],
         "weaknesses": [
-          "Playing the second night of a travel back-to-back after hosting Minnesota on Sunday night Dec 27",
-          "Heavily depleted injury sheet: Jimmy Butler (knee), Kristaps Porziņģis (illness), Moses Moody (knee), and De'Anthony Melton (knee) are out",
-          "Lost three straight and six of their last seven games, with Curry managing a sore right elbow"
+          "6-25 overall and 1-10 in their last 11",
+          "Bradley Beal (knee) out; Darius Garland (ankle) questionable",
+          "Four-game road losing streak"
         ]
       },
-      "summary": "Tip-off: 29 December, 03:00 CET. This is the slate's strongest value edge: rested Phoenix host a Golden State squad flying in on the second night of a back-to-back without Butler, Porziņģis, Moody, and Melton while Curry plays through an elbow injury.",
+      "summary": "Tip-off: 30 December, 01:00 CET. Indiana come home in their best offensive stretch of the season to face a Clippers side that has won once in 11 games and may again be without Darius Garland.",
       "evaluation": {
-        "modelScore": 71,
-        "marketImpliedProb": 68,
-        "modelProjectedProb": 74,
-        "valueDelta": "+6%",
-        "stakesTier": "High",
-        "stakesNote": "Direct Pacific Division and Western Conference play-in battle with Golden State (10th) and Phoenix (11th) deadlocked at 15-16; Phoenix also seek to avenge a 116-113 Nov 2 loss.",
-        "conditionNote": "Massive Suns edge: Phoenix are rested (off Dec 27; Dillon Brooks and Mark Williams out, Koa Peat day-to-day), whereas Golden State play Sunday night vs Minnesota before flying to Phoenix without Jimmy Butler, Kristaps Porziņģis, Moses Moody, and De'Anthony Melton, plus Stephen Curry managing a right elbow injury.",
-        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
-        "riskFlags": [
-          "Stephen Curry is playing through his right elbow issue and can still swing a game with high-variance shooting",
-          "Phoenix remain without wing stopper Dillon Brooks (left knee) and center Mark Williams (left shoulder)"
-        ],
-        "logicVerdict": "Even with Dillon Brooks sidelined, the combination of Golden State's four rotation absences, a cross-state back-to-back, and a banged-up Curry pushes Phoenix's projected win rate to 74% (+6% above consensus).",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 84,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Rested Suns host a Warriors team on a travel back-to-back missing Butler, Porziņģis, Moody, and Melton with Curry nursing a sore elbow."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 66,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Warriors have dropped three straight and six of their last seven, while Phoenix (5-5 last 10) hold home-court edge."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 74,
-            "weight": 20,
-            "advantage": "green",
-            "detail": "Both clubs sit tied at 15-16 on the Western play-in cutline, elevating divisional tiebreaker urgency for Phoenix at home."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 50,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "No verified off-field or personal disruptions reported for either side."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 76,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "Model projects 74% for Phoenix versus a 68% consensus baseline (+6% strongest positive value delta on the slate)."
-          }
-        ]
-      }
-    },
-    {
-      "id": "egy-ahl-itt-20261228",
-      "sport": "football",
-      "league": "Egyptian Premier League",
-      "leagueBadge": "EGY",
-      "kickoff": "2026-12-28T18:00:00Z",
-      "venue": "Al Salam Stadium, Cairo",
-      "homeTeam": {
-        "name": "Al Ahly",
-        "shortName": "AHL",
-        "formIndex": 79
-      },
-      "awayTeam": {
-        "name": "Al Ittihad Alexandria",
-        "shortName": "ITT",
-        "formIndex": 62
-      },
-      "projectedWinner": "home",
-      "edgeConfidence": 71,
-      "edgeIndex": 1.36,
-      "greenTeam": {
-        "name": "Al Ahly",
-        "strengths": [
-          "Second in the table on 27 points (8W-3D-1L, +11 GD) with superior squad depth and Cairo home control",
-          "Imam Ashour returns to the matchday squad alongside Zizo, Afsha, and Achraf Bencharki",
-          "Urgent title-chase response spot after drawing 2-2 with Ceramica Cleopatra"
-        ],
-        "weaknesses": [
-          "Defender Yasser Ibrahim (three-match ban) and midfielder Omar El Sayed (yellow cards) are suspended, while Mohamed Hany is out injured",
-          "Striker Monsef Bekrar remains excluded from the squad by coaching decision",
-          "Recent squad rotation and selection friction around omitted starters"
-        ]
-      },
-      "redTeam": {
-        "name": "Al Ittihad Alexandria",
-        "strengths": [
-          "Strong fourth-place campaign (22 points from 12 matches) arriving off a 2-0 victory over ZED FC",
-          "Disciplined compact setup capable of testing a reshuffled Al Ahly backline"
-        ],
-        "weaknesses": [
-          "Lead striker Hossam Hassan is suspended after collecting a third yellow card against ZED FC",
-          "Mido Mostafa (torn ankle ligaments, 4-6 weeks) and Ahmed El Sayed (adductor) are ruled out injured",
-          "Historically difficult away assignment against Al Ahly in Cairo"
-        ]
-      },
-      "summary": "Kick-off: 28 December, 19:00 CET. Al Ahly remain clear favorites in Cairo as Al Ittihad arrive without suspended top striker Hossam Hassan and two injured regulars. However, Ahly's own defensive suspensions (Yasser Ibrahim, Mohamed Hany) keep the value margin slim.",
-      "evaluation": {
-        "modelScore": 65,
+        "modelScore": 63,
         "marketImpliedProb": 70,
-        "modelProjectedProb": 71,
-        "valueDelta": "+1%",
-        "stakesTier": "Critical",
-        "stakesNote": "Al Ahly sit second (27 points from 12 games) chasing leaders Pyramids FC (37 points) and cannot afford consecutive dropped points after a 2-2 draw with Ceramica Cleopatra.",
-        "conditionNote": "Both sides have notable absences: Al Ahly miss suspended Yasser Ibrahim (3-match ban), Omar El Sayed (yellow cards), and injured Mohamed Hany (with Imam Ashour returning), while Al Ittihad lose suspended striker Hossam Hassan plus injured Mido Mostafa (ankle) and Ahmed El Sayed (adductor).",
-        "offFieldNote": "Verified squad-selection friction at Al Ahly: Imam Ashour was omitted from the previous match against Ceramica Cleopatra before returning to the Dec 27 squad, while striker Monsef Bekrar remains excluded by coaching decision. No verified off-field issues reported for Al Ittihad.",
+        "modelProjectedProb": 74,
+        "valueDelta": "+4%",
+        "stakesTier": "Moderate",
+        "stakesNote": "Ninth-place Pacers need wins to climb the East; the Clippers are 14th in the West with little left to chase.",
+        "conditionNote": "Pacers expect Aaron Nesmith and Johnny Furphy back, Haliburton remains out; Clippers miss Beal and Jordan Miller, with Garland, Isaiah Jackson and Baba Miller day-to-day.",
+        "offFieldNote": "Pacers forward Pascal Siakam has missed time for verified personal reasons and is day-to-day; no disruptions reported for the Clippers.",
         "riskFlags": [
-          "Al Ahly's backline is reshuffled without Yasser Ibrahim (suspended) and Mohamed Hany (injured)",
-          "Fourth-placed Al Ittihad (22 pts) arrive off a 2-0 win over ZED FC and can frustrate Cairo hosts if they defend deep"
+          "Siakam's availability is uncertain",
+          "Garland's return would lift the Clippers' creation"
         ],
-        "logicVerdict": "Losing suspended spearhead Hossam Hassan severely limits Al Ittihad's threat in Cairo, allowing Al Ahly's superior attacking depth and title urgency to edge a 71% win projection despite Ahly's own defensive bans.",
+        "logicVerdict": "Indiana's December offence against a Clippers side in free fall is a large structural gap, and the returns of Nesmith and Furphy offset the Siakam uncertainty.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 60,
+            "score": 62,
             "weight": 25,
             "advantage": "green",
-            "detail": "Both clubs miss three regulars, but Al Ittihad's loss of top striker Hossam Hassan hurts more against Al Ahly's deeper roster."
+            "detail": "Nesmith and Furphy return for Indiana; the Clippers miss Beal and may lack Garland again."
           },
           {
             "key": "form_tactics",
             "label": "Form & Tactics",
-            "score": 74,
+            "score": 76,
             "weight": 25,
             "advantage": "green",
-            "detail": "Al Ahly hold 27 points (8W-3D-1L, +11 GD) and home territorial control against fourth-placed Al Ittihad."
+            "detail": "Pacers lead the league in December three-point shooting; Clippers 1-10 in their last 11."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
-            "score": 78,
+            "score": 62,
             "weight": 20,
             "advantage": "green",
-            "detail": "Critical title-chase pressure for Al Ahly to rebound immediately from their 2-2 draw with Ceramica Cleopatra."
+            "detail": "Indiana chasing the play-in on home soil vs a Clippers side out of contention."
           },
           {
             "key": "off_field",
             "label": "Off-Field & Personal",
-            "score": 46,
+            "score": 44,
             "weight": 15,
             "advantage": "red",
-            "detail": "Coaching-decision omission of Monsef Bekrar and Imam Ashour's prior-match exclusion reflect mild selection friction at Al Ahly."
+            "detail": "Siakam's verified personal absence is a live concern for Indiana."
           },
           {
             "key": "market_edge",
@@ -418,215 +527,665 @@
             "score": 60,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model projects 71% for Al Ahly versus a 70% consensus baseline (+1% slight edge)."
-          }
-        ]
-      }
-    },
-    {
-      "id": "nba-bos-cle-20261228",
-      "sport": "basketball",
-      "league": "NBA",
-      "leagueBadge": "NBA",
-      "kickoff": "2026-12-29T01:00:00Z",
-      "venue": "TD Garden, Boston",
-      "homeTeam": {
-        "name": "Boston Celtics",
-        "shortName": "BOS",
-        "formIndex": 96
-      },
-      "awayTeam": {
-        "name": "Cleveland Cavaliers",
-        "shortName": "CLE",
-        "formIndex": 58
-      },
-      "projectedWinner": "home",
-      "edgeConfidence": 85,
-      "edgeIndex": 1.18,
-      "greenTeam": {
-        "name": "Boston Celtics",
-        "strengths": [
-          "Top seed in the Eastern Conference (23-8, 13-2 at TD Garden) riding an 11-game winning streak",
-          "Elite defense allowing just 103.9 PPG with a +10.3 average scoring margin and 45.4 rebounds per game",
-          "Fully rested (off Sunday Dec 27) with a virtually clean injury report (only reserve Amari Williams day-to-day)"
-        ],
-        "weaknesses": [
-          "Short consensus price leaves minimal margin for complacency against a hot Cleveland offense"
-        ]
-      },
-      "redTeam": {
-        "name": "Cleveland Cavaliers",
-        "strengths": [
-          "Arrive on a three-game win streak, scoring 107+ points in five straight games behind Donovan Mitchell (25.0 PPG) and James Harden (6.7 APG)",
-          "Shoot 47% from the field as a team"
-        ],
-        "weaknesses": [
-          "Playing the second night of a travel back-to-back after hosting Washington on Sunday night Dec 27",
-          "Poor 5-9 road record and leaky defense conceding 116.8 PPG (12.9 more than Boston)",
-          "Jaylon Tyson (right ankle) and Nae'Qwan Tomlin (low back) remain out"
-        ]
-      },
-      "summary": "Tip-off: 29 December, 02:00 CET. Boston rate as the highest-scoring multi-factor anchor on the slate: rested, virtually 100% healthy, 13-2 at TD Garden on an 11-game win streak, and facing a 5-9 road Cleveland team flying in on a back-to-back.",
-      "evaluation": {
-        "modelScore": 80,
-        "marketImpliedProb": 81,
-        "modelProjectedProb": 85,
-        "valueDelta": "+4%",
-        "stakesTier": "High",
-        "stakesNote": "Nationally televised Eastern Conference showdown (first meeting of the season) with Boston protecting their #1 East seed and TD Garden fortress.",
-        "conditionNote": "Decisive Boston advantage: Celtics are rested (off Dec 27) with only reserve Amari Williams (dental) on the injury list, while Cleveland play Washington on Sunday night Dec 27 before flying to Boston without Jaylon Tyson (ankle) and Nae'Qwan Tomlin (back).",
-        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
-        "riskFlags": [
-          "Cleveland's offense is hot (107+ points in five straight) with Donovan Mitchell and James Harden creating shots"
-        ],
-        "logicVerdict": "Boston's 11-game streak, 103.9 PPG defense, clean injury sheet, and Cleveland's travel back-to-back converge to push our model to 85% (+4% above an already steep 81% consensus).",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 92,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Rested, virtually healthy Celtics host a Cavaliers team on the second night of a travel back-to-back missing Tyson and Tomlin."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 90,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Boston are 23-8 (13-2 home, W11, +10.3 diff) allowing 12.9 fewer PPG than Cleveland (14-17, 5-9 road)."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 72,
-            "weight": 20,
-            "advantage": "green",
-            "detail": "Marquee national-TV Eastern Conference clash with Boston defending top-seed separation at TD Garden."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 50,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "No verified off-field or personal disruptions reported for either side."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 82,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "Model projects 85% for Boston versus an 81% consensus baseline (+4% strong anchor value)."
-          }
-        ]
-      }
-    },
-    {
-      "id": "por-fcp-nac-20261228",
-      "sport": "football",
-      "league": "Primeira Liga",
-      "leagueBadge": "POR",
-      "kickoff": "2026-12-28T20:45:00Z",
-      "venue": "Estádio do Dragão, Porto",
-      "homeTeam": {
-        "name": "FC Porto",
-        "shortName": "FCP",
-        "formIndex": 92
-      },
-      "awayTeam": {
-        "name": "Nacional",
-        "shortName": "NAC",
-        "formIndex": 58
-      },
-      "projectedWinner": "home",
-      "edgeConfidence": 87,
-      "edgeIndex": 1.12,
-      "greenTeam": {
-        "name": "FC Porto",
-        "strengths": [
-          "Unbeaten Primeira Liga leaders (14W-1D-0L, 43 points; 38 scored, 12 conceded) with the division's best home defensive record",
-          "Striker Samu enters red-hot with five goals in his last three matches",
-          "Maximum title-race incentive to widen the gap ahead of Tuesday's Benfica vs Sporting Lisbon derby"
-        ],
-        "weaknesses": [
-          "Conceded seven goals across their last three league outings (including a 4-3 win at Famalicão)",
-          "Striker Santiago Giménez confirmed out by coach Francesco Farioli (ankle, fifth straight missed match), with Vasco Sousa day-to-day"
-        ]
-      },
-      "redTeam": {
-        "name": "Nacional",
-        "strengths": [
-          "Won three of their last five matches to climb to 11th place",
-          "Midfielder Filipe Soares returned to the matchday squad last time out"
-        ],
-        "weaknesses": [
-          "Scored just 15 goals while conceding 25 in 15 Primeira Liga matches",
-          "Center-back Léo Santos (knee) and defender Ulisses remain sidelined",
-          "Lost the last three head-to-head meetings against Porto"
-        ]
-      },
-      "summary": "Kick-off: 28 December, 21:45 CET. Unbeaten leaders FC Porto hold a commanding home profile at Estádio do Dragão with maximum title-race leverage ahead of Tuesday's Lisbon derby. Even without Santiago Giménez, Samu's scoring form and Nacional's defensive absences support a high-confidence home projection.",
-      "evaluation": {
-        "modelScore": 75,
-        "marketImpliedProb": 85,
-        "modelProjectedProb": 87,
-        "valueDelta": "+2%",
-        "stakesTier": "Critical",
-        "stakesNote": "Porto (43 pts) lead Benfica by 3 points and Sporting CP by 10 ahead of Tuesday's Lisbon derby between their closest title rivals, ensuring full intensity and zero rotation.",
-        "conditionNote": "Coach Francesco Farioli confirmed Santiago Giménez remains out (ankle, targeting Taça da Liga return) and Vasco Sousa is day-to-day, while Samu leads an otherwise strong XI; Nacional miss center-back Léo Santos (knee) and Ulisses.",
-        "offFieldNote": "Minor January transfer-window chatter around Porto's forwards (addressed lightly by Farioli in his Dec 27 presser), with no verified personal, disciplinary, or locker-room disruptions for either side.",
-        "riskFlags": [
-          "Porto conceded seven goals in their last three league matches, prompting Farioli to publicly emphasize restoring defensive habits",
-          "Santiago Giménez's continued absence keeps heavy finishing responsibility on Samu"
-        ],
-        "logicVerdict": "Porto's unbeaten home record, title-race leverage ahead of the Lisbon derby, and Samu's five goals in three games outweigh their recent away defensive lapses for an 87% projection.",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 74,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Giménez is out for Porto, but Samu leads a deep home XI against a Nacional side missing key center-back Léo Santos."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 88,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Unbeaten leaders (14W-1D, 38 GF / 12 GA) own the league's best home defense and three straight wins over Nacional."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 84,
-            "weight": 20,
-            "advantage": "green",
-            "detail": "Critical chance to apply title pressure before Benfica and Sporting CP face each other on Tuesday."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 52,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "No verified personal or dressing-room disruptions for either side beyond routine January transfer-window questions."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 68,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "Model projects 87% for Porto versus an 85% consensus baseline (+2% clean anchor confirmation)."
+            "detail": "Model 74% vs 70% consensus baseline."
           }
         ]
       }
     }
   ],
-  "history": []
+  "history": [
+    {
+      "slateDate": "2026-12-28",
+      "title": "Monday Deep-Edge Slate",
+      "generatedAt": "2026-12-27T22:10:40Z",
+      "matchups": [
+        {
+          "id": "por-mar-scb-20261228",
+          "sport": "football",
+          "league": "Primeira Liga",
+          "leagueBadge": "POR",
+          "kickoff": "2026-12-28T18:00:00Z",
+          "venue": "Estádio do Marítimo, Funchal",
+          "homeTeam": {
+            "name": "Marítimo",
+            "shortName": "MAR",
+            "formIndex": 34
+          },
+          "awayTeam": {
+            "name": "SC Braga",
+            "shortName": "SCB",
+            "formIndex": 74
+          },
+          "projectedWinner": "away",
+          "edgeConfidence": 58,
+          "edgeIndex": 1.73,
+          "greenTeam": {
+            "name": "SC Braga",
+            "strengths": [
+              "Ricardo Horta has five goal contributions in his last three matches, including a late winner against Académico Viseu",
+              "Can climb into the Europa League qualification spots with three points in Funchal",
+              "Clear attacking edge through Horta, Pau Víctor, Gabriel Silva, and Fran Navarro against a relegation-zone defense"
+            ],
+            "weaknesses": [
+              "Missing key spine players: Sikou Niakaté, Gustaf Lagerbielke, Jonas Wind, Adrian Barišić, and Tommy Marqués are sidelined",
+              "Manager Franclim Carvalho publicly described Braga's away league record as painful and demanded an immediate response",
+              "Long island trip to Madeira against a host side showing improved resilience"
+            ]
+          },
+          "redTeam": {
+            "name": "Marítimo",
+            "strengths": [
+              "Improved competitiveness since coach João Pereira arrived three weeks ago, losing only once in that span",
+              "Rodrigo Andrade returns to contention after serving a suspension against Estrela da Amadora",
+              "Home urgency in Funchal while fighting to climb out of the relegation zone"
+            ],
+            "weaknesses": [
+              "Winless in 12 consecutive Primeira Liga matches and sitting in the relegation zone",
+              "Long-term absentee Jesús Santiago Pérez (knee) is out, with Ibrahim Alani and Raphael Guzzo major fitness doubts",
+              "Persistent defensive vulnerability that has kept them near the foot of the table"
+            ]
+          },
+          "summary": "Kick-off: 28 December, 19:00 CET. Braga retain a narrow multi-factor edge in Funchal behind Ricardo Horta's scoring form and Marítimo's 12-match league winless drought, but defensive absences and Braga's poor road record make this a cautious play rather than a runaway mismatch.",
+          "evaluation": {
+            "modelScore": 59,
+            "marketImpliedProb": 56,
+            "modelProjectedProb": 58,
+            "valueDelta": "+2%",
+            "stakesTier": "High",
+            "stakesNote": "Braga can move into the Europa League qualification spots with a win, while penultimate-placed Marítimo urgently need home points in their Primeira Liga relegation battle.",
+            "conditionNote": "Braga are missing Sikou Niakaté, Gustaf Lagerbielke, Adrian Barišić, Tommy Marqués, and Jonas Wind on a flight to Madeira; Marítimo miss Jesús Santiago Pérez with Alani and Guzzo doubtful, while Rodrigo Andrade returns from suspension.",
+            "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+            "riskFlags": [
+              "Braga missing key defensive spine players (Niakaté, Lagerbielke, Barišić) plus striker Jonas Wind on a Madeira trip",
+              "Coach Franclim Carvalho warned about Braga's poor away record against a Marítimo side that has lost just once since appointing João Pereira"
+            ],
+            "logicVerdict": "Braga's superior final-third quality and Marítimo's 12-game league winless run keep the visitors slightly ahead, though Braga's depleted backline and road struggles cap the edge at +2% over consensus.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 52,
+                "weight": 25,
+                "advantage": "even",
+                "detail": "Braga's five injury absences down the spine and flight to Madeira offset Marítimo's fitness doubts for Alani and Guzzo."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 72,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Braga's attack (led by Horta's 5 goal contributions in 3 games) faces a Marítimo side winless in 12 straight Primeira Liga outings."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 60,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "European qualification pressure keeps Braga fully engaged against a desperate relegation-zone opponent."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 50,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "No verified off-field or personal disruptions reported for either side; Marítimo's recent coaching change has stabilized the dressing room."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 54,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 58% win probability for Braga against a 56% consensus baseline (+2% modest value)."
+              }
+            ]
+          },
+          "actualWinner": "away",
+          "homeScore": 0,
+          "awayScore": 2,
+          "outcome": "hit"
+        },
+        {
+          "id": "nba-tor-nop-20261228",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2026-12-29T00:30:00Z",
+          "venue": "Scotiabank Arena, Toronto",
+          "homeTeam": {
+            "name": "Toronto Raptors",
+            "shortName": "TOR",
+            "formIndex": 44
+          },
+          "awayTeam": {
+            "name": "New Orleans Pelicans",
+            "shortName": "NOP",
+            "formIndex": 22
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 57,
+          "edgeIndex": 1.53,
+          "greenTeam": {
+            "name": "Toronto Raptors",
+            "strengths": [
+              "Superior season scoring differential (-1.4 vs -6.2) and home-court comfort at Scotiabank Arena (7-8 home vs NOP 4-10 road)",
+              "Rank second in the Eastern Conference in offensive rebounding (13.2 per game, led by Jakob Poeltl)",
+              "Face a Pelicans defense conceding 118.5 points and 13.7 made three-pointers per game"
+            ],
+            "weaknesses": [
+              "Severely depleted per official Dec 27 NBA injury report: Scottie Barnes (right knee), Kawhi Leonard (left knee), and Trayce Jackson-Davis (left ankle) are all ruled out",
+              "Wing shooter Jamison Battle is listed questionable with a left ankle sprain",
+              "Enter on a three-game losing streak (4-6 in last 10, averaging 106.2 PPG on 42.6% shooting)"
+            ]
+          },
+          "redTeam": {
+            "name": "New Orleans Pelicans",
+            "strengths": [
+              "Zero main-rotation players on the official Dec 28 NBA injury report (only four G League/Two-Way players out)",
+              "Zion Williamson (22.7 PPG, 5.5 RPG) is cleared and active after returning from a Dec 23 personal-reasons absence",
+              "Both teams are rested after having Sunday, Dec 27 off"
+            ],
+            "weaknesses": [
+              "Sitting 8-25 (13th in the West) on a seven-game losing streak and 1-9 across their last 10 outings",
+              "Poor 4-10 road record and 4-11 mark in games decided by 10 or more points",
+              "Defensive lapses producing a -6.2 average scoring differential"
+            ]
+          },
+          "summary": "Tip-off: 29 December, 01:30 CET. Anti-trap alert: while New Orleans's seven-game skid leaves Toronto slightly favored at home, official injury reports rule out Scottie Barnes, Kawhi Leonard, and Trayce Jackson-Davis against a healthy Pelicans rotation led by Zion Williamson. Consensus overprices Toronto here.",
+          "evaluation": {
+            "modelScore": 51,
+            "marketImpliedProb": 63,
+            "modelProjectedProb": 57,
+            "valueDelta": "-6%",
+            "stakesTier": "Moderate",
+            "stakesNote": "Both clubs sit outside the play-in bracket (12th East at 12-19 vs 13th West at 8-25), though Toronto have a cleaner path to stay in the Eastern play-in chase at home while New Orleans try to end a seven-game skid.",
+            "conditionNote": "Both sides are rested (neither played Dec 27), but Toronto are heavily shorthanded with Scottie Barnes (knee), Kawhi Leonard (knee), and Trayce Jackson-Davis (ankle) ruled out and Jamison Battle questionable; New Orleans have zero main-rotation injuries.",
+            "offFieldNote": "Verified public reporting notes Zion Williamson missed New Orleans's Dec 23 game against Oklahoma City for personal reasons, though he is back on the active roster and off the injury report for Monday. No verified off-field disruptions reported for Toronto.",
+            "riskFlags": [
+              "ANTI-TRAP FLAG: Consensus prices Toronto at 63% despite Barnes, Leonard, and Jackson-Davis all being officially ruled out",
+              "New Orleans bring a completely healthy main rotation with Zion Williamson (22.7 PPG) cleared to play",
+              "Toronto have lost three straight (4-6 in last 10) and list Jamison Battle questionable"
+            ],
+            "logicVerdict": "New Orleans's 1-9 slide and 4-10 road record keep Toronto marginally projected to win at home, but Toronto's severe injury absences create a -6% negative value gap against consensus—this is the slate's primary caution spot.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 36,
+                "weight": 25,
+                "advantage": "red",
+                "detail": "Raptors are missing Barnes, Leonard, and Jackson-Davis (Battle questionable) while the Pelicans have zero main-rotation injuries."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 66,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Pelicans are 8-25 on a 7-game losing streak (1-9 last 10, -6.2 diff), giving Toronto's rebounding edge and home floor an advantage."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 54,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Low-tier conference standings for both teams, with slightly stronger home urgency for 12-19 Toronto."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 54,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Zion Williamson missed Dec 23 for verified personal reasons before returning to the active lineup; no verified off-field issues for Toronto."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 42,
+                "weight": 15,
+                "advantage": "red",
+                "detail": "Model projects 57% for Toronto versus a 63% consensus baseline (-6% value delta), flagging an overpriced favorite."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 108,
+          "awayScore": 95,
+          "outcome": "hit"
+        },
+        {
+          "id": "nba-phx-gsw-20261228",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2026-12-29T02:00:00Z",
+          "venue": "Footprint Center, Phoenix",
+          "homeTeam": {
+            "name": "Phoenix Suns",
+            "shortName": "PHX",
+            "formIndex": 62
+          },
+          "awayTeam": {
+            "name": "Golden State Warriors",
+            "shortName": "GSW",
+            "formIndex": 38
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 74,
+          "edgeIndex": 1.4,
+          "greenTeam": {
+            "name": "Phoenix Suns",
+            "strengths": [
+              "Major rest advantage at Footprint Center while Golden State arrive on the second night of a travel back-to-back",
+              "Healthier overall rotation facing a Warriors roster missing four key contributors",
+              "Direct Pacific Division and Western play-in seeding leverage with both clubs tied at 15-16"
+            ],
+            "weaknesses": [
+              "Wing defender Dillon Brooks (left knee) and center Mark Williams (left shoulder) remain out, with Koa Peat day-to-day",
+              "Enter on a two-game skid (5-5 in last 10) and dropped the Nov 2 meeting to Golden State 116-113"
+            ]
+          },
+          "redTeam": {
+            "name": "Golden State Warriors",
+            "strengths": [
+              "Stephen Curry has committed to playing through his right elbow issue and remains a high-ceiling perimeter threat",
+              "Won the previous head-to-head matchup against Phoenix 116-113 on Nov 2"
+            ],
+            "weaknesses": [
+              "Playing the second night of a travel back-to-back after hosting Minnesota on Sunday night Dec 27",
+              "Heavily depleted injury sheet: Jimmy Butler (knee), Kristaps Porziņģis (illness), Moses Moody (knee), and De'Anthony Melton (knee) are out",
+              "Lost three straight and six of their last seven games, with Curry managing a sore right elbow"
+            ]
+          },
+          "summary": "Tip-off: 29 December, 03:00 CET. This is the slate's strongest value edge: rested Phoenix host a Golden State squad flying in on the second night of a back-to-back without Butler, Porziņģis, Moody, and Melton while Curry plays through an elbow injury.",
+          "evaluation": {
+            "modelScore": 71,
+            "marketImpliedProb": 68,
+            "modelProjectedProb": 74,
+            "valueDelta": "+6%",
+            "stakesTier": "High",
+            "stakesNote": "Direct Pacific Division and Western Conference play-in battle with Golden State (10th) and Phoenix (11th) deadlocked at 15-16; Phoenix also seek to avenge a 116-113 Nov 2 loss.",
+            "conditionNote": "Massive Suns edge: Phoenix are rested (off Dec 27; Dillon Brooks and Mark Williams out, Koa Peat day-to-day), whereas Golden State play Sunday night vs Minnesota before flying to Phoenix without Jimmy Butler, Kristaps Porziņģis, Moses Moody, and De'Anthony Melton, plus Stephen Curry managing a right elbow injury.",
+            "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+            "riskFlags": [
+              "Stephen Curry is playing through his right elbow issue and can still swing a game with high-variance shooting",
+              "Phoenix remain without wing stopper Dillon Brooks (left knee) and center Mark Williams (left shoulder)"
+            ],
+            "logicVerdict": "Even with Dillon Brooks sidelined, the combination of Golden State's four rotation absences, a cross-state back-to-back, and a banged-up Curry pushes Phoenix's projected win rate to 74% (+6% above consensus).",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 84,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Rested Suns host a Warriors team on a travel back-to-back missing Butler, Porziņģis, Moody, and Melton with Curry nursing a sore elbow."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 66,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Warriors have dropped three straight and six of their last seven, while Phoenix (5-5 last 10) hold home-court edge."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 74,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Both clubs sit tied at 15-16 on the Western play-in cutline, elevating divisional tiebreaker urgency for Phoenix at home."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 50,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "No verified off-field or personal disruptions reported for either side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 76,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 74% for Phoenix versus a 68% consensus baseline (+6% strongest positive value delta on the slate)."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 110,
+          "awayScore": 107,
+          "outcome": "hit"
+        },
+        {
+          "id": "egy-ahl-itt-20261228",
+          "sport": "football",
+          "league": "Egyptian Premier League",
+          "leagueBadge": "EGY",
+          "kickoff": "2026-12-28T18:00:00Z",
+          "venue": "Al Salam Stadium, Cairo",
+          "homeTeam": {
+            "name": "Al Ahly",
+            "shortName": "AHL",
+            "formIndex": 79
+          },
+          "awayTeam": {
+            "name": "Al Ittihad Alexandria",
+            "shortName": "ITT",
+            "formIndex": 62
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 71,
+          "edgeIndex": 1.36,
+          "greenTeam": {
+            "name": "Al Ahly",
+            "strengths": [
+              "Second in the table on 27 points (8W-3D-1L, +11 GD) with superior squad depth and Cairo home control",
+              "Imam Ashour returns to the matchday squad alongside Zizo, Afsha, and Achraf Bencharki",
+              "Urgent title-chase response spot after drawing 2-2 with Ceramica Cleopatra"
+            ],
+            "weaknesses": [
+              "Defender Yasser Ibrahim (three-match ban) and midfielder Omar El Sayed (yellow cards) are suspended, while Mohamed Hany is out injured",
+              "Striker Monsef Bekrar remains excluded from the squad by coaching decision",
+              "Recent squad rotation and selection friction around omitted starters"
+            ]
+          },
+          "redTeam": {
+            "name": "Al Ittihad Alexandria",
+            "strengths": [
+              "Strong fourth-place campaign (22 points from 12 matches) arriving off a 2-0 victory over ZED FC",
+              "Disciplined compact setup capable of testing a reshuffled Al Ahly backline"
+            ],
+            "weaknesses": [
+              "Lead striker Hossam Hassan is suspended after collecting a third yellow card against ZED FC",
+              "Mido Mostafa (torn ankle ligaments, 4-6 weeks) and Ahmed El Sayed (adductor) are ruled out injured",
+              "Historically difficult away assignment against Al Ahly in Cairo"
+            ]
+          },
+          "summary": "Kick-off: 28 December, 19:00 CET. Al Ahly remain clear favorites in Cairo as Al Ittihad arrive without suspended top striker Hossam Hassan and two injured regulars. However, Ahly's own defensive suspensions (Yasser Ibrahim, Mohamed Hany) keep the value margin slim.",
+          "evaluation": {
+            "modelScore": 65,
+            "marketImpliedProb": 70,
+            "modelProjectedProb": 71,
+            "valueDelta": "+1%",
+            "stakesTier": "Critical",
+            "stakesNote": "Al Ahly sit second (27 points from 12 games) chasing leaders Pyramids FC (37 points) and cannot afford consecutive dropped points after a 2-2 draw with Ceramica Cleopatra.",
+            "conditionNote": "Both sides have notable absences: Al Ahly miss suspended Yasser Ibrahim (3-match ban), Omar El Sayed (yellow cards), and injured Mohamed Hany (with Imam Ashour returning), while Al Ittihad lose suspended striker Hossam Hassan plus injured Mido Mostafa (ankle) and Ahmed El Sayed (adductor).",
+            "offFieldNote": "Verified squad-selection friction at Al Ahly: Imam Ashour was omitted from the previous match against Ceramica Cleopatra before returning to the Dec 27 squad, while striker Monsef Bekrar remains excluded by coaching decision. No verified off-field issues reported for Al Ittihad.",
+            "riskFlags": [
+              "Al Ahly's backline is reshuffled without Yasser Ibrahim (suspended) and Mohamed Hany (injured)",
+              "Fourth-placed Al Ittihad (22 pts) arrive off a 2-0 win over ZED FC and can frustrate Cairo hosts if they defend deep"
+            ],
+            "logicVerdict": "Losing suspended spearhead Hossam Hassan severely limits Al Ittihad's threat in Cairo, allowing Al Ahly's superior attacking depth and title urgency to edge a 71% win projection despite Ahly's own defensive bans.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 60,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Both clubs miss three regulars, but Al Ittihad's loss of top striker Hossam Hassan hurts more against Al Ahly's deeper roster."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 74,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Al Ahly hold 27 points (8W-3D-1L, +11 GD) and home territorial control against fourth-placed Al Ittihad."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 78,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Critical title-chase pressure for Al Ahly to rebound immediately from their 2-2 draw with Ceramica Cleopatra."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 46,
+                "weight": 15,
+                "advantage": "red",
+                "detail": "Coaching-decision omission of Monsef Bekrar and Imam Ashour's prior-match exclusion reflect mild selection friction at Al Ahly."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 60,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 71% for Al Ahly versus a 70% consensus baseline (+1% slight edge)."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 3,
+          "awayScore": 0,
+          "outcome": "hit"
+        },
+        {
+          "id": "nba-bos-cle-20261228",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2026-12-29T01:00:00Z",
+          "venue": "TD Garden, Boston",
+          "homeTeam": {
+            "name": "Boston Celtics",
+            "shortName": "BOS",
+            "formIndex": 96
+          },
+          "awayTeam": {
+            "name": "Cleveland Cavaliers",
+            "shortName": "CLE",
+            "formIndex": 58
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 85,
+          "edgeIndex": 1.18,
+          "greenTeam": {
+            "name": "Boston Celtics",
+            "strengths": [
+              "Top seed in the Eastern Conference (23-8, 13-2 at TD Garden) riding an 11-game winning streak",
+              "Elite defense allowing just 103.9 PPG with a +10.3 average scoring margin and 45.4 rebounds per game",
+              "Fully rested (off Sunday Dec 27) with a virtually clean injury report (only reserve Amari Williams day-to-day)"
+            ],
+            "weaknesses": [
+              "Short consensus price leaves minimal margin for complacency against a hot Cleveland offense"
+            ]
+          },
+          "redTeam": {
+            "name": "Cleveland Cavaliers",
+            "strengths": [
+              "Arrive on a three-game win streak, scoring 107+ points in five straight games behind Donovan Mitchell (25.0 PPG) and James Harden (6.7 APG)",
+              "Shoot 47% from the field as a team"
+            ],
+            "weaknesses": [
+              "Playing the second night of a travel back-to-back after hosting Washington on Sunday night Dec 27",
+              "Poor 5-9 road record and leaky defense conceding 116.8 PPG (12.9 more than Boston)",
+              "Jaylon Tyson (right ankle) and Nae'Qwan Tomlin (low back) remain out"
+            ]
+          },
+          "summary": "Tip-off: 29 December, 02:00 CET. Boston rate as the highest-scoring multi-factor anchor on the slate: rested, virtually 100% healthy, 13-2 at TD Garden on an 11-game win streak, and facing a 5-9 road Cleveland team flying in on a back-to-back.",
+          "evaluation": {
+            "modelScore": 80,
+            "marketImpliedProb": 81,
+            "modelProjectedProb": 85,
+            "valueDelta": "+4%",
+            "stakesTier": "High",
+            "stakesNote": "Nationally televised Eastern Conference showdown (first meeting of the season) with Boston protecting their #1 East seed and TD Garden fortress.",
+            "conditionNote": "Decisive Boston advantage: Celtics are rested (off Dec 27) with only reserve Amari Williams (dental) on the injury list, while Cleveland play Washington on Sunday night Dec 27 before flying to Boston without Jaylon Tyson (ankle) and Nae'Qwan Tomlin (back).",
+            "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+            "riskFlags": [
+              "Cleveland's offense is hot (107+ points in five straight) with Donovan Mitchell and James Harden creating shots"
+            ],
+            "logicVerdict": "Boston's 11-game streak, 103.9 PPG defense, clean injury sheet, and Cleveland's travel back-to-back converge to push our model to 85% (+4% above an already steep 81% consensus).",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 92,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Rested, virtually healthy Celtics host a Cavaliers team on the second night of a travel back-to-back missing Tyson and Tomlin."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 90,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Boston are 23-8 (13-2 home, W11, +10.3 diff) allowing 12.9 fewer PPG than Cleveland (14-17, 5-9 road)."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 72,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Marquee national-TV Eastern Conference clash with Boston defending top-seed separation at TD Garden."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 50,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "No verified off-field or personal disruptions reported for either side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 82,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 85% for Boston versus an 81% consensus baseline (+4% strong anchor value)."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 134,
+          "awayScore": 120,
+          "outcome": "hit"
+        },
+        {
+          "id": "por-fcp-nac-20261228",
+          "sport": "football",
+          "league": "Primeira Liga",
+          "leagueBadge": "POR",
+          "kickoff": "2026-12-28T20:45:00Z",
+          "venue": "Estádio do Dragão, Porto",
+          "homeTeam": {
+            "name": "FC Porto",
+            "shortName": "FCP",
+            "formIndex": 92
+          },
+          "awayTeam": {
+            "name": "Nacional",
+            "shortName": "NAC",
+            "formIndex": 58
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 87,
+          "edgeIndex": 1.12,
+          "greenTeam": {
+            "name": "FC Porto",
+            "strengths": [
+              "Unbeaten Primeira Liga leaders (14W-1D-0L, 43 points; 38 scored, 12 conceded) with the division's best home defensive record",
+              "Striker Samu enters red-hot with five goals in his last three matches",
+              "Maximum title-race incentive to widen the gap ahead of Tuesday's Benfica vs Sporting Lisbon derby"
+            ],
+            "weaknesses": [
+              "Conceded seven goals across their last three league outings (including a 4-3 win at Famalicão)",
+              "Striker Santiago Giménez confirmed out by coach Francesco Farioli (ankle, fifth straight missed match), with Vasco Sousa day-to-day"
+            ]
+          },
+          "redTeam": {
+            "name": "Nacional",
+            "strengths": [
+              "Won three of their last five matches to climb to 11th place",
+              "Midfielder Filipe Soares returned to the matchday squad last time out"
+            ],
+            "weaknesses": [
+              "Scored just 15 goals while conceding 25 in 15 Primeira Liga matches",
+              "Center-back Léo Santos (knee) and defender Ulisses remain sidelined",
+              "Lost the last three head-to-head meetings against Porto"
+            ]
+          },
+          "summary": "Kick-off: 28 December, 21:45 CET. Unbeaten leaders FC Porto hold a commanding home profile at Estádio do Dragão with maximum title-race leverage ahead of Tuesday's Lisbon derby. Even without Santiago Giménez, Samu's scoring form and Nacional's defensive absences support a high-confidence home projection.",
+          "evaluation": {
+            "modelScore": 75,
+            "marketImpliedProb": 85,
+            "modelProjectedProb": 87,
+            "valueDelta": "+2%",
+            "stakesTier": "Critical",
+            "stakesNote": "Porto (43 pts) lead Benfica by 3 points and Sporting CP by 10 ahead of Tuesday's Lisbon derby between their closest title rivals, ensuring full intensity and zero rotation.",
+            "conditionNote": "Coach Francesco Farioli confirmed Santiago Giménez remains out (ankle, targeting Taça da Liga return) and Vasco Sousa is day-to-day, while Samu leads an otherwise strong XI; Nacional miss center-back Léo Santos (knee) and Ulisses.",
+            "offFieldNote": "Minor January transfer-window chatter around Porto's forwards (addressed lightly by Farioli in his Dec 27 presser), with no verified personal, disciplinary, or locker-room disruptions for either side.",
+            "riskFlags": [
+              "Porto conceded seven goals in their last three league matches, prompting Farioli to publicly emphasize restoring defensive habits",
+              "Santiago Giménez's continued absence keeps heavy finishing responsibility on Samu"
+            ],
+            "logicVerdict": "Porto's unbeaten home record, title-race leverage ahead of the Lisbon derby, and Samu's five goals in three games outweigh their recent away defensive lapses for an 87% projection.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 74,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Giménez is out for Porto, but Samu leads a deep home XI against a Nacional side missing key center-back Léo Santos."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 88,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Unbeaten leaders (14W-1D, 38 GF / 12 GA) own the league's best home defense and three straight wins over Nacional."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 84,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Critical chance to apply title pressure before Benfica and Sporting CP face each other on Tuesday."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 52,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "No verified personal or dressing-room disruptions for either side beyond routine January transfer-window questions."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 68,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 87% for Porto versus an 85% consensus baseline (+2% clean anchor confirmation)."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 3,
+          "awayScore": 1,
+          "outcome": "hit"
+        }
+      ]
+    }
+  ]
 }
