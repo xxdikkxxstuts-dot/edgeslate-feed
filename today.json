@@ -1,501 +1,80 @@
 {
   "schemaVersion": 2,
-  "slateDate": "2026-12-29",
-  "generatedAt": "2026-12-29T07:01:40Z",
-  "title": "Tuesday Deep-Edge Slate",
+  "slateDate": "2026-12-30",
+  "generatedAt": "2026-12-30T06:58:39Z",
+  "title": "Wednesday Deep-Edge Slate",
   "methodologyVersion": "EdgeModel v2.0",
   "matchups": [
     {
-      "id": "epl-hul-lee-20261229",
+      "id": "epl-avl-liv-20261230",
       "sport": "football",
       "league": "Premier League",
       "leagueBadge": "EPL",
-      "kickoff": "2026-12-29T19:30:00Z",
-      "venue": "MKM Stadium, Hull",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "venue": "Villa Park, Birmingham",
       "homeTeam": {
-        "name": "Hull City",
-        "shortName": "HUL",
-        "formIndex": 55
+        "name": "Aston Villa",
+        "shortName": "AVL",
+        "formIndex": 78
       },
       "awayTeam": {
-        "name": "Leeds United",
-        "shortName": "LEE",
-        "formIndex": 60
-      },
-      "projectedWinner": "away",
-      "edgeConfidence": 55,
-      "edgeIndex": 1.94,
-      "greenTeam": {
-        "name": "Leeds United",
-        "strengths": [
-          "Captain Ethan Ampadu returns from suspension to anchor midfield",
-          "Near-full squad: only Brenden Aaronson and Mateo Joseph confirmed out",
-          "Hull's makeshift back line has no recognised fit full-back"
-        ],
-        "weaknesses": [
-          "Coming off a 2-0 defeat at Aston Villa",
-          "Anton Stach (rib) and Gabriel Gudmundsson (adductor) face late fitness checks",
-          "Road trip into a first-ever top-flight Yorkshire meeting with a hostile home crowd"
-        ]
-      },
-      "redTeam": {
-        "name": "Hull City",
-        "strengths": [
-          "Strong home form, including a 2-0 win over Tottenham this month",
-          "Took a 1-1 draw off Liverpool on Saturday",
-          "Sit two points ahead of Leeds in the top half"
-        ],
-        "weaknesses": [
-          "Around 11 players unavailable through injury and suspension",
-          "No recognised fit full-back: Coyle, Targett and Giles injured, Norton-Cuffy suspended",
-          "Top scorer Oli McBurnie (7 goals in 14) sidelined with a thigh/quad problem"
-        ]
-      },
-      "summary": "Kick-off: 29 December, 20:30 CET. Hull have been one of the season's surprise packages, but an absentee list of around 11 players, including every recognised full-back and top scorer Oli McBurnie, tilts this Yorkshire meeting toward a near-complete Leeds side with Ampadu back.",
-      "evaluation": {
-        "modelScore": 60,
-        "marketImpliedProb": 51,
-        "modelProjectedProb": 55,
-        "valueDelta": "+4%",
-        "stakesTier": "High",
-        "stakesNote": "Two places and two points apart in the Premier League top half, in the first-ever top-flight Hull v Leeds Yorkshire meeting.",
-        "conditionNote": "Hull are without Gourna-Douath and Norton-Cuffy (both suspended) plus Morita, McBurnie, Matazo, Iroegbunam, Coyle, Targett and Stroud, with Mendy and Giles doubtful; Leeds miss only Aaronson and Joseph, with Stach and Gudmundsson late calls.",
-        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
-        "riskFlags": [
-          "Draw probability is high in a tight top-half meeting",
-          "Leeds lost 2-0 at Villa last time out",
-          "Hull's home crowd and derby intensity could offset the absences"
-        ],
-        "logicVerdict": "The consensus barely separates the sides, but Hull's depleted defence, with no fit specialist full-back and no McBurnie up front, is a structural weakness that Leeds' near-full XI is built to exploit.",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 78,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Hull have around 11 absentees including every recognised full-back; Leeds miss only two long-term players."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 55,
-            "weight": 25,
-            "advantage": "even",
-            "detail": "Hull's home results are strong, but their makeshift flanks are a clear target for a near-full Leeds XI."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 50,
-            "weight": 20,
-            "advantage": "even",
-            "detail": "Both sides are chasing top-half status in a high-intensity Yorkshire meeting."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 50,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "No verified off-field or personal disruptions reported for either side."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 62,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "Model 55% vs 51% consensus baseline once Hull's absences are weighted."
-          }
-        ]
-      }
-    },
-    {
-      "id": "nba-lal-hou-20261229",
-      "sport": "basketball",
-      "league": "NBA",
-      "leagueBadge": "NBA",
-      "kickoff": "2026-12-30T03:30:00Z",
-      "venue": "Crypto.com Arena, Los Angeles",
-      "homeTeam": {
-        "name": "Los Angeles Lakers",
-        "shortName": "LAL",
-        "formIndex": 58
-      },
-      "awayTeam": {
-        "name": "Houston Rockets",
-        "shortName": "HOU",
-        "formIndex": 74
-      },
-      "projectedWinner": "away",
-      "edgeConfidence": 60,
-      "edgeIndex": 1.72,
-      "greenTeam": {
-        "name": "Houston Rockets",
-        "strengths": [
-          "+9.2 point differential over their last five games",
-          "Won the first meeting 110-105 on November 30",
-          "Healthier rotation than a Lakers side managing Luka Doncic's quad"
-        ],
-        "weaknesses": [
-          "Inconsistent: home loss to a depleted Oklahoma City side",
-          "Road game against the West's second seed",
-          "Only one day of rest"
-        ]
-      },
-      "redTeam": {
-        "name": "Los Angeles Lakers",
-        "strengths": [
-          "24-8 record, second in the West",
-          "Austin Reaves coming off a 40-point game",
-          "Beat Memphis 110-98 to snap a two-game skid"
-        ],
-        "weaknesses": [
-          "Luka Doncic (right quad) missed the last two games and is only questionable",
-          "-4.6 point differential over the last five games",
-          "Heavy recent home defeats to Denver and Philadelphia"
-        ]
-      },
-      "summary": "Tip-off: 30 December, 04:30 CET. Houston carry the stronger recent efficiency profile into a West top-three clash, while the Lakers' outcome hinges on whether Luka Doncic returns from a quad injury that has kept him out of two games.",
-      "evaluation": {
-        "modelScore": 59,
-        "marketImpliedProb": 56,
-        "modelProjectedProb": 60,
-        "valueDelta": "+4%",
-        "stakesTier": "High",
-        "stakesNote": "Second-place Lakers vs third-place Rockets, a game and a half apart in the West, in a playoff-rematch atmosphere.",
-        "conditionNote": "Luka Doncic (right quad, injured Dec 23) missed two games and was upgraded to questionable; both teams are on one day of rest.",
-        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
-        "riskFlags": [
-          "Doncic returning at full capacity would erase most of the edge",
-          "Houston's inconsistency after a home loss to a short-handed Thunder side"
-        ],
-        "logicVerdict": "Houston's +9.2 recent differential against the Lakers' -4.6 and Doncic's uncertain status make the visitors the structurally stronger side, beyond what the consensus baseline credits.",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 64,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Doncic has missed two games with a quad injury and is only questionable; Houston have no major absences reported."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 66,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Houston +9.2 vs Lakers -4.6 point differential over the last five, plus a 110-105 win in the first meeting."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 52,
-            "weight": 20,
-            "advantage": "even",
-            "detail": "High-leverage seeding game for both sides, so no motivation gap."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 50,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "No verified off-field or personal disruptions reported for either side."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 60,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "Model 60% vs 56% consensus baseline."
-          }
-        ]
-      }
-    },
-    {
-      "id": "epl-eve-mci-20261229",
-      "sport": "football",
-      "league": "Premier League",
-      "leagueBadge": "EPL",
-      "kickoff": "2026-12-29T20:15:00Z",
-      "venue": "Hill Dickinson Stadium, Liverpool",
-      "homeTeam": {
-        "name": "Everton",
-        "shortName": "EVE",
-        "formIndex": 30
-      },
-      "awayTeam": {
-        "name": "Manchester City",
-        "shortName": "MCI",
-        "formIndex": 76
-      },
-      "projectedWinner": "away",
-      "edgeConfidence": 60,
-      "edgeIndex": 1.67,
-      "greenTeam": {
-        "name": "Manchester City",
-        "strengths": [
-          "Three straight wins across all competitions",
-          "Only Mateo Kovacic unavailable",
-          "Deep bench (Foden, Cherki, Ndiaye, Nunes) to absorb rotation"
-        ],
-        "weaknesses": [
-          "Maresca confirmed rotation for a second game in three days",
-          "Goalkeeper Donnarumma's form is under scrutiny after another error",
-          "Inconsistent away form this season"
-        ]
-      },
-      "redTeam": {
-        "name": "Everton",
-        "strengths": [
-          "James Garner back from a one-match suspension",
-          "Short absentee list",
-          "Moyes demanding a response at home"
-        ],
-        "weaknesses": [
-          "Seven Premier League games without a win",
-          "Conceded twice in each of their last five matches",
-          "Jack Grealish ineligible against his parent club and Christian Norgaard (Achilles) out"
-        ]
-      },
-      "summary": "Kick-off: 29 December, 21:15 CET. Everton's seven-game league winless run and leaky defence meet a City side on a three-game winning streak, but Maresca's openly signalled rotation keeps this a disciplined edge rather than a runaway projection.",
-      "evaluation": {
-        "modelScore": 57,
-        "marketImpliedProb": 59,
-        "modelProjectedProb": 60,
-        "valueDelta": "+1%",
-        "stakesTier": "Moderate",
-        "stakesNote": "City look to extend a three-game winning run; Everton sit five points above the drop zone under crowd pressure after being booed in a 2-0 loss to Sunderland.",
-        "conditionNote": "Second game in three days for both sides; City miss only Kovacic but will rotate; Everton lose Grealish (ineligible) and Norgaard (Achilles) and regain Garner.",
-        "offFieldNote": "No verified personal disruptions; Everton supporters booed the team during the Boxing Day loss, and Ait-Nouri is linked with a January move from City.",
-        "riskFlags": [
-          "Maresca has publicly signalled lineup rotation",
-          "Donnarumma's recent errors in goal",
-          "Everton's home reaction after crowd frustration"
-        ],
-        "logicVerdict": "Everton's defensive leak (two conceded in each of the last five) and missing creativity without Grealish outweigh City's rotation risk, leaving a slim edge over consensus.",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 54,
-            "weight": 25,
-            "advantage": "even",
-            "detail": "City are near full strength but rotating on a two-day turnaround; Everton lose Grealish and Norgaard."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 70,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "City on a three-win run vs an Everton side winless in seven and conceding twice in each of their last five."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 54,
-            "weight": 20,
-            "advantage": "even",
-            "detail": "Everton are under home pressure to end a seven-game winless run, while City's openly signalled rotation slightly dilutes their intensity."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 52,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "Everton crowd unrest is a verified mood factor; no personal absences reported for either side."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 52,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "Model 60% vs 59% consensus baseline; rotation keeps the gap narrow."
-          }
-        ]
-      }
-    },
-    {
-      "id": "nba-atl-chi-20261229",
-      "sport": "basketball",
-      "league": "NBA",
-      "leagueBadge": "NBA",
-      "kickoff": "2026-12-30T00:00:00Z",
-      "venue": "State Farm Arena, Atlanta",
-      "homeTeam": {
-        "name": "Atlanta Hawks",
-        "shortName": "ATL",
-        "formIndex": 56
-      },
-      "awayTeam": {
-        "name": "Chicago Bulls",
-        "shortName": "CHI",
-        "formIndex": 42
+        "name": "Liverpool",
+        "shortName": "LIV",
+        "formIndex": 57
       },
       "projectedWinner": "home",
-      "edgeConfidence": 65,
-      "edgeIndex": 1.5,
+      "edgeConfidence": 44,
+      "edgeIndex": 2.5,
       "greenTeam": {
-        "name": "Atlanta Hawks",
+        "name": "Aston Villa",
         "strengths": [
-          "18-13, fifth in the East, at home",
-          "Dyson Daniels' two-way impact (8.4 rebounds, 2.9 steals)",
-          "Nickeil Alexander-Walker averaging 20.1 points"
+          "Three straight league wins: 6-0 at Coventry, 2-0 at Chelsea and 2-0 at home to Leeds",
+          "Unbeaten in 13 Premier League matches",
+          "Stable squad and dugout after Unai Emery's new five-year contract"
         ],
         "weaknesses": [
-          "Jalen Johnson (ankle) is out",
-          "Lost the last two, including 132-96 at San Antonio",
-          "CJ McCollum (calf) day-to-day"
+          "João Gomes serves the final match of his suspension",
+          "Leon Goretzka and Amadou Onana remain injured",
+          "Alysson and Victor Lindelöf face late fitness checks"
         ]
       },
       "redTeam": {
-        "name": "Chicago Bulls",
+        "name": "Liverpool",
         "strengths": [
-          "Josh Giddey's 8.9 assists per game",
-          "Buddy Hield shooting 46% from three",
-          "Beat Miami 143-110 last week"
+          "Fifth with 30 points, two ahead of Villa",
+          "Ronald Araújo returns from suspension",
+          "Giovanni Leoni is back in the matchday squad"
         ],
         "weaknesses": [
-          "Patrick Williams (hamstring) and leading rebounder Jalen Smith (calf) out",
-          "Nic Claxton (foot) day-to-day",
-          "First leg of a back-to-back, with Boston next night"
+          "Illness has spread through the squad, with Van Dijk and Gravenberch in doubt",
+          "Milos Kerkez is suspended",
+          "Iraola has criticised Liverpool's recent wastefulness in front of goal"
         ]
       },
-      "summary": "Tip-off: 30 December, 01:00 CET. Both sides are banged up, but Chicago's frontcourt is hit harder and they play the first night of a back-to-back, keeping Atlanta's home edge intact despite Jalen Johnson's absence.",
-      "evaluation": {
-        "modelScore": 55,
-        "marketImpliedProb": 64,
-        "modelProjectedProb": 65,
-        "valueDelta": "+1%",
-        "stakesTier": "Moderate",
-        "stakesNote": "Fifth-place Atlanta vs tenth-place Chicago in an East play-in-zone battle; the Bulls face Boston the following night.",
-        "conditionNote": "Atlanta: Jalen Johnson, Mouhamed Gueye, Asa Newell, Aaron Wiggins out, McCollum day-to-day. Chicago: Patrick Williams and Jalen Smith out, Claxton day-to-day, on the front end of a back-to-back.",
-        "offFieldNote": "Atlanta's Corey Kispert is listed day-to-day for personal reasons; no other verified off-field disruptions.",
-        "riskFlags": [
-          "Jalen Johnson's absence trims Atlanta's ceiling",
-          "Atlanta lost their last two, including a 36-point defeat in San Antonio"
-        ],
-        "logicVerdict": "Chicago's missing frontcourt bodies and back-to-back load management are a bigger structural hit than Atlanta's own absences, which keeps the hosts marginally above consensus.",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 58,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Bulls lose their top rebounder and Williams and start a back-to-back; Hawks are without Jalen Johnson."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 56,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Hawks 18-13 with an 8-7 home record vs a 13-18 Bulls side that has lost three of five."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 56,
-            "weight": 20,
-            "advantage": "green",
-            "detail": "Bulls may manage minutes with Boston up next; Hawks need to stop a two-game slide."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 48,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "Kispert is day-to-day for verified personal reasons on Atlanta's side."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 52,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "Model 65% vs 64% consensus baseline."
-          }
-        ]
-      }
-    },
-    {
-      "id": "nba-ind-lac-20261229",
-      "sport": "basketball",
-      "league": "NBA",
-      "leagueBadge": "NBA",
-      "kickoff": "2026-12-30T00:00:00Z",
-      "venue": "Gainbridge Fieldhouse, Indianapolis",
-      "homeTeam": {
-        "name": "Indiana Pacers",
-        "shortName": "IND",
-        "formIndex": 64
-      },
-      "awayTeam": {
-        "name": "LA Clippers",
-        "shortName": "LAC",
-        "formIndex": 15
-      },
-      "projectedWinner": "home",
-      "edgeConfidence": 74,
-      "edgeIndex": 1.37,
-      "greenTeam": {
-        "name": "Indiana Pacers",
-        "strengths": [
-          "8-4 in December with the league's best three-point percentage (.420) this month",
-          "Third in offensive rating (120.1) in December",
-          "Start of a four-game homestand; beat the Clippers 132-124 on Dec 20"
-        ],
-        "weaknesses": [
-          "Tyrese Haliburton (leg) out",
-          "Pascal Siakam day-to-day for personal reasons",
-          "Heavy loss in Denver on the second night of a back-to-back"
-        ]
-      },
-      "redTeam": {
-        "name": "LA Clippers",
-        "strengths": [
-          "Brandon Ingram adds 16.1 points per game",
-          "Brook Lopez shooting 43.9% from three",
-          "Beat Golden State last week"
-        ],
-        "weaknesses": [
-          "6-25 overall and 1-10 in their last 11",
-          "Bradley Beal (knee) out; Darius Garland (ankle) questionable",
-          "Four-game road losing streak"
-        ]
-      },
-      "summary": "Tip-off: 30 December, 01:00 CET. Indiana come home in their best offensive stretch of the season to face a Clippers side that has won once in 11 games and may again be without Darius Garland.",
+      "summary": "Kick-off: 30 December, 21:15 CET. Aston Villa arrive with three consecutive league wins and a 13-match unbeaten Premier League run, while Liverpool come to Villa Park after a week disrupted by illness. The consensus sees an even contest, but Liverpool's availability problems give the hosts the clearer path to victory.",
       "evaluation": {
         "modelScore": 63,
-        "marketImpliedProb": 70,
-        "modelProjectedProb": 74,
-        "valueDelta": "+4%",
-        "stakesTier": "Moderate",
-        "stakesNote": "Ninth-place Pacers need wins to climb the East; the Clippers are 14th in the West with little left to chase.",
-        "conditionNote": "Pacers expect Aaron Nesmith and Johnny Furphy back, Haliburton remains out; Clippers miss Beal and Jordan Miller, with Garland, Isaiah Jackson and Baba Miller day-to-day.",
-        "offFieldNote": "Pacers forward Pascal Siakam has missed time for verified personal reasons and is day-to-day; no disruptions reported for the Clippers.",
+        "marketImpliedProb": 38,
+        "modelProjectedProb": 44,
+        "valueDelta": "+6%",
+        "stakesTier": "High",
+        "stakesNote": "Fifth-placed Liverpool (30 points) visit sixth-placed Villa (28) in a direct fight for a top-four position before the new year.",
+        "conditionNote": "Liverpool miss suspended Milos Kerkez plus Conor Bradley, Wataru Endo and Hugo Ekitike; Van Dijk, Gravenberch, Barcola and Gakpo are doubtful after a squad illness outbreak, while Araújo returns. Villa are without suspended João Gomes and injured Goretzka and Onana, with Alysson and Lindelöf late calls.",
+        "offFieldNote": "Villa winger Alysson missed the Boxing Day win for personal reasons and is a late decision; Liverpool have no verified off-field or personal disruptions.",
         "riskFlags": [
-          "Siakam's availability is uncertain",
-          "Garland's return would lift the Clippers' creation"
+          "Villa's own midfield is thinned by Gomes's suspension and Goretzka's injury",
+          "Several ill Liverpool players could return in time for kick-off",
+          "A tight top-six meeting carries a meaningful draw probability"
         ],
-        "logicVerdict": "Indiana's December offence against a Clippers side in free fall is a large structural gap, and the returns of Nesmith and Furphy offset the Siakam uncertainty.",
+        "logicVerdict": "Villa's sustained league momentum meets a Liverpool side whose preparation has been disrupted by illness and which also loses Kerkez to suspension. That asymmetry favours the home side more than the near-even consensus suggests.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 62,
+            "score": 68,
             "weight": 25,
             "advantage": "green",
-            "detail": "Nesmith and Furphy return for Indiana; the Clippers miss Beal and may lack Garland again."
+            "detail": "Liverpool have been disrupted by illness and miss Kerkez, whereas Villa remain competitive despite missing Gomes and Goretzka."
           },
           {
             "key": "form_tactics",
@@ -503,23 +82,235 @@
             "score": 76,
             "weight": 25,
             "advantage": "green",
-            "detail": "Pacers lead the league in December three-point shooting; Clippers 1-10 in their last 11."
+            "detail": "Villa have won three straight league games and are unbeaten in 13; Liverpool have drawn two of their last three league outings."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
-            "score": 62,
+            "score": 53,
             "weight": 20,
-            "advantage": "green",
-            "detail": "Indiana chasing the play-in on home soil vs a Clippers side out of contention."
+            "advantage": "even",
+            "detail": "Both sides are directly contesting a top-four place, with Liverpool two points ahead of Villa."
           },
           {
             "key": "off_field",
             "label": "Off-Field & Personal",
-            "score": 44,
+            "score": 46,
             "weight": 15,
-            "advantage": "red",
-            "detail": "Siakam's verified personal absence is a live concern for Indiana."
+            "advantage": "even",
+            "detail": "Villa may again be without Alysson, who missed the previous match for personal reasons."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 66,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Model projects 44% for Villa versus a 38% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "epl-cov-bre-20261230",
+      "sport": "football",
+      "league": "Premier League",
+      "leagueBadge": "EPL",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "venue": "Coventry Building Society Arena, Coventry",
+      "homeTeam": {
+        "name": "Coventry City",
+        "shortName": "COV",
+        "formIndex": 35
+      },
+      "awayTeam": {
+        "name": "Brentford",
+        "shortName": "BRE",
+        "formIndex": 62
+      },
+      "projectedWinner": "away",
+      "edgeConfidence": 60,
+      "edgeIndex": 1.74,
+      "greenTeam": {
+        "name": "Brentford",
+        "strengths": [
+          "Seventh with 26 points and only 17 goals conceded in 17 league games",
+          "Goalkeeper Caoimhín Kelleher returns after serving his suspension",
+          "Four days of rest since the 0-0 draw at Ipswich"
+        ],
+        "weaknesses": [
+          "Mathias Jensen misses out with a knock",
+          "Collins, Hickey and Wilson are not yet ready for selection",
+          "Winless in the last two league games, losing 4-1 at home to Newcastle before drawing at Ipswich"
+        ]
+      },
+      "redTeam": {
+        "name": "Coventry City",
+        "strengths": [
+          "Desperate to build a buffer above the relegation zone",
+          "Home crowd for Coventry's final match of 2026",
+          "Held Bournemouth to a 1-1 draw on 19 December"
+        ],
+        "weaknesses": [
+          "Conceded nine goals across their last two home games",
+          "Taiwo Awoniyi, Haji Wright and Josh Eccles are out; Caleb Yirenkyi is suspended",
+          "Only one win in their last five league matches"
+        ]
+      },
+      "summary": "Kick-off: 30 December, 20:30 CET. Coventry have conceded 37 league goals, including nine in their last two home matches, and lose several attacking and midfield options tonight. Brentford, seventh in the table, regain their first-choice goalkeeper and should control this matchup.",
+      "evaluation": {
+        "modelScore": 61,
+        "marketImpliedProb": 55,
+        "modelProjectedProb": 60,
+        "valueDelta": "+5%",
+        "stakesTier": "Moderate",
+        "stakesNote": "Seventh-placed Brentford are pursuing European qualification, while 16th-placed Coventry sit just three points above the relegation zone.",
+        "conditionNote": "Coventry are without Awoniyi, Haji Wright and Eccles through injury and Yirenkyi through suspension, with Jack Rudoni also under assessment. Brentford miss Jensen, Collins, Hickey, Wilson, Schuster and Rico Henry, but Kelleher returns; Brentford have had four days off since their last match and Coventry three.",
+        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+        "riskFlags": [
+          "Brentford's own list of defensive absentees is lengthy",
+          "Coventry's survival needs could produce an unusually aggressive home performance",
+          "Brentford lost 4-1 at home to Newcastle in their recent run"
+        ],
+        "logicVerdict": "Coventry's defensive problems and depleted attack outweigh Brentford's own absences, and Kelleher's return restores stability in goal.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 61,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Coventry miss Awoniyi, Wright, Eccles and suspended Yirenkyi; Brentford have several defenders out but regain Kelleher and have an extra rest day."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 72,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Brentford have conceded 17 league goals; Coventry have conceded 37, including nine in their last two home games."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 52,
+            "weight": 20,
+            "advantage": "even",
+            "detail": "Coventry's survival fight gives them urgency, while Brentford want to protect seventh place and their European hopes."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 50,
+            "weight": 15,
+            "advantage": "even",
+            "detail": "No verified off-field or personal disruptions reported for either side."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 66,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Model projects 60% for Brentford versus a 55% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "epl-ips-che-20261230",
+      "sport": "football",
+      "league": "Premier League",
+      "leagueBadge": "EPL",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "venue": "Portman Road, Ipswich",
+      "homeTeam": {
+        "name": "Ipswich Town",
+        "shortName": "IPS",
+        "formIndex": 32
+      },
+      "awayTeam": {
+        "name": "Chelsea",
+        "shortName": "CHE",
+        "formIndex": 67
+      },
+      "projectedWinner": "away",
+      "edgeConfidence": 60,
+      "edgeIndex": 1.67,
+      "greenTeam": {
+        "name": "Chelsea",
+        "strengths": [
+          "Scored 33 league goals, among the Premier League's higher totals",
+          "Won 3-1 away at Coventry on Sunday",
+          "Deep creative group led by Cole Palmer"
+        ],
+        "weaknesses": [
+          "João Pedro, who scored a hat-trick on Sunday, is doubtful with a knee problem",
+          "Reece James, Jorrel Hato and Marco Palestra are ruled out",
+          "Lost seven league games already, reflecting inconsistency"
+        ]
+      },
+      "redTeam": {
+        "name": "Ipswich Town",
+        "strengths": [
+          "Unbeaten at home in their last six meetings with Chelsea",
+          "Emersonn is available again according to Ipswich's head coach",
+          "Stopped a four-match losing streak with a 0-0 draw against Brentford"
+        ],
+        "weaknesses": [
+          "Bottom of the table with 13 points",
+          "Winless in 11 Premier League matches",
+          "Failed to score in four of their last five league outings"
+        ]
+      },
+      "summary": "Kick-off: 30 December, 21:15 CET. Chelsea travel to bottom-placed Ipswich on the back of a 3-1 away win at Coventry. Ipswich's home record against Chelsea and Chelsea's own injury list temper the projection, but the hosts have struggled badly to score and remain winless in 11 league matches.",
+      "evaluation": {
+        "modelScore": 57,
+        "marketImpliedProb": 57,
+        "modelProjectedProb": 60,
+        "valueDelta": "+3%",
+        "stakesTier": "Moderate",
+        "stakesNote": "Chelsea are eighth on 26 points and chasing Europe; Ipswich are bottom on 13 and need every remaining home point to escape relegation.",
+        "conditionNote": "Chelsea are without Reece James, Hato, Marco Palestra, Anselmino and Emegha, and João Pedro is doubtful; Ipswich report Emersonn as fit again, while Darnell Furlong and Exequiel Palacios have been listed as doubts. Chelsea last played on 27 December and Ipswich on 26 December.",
+        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+        "riskFlags": [
+          "João Pedro may miss the match after limping off at Coventry",
+          "Ipswich have gone six home meetings without defeat against Chelsea",
+          "Ipswich's relegation battle adds intensity at Portman Road"
+        ],
+        "logicVerdict": "Chelsea's attacking output is far superior to that of an Ipswich side that has scored rarely in December, and the recent away win at Coventry shows they can still create on the road. Chelsea's injuries limit how far the model moves above consensus.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 48,
+            "weight": 25,
+            "advantage": "even",
+            "detail": "Chelsea have more significant absences, including James and Hato, and uncertainty over João Pedro; Ipswich regain Emersonn."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 73,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Chelsea have scored 33 league goals and won at Coventry; Ipswich are winless in 11 league matches and failed to score in four of their last five."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 51,
+            "weight": 20,
+            "advantage": "even",
+            "detail": "Ipswich need survival points, while Chelsea are pushing for a European place."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 50,
+            "weight": 15,
+            "advantage": "even",
+            "detail": "No verified off-field or personal disruptions reported for either side."
           },
           {
             "key": "market_edge",
@@ -527,13 +318,885 @@
             "score": 60,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model 74% vs 70% consensus baseline."
+            "detail": "Model projects 60% for Chelsea versus a 57% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "epl-ful-ars-20261230",
+      "sport": "football",
+      "league": "Premier League",
+      "leagueBadge": "EPL",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "venue": "Craven Cottage, London",
+      "homeTeam": {
+        "name": "Fulham",
+        "shortName": "FUL",
+        "formIndex": 25
+      },
+      "awayTeam": {
+        "name": "Arsenal",
+        "shortName": "ARS",
+        "formIndex": 76
+      },
+      "projectedWinner": "away",
+      "edgeConfidence": 68,
+      "edgeIndex": 1.54,
+      "greenTeam": {
+        "name": "Arsenal",
+        "strengths": [
+          "League leaders on 38 points, three ahead of Manchester City",
+          "Near-full squad, with Timber apparently avoiding injury",
+          "Fulham have won only one of their last 16 meetings against Arsenal"
+        ],
+        "weaknesses": [
+          "Bukayo Saka remains doubtful with a thigh injury",
+          "Four consecutive draws in away league games",
+          "Fulham's relegation fight makes this a highly motivated London derby"
+        ]
+      },
+      "redTeam": {
+        "name": "Fulham",
+        "strengths": [
+          "Home advantage in a West London derby",
+          "High motivation to escape the relegation zone",
+          "Arsenal have repeatedly dropped points away from home"
+        ],
+        "weaknesses": [
+          "Three straight league defeats by a combined 9-0",
+          "Winless in nine league games and 18th in the table",
+          "Manager Álvaro Arbeloa is under serious pressure"
+        ]
+      },
+      "summary": "Kick-off: 30 December, 20:30 CET. League leaders Arsenal visit Craven Cottage with a chance to extend their advantage after Manchester City dropped points. Fulham have lost their last three league games without scoring, and public pressure on head coach Álvaro Arbeloa adds to their instability.",
+      "evaluation": {
+        "modelScore": 70,
+        "marketImpliedProb": 62,
+        "modelProjectedProb": 68,
+        "valueDelta": "+6%",
+        "stakesTier": "High",
+        "stakesNote": "Arsenal can build on a three-point lead at the top after Manchester City drew 0-0 at Everton, while 18th-placed Fulham are fighting to leave the relegation zone.",
+        "conditionNote": "Arsenal's only main first-team doubt is Bukayo Saka, who has been out since mid-October, and Jurriën Timber appears to have avoided injury. Fulham are without Sessegnon, Oscar Bobb, Josh King and Benjamin Lecomte; Arsenal last played on 27 December and Fulham on 26 December.",
+        "offFieldNote": "The Guardian reported that Fulham have considered Vítor Pereira as a replacement for Álvaro Arbeloa after supporters called for the head coach to be dismissed following the 4-0 home defeat to Brighton.",
+        "riskFlags": [
+          "Arsenal have drawn their last four away league matches",
+          "Saka's absence reduces Arsenal's attacking options",
+          "Fulham could rally in a must-win relegation derby"
+        ],
+        "logicVerdict": "Arsenal can respond immediately to Manchester City's dropped points, while Fulham's goalless losing run and coaching uncertainty make a home recovery unlikely.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 64,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Bukayo Saka is Arsenal's only major doubt among regular starters, while Fulham are without Sessegnon, Bobb and Josh King."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 80,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Fulham have lost three straight league games 9-0 on aggregate and are winless in nine; Arsenal sit top of the table."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 62,
+            "weight": 20,
+            "advantage": "green",
+            "detail": "With Manchester City held on Tuesday, Arsenal can extend their title lead tonight."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 75,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Fulham head coach Álvaro Arbeloa is under pressure after reports that the club has identified possible replacements."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 68,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Model projects 68% for Arsenal versus a 62% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nba-gs-hou-20261230",
+      "sport": "basketball",
+      "league": "NBA",
+      "leagueBadge": "NBA",
+      "kickoff": "2026-12-31T03:00:00Z",
+      "venue": "Chase Center, San Francisco",
+      "homeTeam": {
+        "name": "Golden State Warriors",
+        "shortName": "GSW",
+        "formIndex": 38
+      },
+      "awayTeam": {
+        "name": "Houston Rockets",
+        "shortName": "HOU",
+        "formIndex": 65
+      },
+      "projectedWinner": "away",
+      "edgeConfidence": 74,
+      "edgeIndex": 1.35,
+      "greenTeam": {
+        "name": "Houston Rockets",
+        "strengths": [
+          "22-10 record with a +241 season scoring differential",
+          "Near-full roster with only Tari Eason listed as a concern",
+          "Won the only previous meeting between the teams this season"
+        ],
+        "weaknesses": [
+          "Playing the second night of a back-to-back after travelling from Los Angeles",
+          "Lost the last two games, 119-102 to Oklahoma City and 131-113 to the Lakers",
+          "Tari Eason missed Tuesday's game with a thigh injury"
+        ]
+      },
+      "redTeam": {
+        "name": "Golden State Warriors",
+        "strengths": [
+          "Strong home record of 11-4",
+          "Anthony Davis acquisition improves the longer-term outlook",
+          "Have had more rest, last playing on 28 December"
+        ],
+        "weaknesses": [
+          "Stephen Curry ruled out with a knee contusion and bone bruise",
+          "Jimmy Butler remains out; Draymond Green has been traded",
+          "Won only three of their last ten games"
+        ]
+      },
+      "summary": "Tip-off: 31 December, 04:00 CET. Golden State will be without Stephen Curry, Jimmy Butler and the players sent out in Tuesday's trade, and newly acquired Anthony Davis will not play. Houston are on a back-to-back after a heavy loss in Los Angeles, so the model keeps its advantage moderate.",
+      "evaluation": {
+        "modelScore": 66,
+        "marketImpliedProb": 71,
+        "modelProjectedProb": 74,
+        "valueDelta": "+3%",
+        "stakesTier": "Moderate",
+        "stakesNote": "Houston (22-10) are pushing for a high Western Conference seed, while Golden State (16-17) are fighting around the play-in positions.",
+        "conditionNote": "Golden State have ruled out Curry, Butler, Melton and the players traded to Washington, including Draymond Green; Davis will not debut yet. Houston play their second night in a row after losing in Los Angeles, with Tari Eason listed day-to-day.",
+        "offFieldNote": "Golden State traded Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-round pick to Washington for Anthony Davis on 29 December, leaving the Warriors in transition for this game.",
+        "riskFlags": [
+          "Houston are fatigued on the second night of a back-to-back",
+          "Golden State are 11-4 at home this season",
+          "Tari Eason's availability for Houston is uncertain"
+        ],
+        "logicVerdict": "Golden State's loss of Curry and several rotation players removes most of its usual creation and defensive leadership, which outweighs Houston's back-to-back fatigue. The travel and rest disadvantage is why the model stops short of an even larger gap.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 65,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Golden State lack Curry, Butler, Melton and Draymond Green, but Houston are on a back-to-back following their game in Los Angeles."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 74,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Houston are 22-10 with a +241 differential; Golden State have lost four of their last five."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 60,
+            "weight": 20,
+            "advantage": "green",
+            "detail": "Houston are pushing for a high playoff seed, while Golden State adjust to losing three players in Tuesday's trade."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 67,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Golden State's blockbuster trade on Tuesday removed three rotation players before Anthony Davis could debut."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 60,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Model projects 74% for Houston versus a 71% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nba-chi-bos-20261230",
+      "sport": "basketball",
+      "league": "NBA",
+      "leagueBadge": "NBA",
+      "kickoff": "2026-12-31T01:00:00Z",
+      "venue": "United Center, Chicago",
+      "homeTeam": {
+        "name": "Chicago Bulls",
+        "shortName": "CHI",
+        "formIndex": 40
+      },
+      "awayTeam": {
+        "name": "Boston Celtics",
+        "shortName": "BOS",
+        "formIndex": 90
+      },
+      "projectedWinner": "away",
+      "edgeConfidence": 86,
+      "edgeIndex": 1.17,
+      "greenTeam": {
+        "name": "Boston Celtics",
+        "strengths": [
+          "12 consecutive wins and the best record in the Eastern Conference at 24-8",
+          "Season scoring differential of +333",
+          "Lead the season series 2-0"
+        ],
+        "weaknesses": [
+          "Devin Carter is questionable with a wrist sprain",
+          "Long winning streak is already reflected in a strong consensus",
+          "Travel from Boston to Chicago"
+        ]
+      },
+      "redTeam": {
+        "name": "Chicago Bulls",
+        "strengths": [
+          "Home court at the United Center",
+          "Pushed Atlanta to the final moments in a 112-111 loss",
+          "Main rotation is largely available"
+        ],
+        "weaknesses": [
+          "Second night of a back-to-back after returning from Atlanta",
+          "Lost two straight games",
+          "Only 6-10 at home this season"
+        ]
+      },
+      "summary": "Tip-off: 31 December, 02:00 CET. Boston arrive on a 12-game winning streak with one day of rest since beating Cleveland, while Chicago return home from Atlanta for the second night of a back-to-back. Boston are heavy favourites, yet Boston show no major injury, rest or motivation warning signs.",
+      "evaluation": {
+        "modelScore": 69,
+        "marketImpliedProb": 82,
+        "modelProjectedProb": 86,
+        "valueDelta": "+4%",
+        "stakesTier": "Moderate",
+        "stakesNote": "Eastern Conference leaders Boston (24-8) visit the 13-19 Bulls, who are battling to stay in the play-in picture.",
+        "conditionNote": "Boston's only listed concern is Devin Carter, questionable with a wrist sprain; they last played on 28 December. Chicago lost in Atlanta on 29 December and are on a back-to-back, with Jalen Smith out through a calf injury.",
+        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+        "riskFlags": [
+          "Chicago kept a close game against Atlanta and could compete early at home",
+          "Boston may reduce starters' minutes in a lopsided game",
+          "Chicago are 5-5 over their last ten games and can still produce a competitive home performance"
+        ],
+        "logicVerdict": "Boston's dominant form is supported by a rest advantage, while Chicago have lost two straight. That combination supports Boston without the usual fatigue concerns attached to heavy favourites.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 76,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Chicago are on a back-to-back after travelling from Atlanta; Boston had 29 December off and have only Devin Carter in question."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 86,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Boston have won 12 straight and lead the season series 2-0; Chicago have lost two in a row."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 58,
+            "weight": 20,
+            "advantage": "green",
+            "detail": "Boston are protecting first place in the East, while Chicago are chasing a play-in spot."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 50,
+            "weight": 15,
+            "advantage": "even",
+            "detail": "No verified off-field or personal disruptions reported for either side."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 62,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Model projects 86% for Boston versus an 82% consensus baseline."
           }
         ]
       }
     }
   ],
   "history": [
+    {
+      "slateDate": "2026-12-29",
+      "title": "Tuesday Deep-Edge Slate",
+      "generatedAt": "2026-12-29T07:01:40Z",
+      "matchups": [
+        {
+          "id": "epl-hul-lee-20261229",
+          "sport": "football",
+          "league": "Premier League",
+          "leagueBadge": "EPL",
+          "kickoff": "2026-12-29T19:30:00Z",
+          "venue": "MKM Stadium, Hull",
+          "homeTeam": {
+            "name": "Hull City",
+            "shortName": "HUL",
+            "formIndex": 55
+          },
+          "awayTeam": {
+            "name": "Leeds United",
+            "shortName": "LEE",
+            "formIndex": 60
+          },
+          "projectedWinner": "away",
+          "edgeConfidence": 55,
+          "edgeIndex": 1.94,
+          "greenTeam": {
+            "name": "Leeds United",
+            "strengths": [
+              "Captain Ethan Ampadu returns from suspension to anchor midfield",
+              "Near-full squad: only Brenden Aaronson and Mateo Joseph confirmed out",
+              "Hull's makeshift back line has no recognised fit full-back"
+            ],
+            "weaknesses": [
+              "Coming off a 2-0 defeat at Aston Villa",
+              "Anton Stach (rib) and Gabriel Gudmundsson (adductor) face late fitness checks",
+              "Road trip into a first-ever top-flight Yorkshire meeting with a hostile home crowd"
+            ]
+          },
+          "redTeam": {
+            "name": "Hull City",
+            "strengths": [
+              "Strong home form, including a 2-0 win over Tottenham this month",
+              "Took a 1-1 draw off Liverpool on Saturday",
+              "Sit two points ahead of Leeds in the top half"
+            ],
+            "weaknesses": [
+              "Around 11 players unavailable through injury and suspension",
+              "No recognised fit full-back: Coyle, Targett and Giles injured, Norton-Cuffy suspended",
+              "Top scorer Oli McBurnie (7 goals in 14) sidelined with a thigh/quad problem"
+            ]
+          },
+          "summary": "Kick-off: 29 December, 20:30 CET. Hull have been one of the season's surprise packages, but an absentee list of around 11 players, including every recognised full-back and top scorer Oli McBurnie, tilts this Yorkshire meeting toward a near-complete Leeds side with Ampadu back.",
+          "evaluation": {
+            "modelScore": 60,
+            "marketImpliedProb": 51,
+            "modelProjectedProb": 55,
+            "valueDelta": "+4%",
+            "stakesTier": "High",
+            "stakesNote": "Two places and two points apart in the Premier League top half, in the first-ever top-flight Hull v Leeds Yorkshire meeting.",
+            "conditionNote": "Hull are without Gourna-Douath and Norton-Cuffy (both suspended) plus Morita, McBurnie, Matazo, Iroegbunam, Coyle, Targett and Stroud, with Mendy and Giles doubtful; Leeds miss only Aaronson and Joseph, with Stach and Gudmundsson late calls.",
+            "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+            "riskFlags": [
+              "Draw probability is high in a tight top-half meeting",
+              "Leeds lost 2-0 at Villa last time out",
+              "Hull's home crowd and derby intensity could offset the absences"
+            ],
+            "logicVerdict": "The consensus barely separates the sides, but Hull's depleted defence, with no fit specialist full-back and no McBurnie up front, is a structural weakness that Leeds' near-full XI is built to exploit.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 78,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Hull have around 11 absentees including every recognised full-back; Leeds miss only two long-term players."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 55,
+                "weight": 25,
+                "advantage": "even",
+                "detail": "Hull's home results are strong, but their makeshift flanks are a clear target for a near-full Leeds XI."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 50,
+                "weight": 20,
+                "advantage": "even",
+                "detail": "Both sides are chasing top-half status in a high-intensity Yorkshire meeting."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 50,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "No verified off-field or personal disruptions reported for either side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 62,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model 55% vs 51% consensus baseline once Hull's absences are weighted."
+              }
+            ]
+          },
+          "actualWinner": "away",
+          "homeScore": 0,
+          "awayScore": 5,
+          "outcome": "hit"
+        },
+        {
+          "id": "nba-lal-hou-20261229",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2026-12-30T03:30:00Z",
+          "venue": "Crypto.com Arena, Los Angeles",
+          "homeTeam": {
+            "name": "Los Angeles Lakers",
+            "shortName": "LAL",
+            "formIndex": 58
+          },
+          "awayTeam": {
+            "name": "Houston Rockets",
+            "shortName": "HOU",
+            "formIndex": 74
+          },
+          "projectedWinner": "away",
+          "edgeConfidence": 60,
+          "edgeIndex": 1.72,
+          "greenTeam": {
+            "name": "Houston Rockets",
+            "strengths": [
+              "+9.2 point differential over their last five games",
+              "Won the first meeting 110-105 on November 30",
+              "Healthier rotation than a Lakers side managing Luka Doncic's quad"
+            ],
+            "weaknesses": [
+              "Inconsistent: home loss to a depleted Oklahoma City side",
+              "Road game against the West's second seed",
+              "Only one day of rest"
+            ]
+          },
+          "redTeam": {
+            "name": "Los Angeles Lakers",
+            "strengths": [
+              "24-8 record, second in the West",
+              "Austin Reaves coming off a 40-point game",
+              "Beat Memphis 110-98 to snap a two-game skid"
+            ],
+            "weaknesses": [
+              "Luka Doncic (right quad) missed the last two games and is only questionable",
+              "-4.6 point differential over the last five games",
+              "Heavy recent home defeats to Denver and Philadelphia"
+            ]
+          },
+          "summary": "Tip-off: 30 December, 04:30 CET. Houston carry the stronger recent efficiency profile into a West top-three clash, while the Lakers' outcome hinges on whether Luka Doncic returns from a quad injury that has kept him out of two games.",
+          "evaluation": {
+            "modelScore": 59,
+            "marketImpliedProb": 56,
+            "modelProjectedProb": 60,
+            "valueDelta": "+4%",
+            "stakesTier": "High",
+            "stakesNote": "Second-place Lakers vs third-place Rockets, a game and a half apart in the West, in a playoff-rematch atmosphere.",
+            "conditionNote": "Luka Doncic (right quad, injured Dec 23) missed two games and was upgraded to questionable; both teams are on one day of rest.",
+            "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+            "riskFlags": [
+              "Doncic returning at full capacity would erase most of the edge",
+              "Houston's inconsistency after a home loss to a short-handed Thunder side"
+            ],
+            "logicVerdict": "Houston's +9.2 recent differential against the Lakers' -4.6 and Doncic's uncertain status make the visitors the structurally stronger side, beyond what the consensus baseline credits.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 64,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Doncic has missed two games with a quad injury and is only questionable; Houston have no major absences reported."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 66,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Houston +9.2 vs Lakers -4.6 point differential over the last five, plus a 110-105 win in the first meeting."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 52,
+                "weight": 20,
+                "advantage": "even",
+                "detail": "High-leverage seeding game for both sides, so no motivation gap."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 50,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "No verified off-field or personal disruptions reported for either side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 60,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model 60% vs 56% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 131,
+          "awayScore": 113,
+          "outcome": "miss"
+        },
+        {
+          "id": "epl-eve-mci-20261229",
+          "sport": "football",
+          "league": "Premier League",
+          "leagueBadge": "EPL",
+          "kickoff": "2026-12-29T20:15:00Z",
+          "venue": "Hill Dickinson Stadium, Liverpool",
+          "homeTeam": {
+            "name": "Everton",
+            "shortName": "EVE",
+            "formIndex": 30
+          },
+          "awayTeam": {
+            "name": "Manchester City",
+            "shortName": "MCI",
+            "formIndex": 76
+          },
+          "projectedWinner": "away",
+          "edgeConfidence": 60,
+          "edgeIndex": 1.67,
+          "greenTeam": {
+            "name": "Manchester City",
+            "strengths": [
+              "Three straight wins across all competitions",
+              "Only Mateo Kovacic unavailable",
+              "Deep bench (Foden, Cherki, Ndiaye, Nunes) to absorb rotation"
+            ],
+            "weaknesses": [
+              "Maresca confirmed rotation for a second game in three days",
+              "Goalkeeper Donnarumma's form is under scrutiny after another error",
+              "Inconsistent away form this season"
+            ]
+          },
+          "redTeam": {
+            "name": "Everton",
+            "strengths": [
+              "James Garner back from a one-match suspension",
+              "Short absentee list",
+              "Moyes demanding a response at home"
+            ],
+            "weaknesses": [
+              "Seven Premier League games without a win",
+              "Conceded twice in each of their last five matches",
+              "Jack Grealish ineligible against his parent club and Christian Norgaard (Achilles) out"
+            ]
+          },
+          "summary": "Kick-off: 29 December, 21:15 CET. Everton's seven-game league winless run and leaky defence meet a City side on a three-game winning streak, but Maresca's openly signalled rotation keeps this a disciplined edge rather than a runaway projection.",
+          "evaluation": {
+            "modelScore": 57,
+            "marketImpliedProb": 59,
+            "modelProjectedProb": 60,
+            "valueDelta": "+1%",
+            "stakesTier": "Moderate",
+            "stakesNote": "City look to extend a three-game winning run; Everton sit five points above the drop zone under crowd pressure after being booed in a 2-0 loss to Sunderland.",
+            "conditionNote": "Second game in three days for both sides; City miss only Kovacic but will rotate; Everton lose Grealish (ineligible) and Norgaard (Achilles) and regain Garner.",
+            "offFieldNote": "No verified personal disruptions; Everton supporters booed the team during the Boxing Day loss, and Ait-Nouri is linked with a January move from City.",
+            "riskFlags": [
+              "Maresca has publicly signalled lineup rotation",
+              "Donnarumma's recent errors in goal",
+              "Everton's home reaction after crowd frustration"
+            ],
+            "logicVerdict": "Everton's defensive leak (two conceded in each of the last five) and missing creativity without Grealish outweigh City's rotation risk, leaving a slim edge over consensus.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 54,
+                "weight": 25,
+                "advantage": "even",
+                "detail": "City are near full strength but rotating on a two-day turnaround; Everton lose Grealish and Norgaard."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 70,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "City on a three-win run vs an Everton side winless in seven and conceding twice in each of their last five."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 54,
+                "weight": 20,
+                "advantage": "even",
+                "detail": "Everton are under home pressure to end a seven-game winless run, while City's openly signalled rotation slightly dilutes their intensity."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 52,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "Everton crowd unrest is a verified mood factor; no personal absences reported for either side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 52,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "Model 60% vs 59% consensus baseline; rotation keeps the gap narrow."
+              }
+            ]
+          },
+          "actualWinner": "draw",
+          "homeScore": 0,
+          "awayScore": 0,
+          "outcome": "miss"
+        },
+        {
+          "id": "nba-atl-chi-20261229",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2026-12-30T00:00:00Z",
+          "venue": "State Farm Arena, Atlanta",
+          "homeTeam": {
+            "name": "Atlanta Hawks",
+            "shortName": "ATL",
+            "formIndex": 56
+          },
+          "awayTeam": {
+            "name": "Chicago Bulls",
+            "shortName": "CHI",
+            "formIndex": 42
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 65,
+          "edgeIndex": 1.5,
+          "greenTeam": {
+            "name": "Atlanta Hawks",
+            "strengths": [
+              "18-13, fifth in the East, at home",
+              "Dyson Daniels' two-way impact (8.4 rebounds, 2.9 steals)",
+              "Nickeil Alexander-Walker averaging 20.1 points"
+            ],
+            "weaknesses": [
+              "Jalen Johnson (ankle) is out",
+              "Lost the last two, including 132-96 at San Antonio",
+              "CJ McCollum (calf) day-to-day"
+            ]
+          },
+          "redTeam": {
+            "name": "Chicago Bulls",
+            "strengths": [
+              "Josh Giddey's 8.9 assists per game",
+              "Buddy Hield shooting 46% from three",
+              "Beat Miami 143-110 last week"
+            ],
+            "weaknesses": [
+              "Patrick Williams (hamstring) and leading rebounder Jalen Smith (calf) out",
+              "Nic Claxton (foot) day-to-day",
+              "First leg of a back-to-back, with Boston next night"
+            ]
+          },
+          "summary": "Tip-off: 30 December, 01:00 CET. Both sides are banged up, but Chicago's frontcourt is hit harder and they play the first night of a back-to-back, keeping Atlanta's home edge intact despite Jalen Johnson's absence.",
+          "evaluation": {
+            "modelScore": 55,
+            "marketImpliedProb": 64,
+            "modelProjectedProb": 65,
+            "valueDelta": "+1%",
+            "stakesTier": "Moderate",
+            "stakesNote": "Fifth-place Atlanta vs tenth-place Chicago in an East play-in-zone battle; the Bulls face Boston the following night.",
+            "conditionNote": "Atlanta: Jalen Johnson, Mouhamed Gueye, Asa Newell, Aaron Wiggins out, McCollum day-to-day. Chicago: Patrick Williams and Jalen Smith out, Claxton day-to-day, on the front end of a back-to-back.",
+            "offFieldNote": "Atlanta's Corey Kispert is listed day-to-day for personal reasons; no other verified off-field disruptions.",
+            "riskFlags": [
+              "Jalen Johnson's absence trims Atlanta's ceiling",
+              "Atlanta lost their last two, including a 36-point defeat in San Antonio"
+            ],
+            "logicVerdict": "Chicago's missing frontcourt bodies and back-to-back load management are a bigger structural hit than Atlanta's own absences, which keeps the hosts marginally above consensus.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 58,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Bulls lose their top rebounder and Williams and start a back-to-back; Hawks are without Jalen Johnson."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 56,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Hawks 18-13 with an 8-7 home record vs a 13-18 Bulls side that has lost three of five."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 56,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Bulls may manage minutes with Boston up next; Hawks need to stop a two-game slide."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 48,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "Kispert is day-to-day for verified personal reasons on Atlanta's side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 52,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "Model 65% vs 64% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 112,
+          "awayScore": 111,
+          "outcome": "hit"
+        },
+        {
+          "id": "nba-ind-lac-20261229",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2026-12-30T00:00:00Z",
+          "venue": "Gainbridge Fieldhouse, Indianapolis",
+          "homeTeam": {
+            "name": "Indiana Pacers",
+            "shortName": "IND",
+            "formIndex": 64
+          },
+          "awayTeam": {
+            "name": "LA Clippers",
+            "shortName": "LAC",
+            "formIndex": 15
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 74,
+          "edgeIndex": 1.37,
+          "greenTeam": {
+            "name": "Indiana Pacers",
+            "strengths": [
+              "8-4 in December with the league's best three-point percentage (.420) this month",
+              "Third in offensive rating (120.1) in December",
+              "Start of a four-game homestand; beat the Clippers 132-124 on Dec 20"
+            ],
+            "weaknesses": [
+              "Tyrese Haliburton (leg) out",
+              "Pascal Siakam day-to-day for personal reasons",
+              "Heavy loss in Denver on the second night of a back-to-back"
+            ]
+          },
+          "redTeam": {
+            "name": "LA Clippers",
+            "strengths": [
+              "Brandon Ingram adds 16.1 points per game",
+              "Brook Lopez shooting 43.9% from three",
+              "Beat Golden State last week"
+            ],
+            "weaknesses": [
+              "6-25 overall and 1-10 in their last 11",
+              "Bradley Beal (knee) out; Darius Garland (ankle) questionable",
+              "Four-game road losing streak"
+            ]
+          },
+          "summary": "Tip-off: 30 December, 01:00 CET. Indiana come home in their best offensive stretch of the season to face a Clippers side that has won once in 11 games and may again be without Darius Garland.",
+          "evaluation": {
+            "modelScore": 63,
+            "marketImpliedProb": 70,
+            "modelProjectedProb": 74,
+            "valueDelta": "+4%",
+            "stakesTier": "Moderate",
+            "stakesNote": "Ninth-place Pacers need wins to climb the East; the Clippers are 14th in the West with little left to chase.",
+            "conditionNote": "Pacers expect Aaron Nesmith and Johnny Furphy back, Haliburton remains out; Clippers miss Beal and Jordan Miller, with Garland, Isaiah Jackson and Baba Miller day-to-day.",
+            "offFieldNote": "Pacers forward Pascal Siakam has missed time for verified personal reasons and is day-to-day; no disruptions reported for the Clippers.",
+            "riskFlags": [
+              "Siakam's availability is uncertain",
+              "Garland's return would lift the Clippers' creation"
+            ],
+            "logicVerdict": "Indiana's December offence against a Clippers side in free fall is a large structural gap, and the returns of Nesmith and Furphy offset the Siakam uncertainty.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 62,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Nesmith and Furphy return for Indiana; the Clippers miss Beal and may lack Garland again."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 76,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Pacers lead the league in December three-point shooting; Clippers 1-10 in their last 11."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 62,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Indiana chasing the play-in on home soil vs a Clippers side out of contention."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 44,
+                "weight": 15,
+                "advantage": "red",
+                "detail": "Siakam's verified personal absence is a live concern for Indiana."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 60,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model 74% vs 70% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 120,
+          "awayScore": 118,
+          "outcome": "hit"
+        }
+      ]
+    },
     {
       "slateDate": "2026-12-28",
       "title": "Monday Deep-Edge Slate",
