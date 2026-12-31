@@ -1,88 +1,88 @@
 {
   "schemaVersion": 2,
-  "slateDate": "2026-12-30",
-  "generatedAt": "2026-12-30T13:26:24Z",
-  "title": "Wednesday Deep-Edge Slate",
+  "slateDate": "2026-12-31",
+  "generatedAt": "2026-12-31T06:58:46Z",
+  "title": "Thursday Deep-Edge Slate",
   "methodologyVersion": "EdgeModel v2.0",
   "matchups": [
     {
-      "id": "epl-avl-liv-20261230",
-      "sport": "football",
-      "league": "Premier League",
-      "leagueBadge": "EPL",
-      "kickoff": "2026-12-30T20:15:00Z",
-      "venue": "Villa Park, Birmingham",
+      "id": "nba-min-den-20261231",
+      "sport": "basketball",
+      "league": "NBA",
+      "leagueBadge": "NBA",
+      "kickoff": "2026-12-31T21:00:00Z",
+      "venue": "Target Center, Minneapolis",
       "homeTeam": {
-        "name": "Aston Villa",
-        "shortName": "AVL",
-        "formIndex": 78
+        "name": "Minnesota Timberwolves",
+        "shortName": "MIN",
+        "formIndex": 66
       },
       "awayTeam": {
-        "name": "Liverpool",
-        "shortName": "LIV",
-        "formIndex": 57
+        "name": "Denver Nuggets",
+        "shortName": "DEN",
+        "formIndex": 65
       },
       "projectedWinner": "home",
-      "edgeConfidence": 44,
-      "edgeIndex": 2.5,
+      "edgeConfidence": 56,
+      "edgeIndex": 2.12,
       "greenTeam": {
-        "name": "Aston Villa",
+        "name": "Minnesota Timberwolves",
         "strengths": [
-          "Three straight league wins: 6-0 at Coventry, 2-0 at Chelsea and 2-0 at home to Leeds",
-          "Unbeaten in 13 Premier League matches",
-          "Stable squad and dugout after Unai Emery's new five-year contract"
+          "Beat Denver 113-101 on Monday and won the rebounding battle 56-37",
+          "Fourth in the West at 22-12 with a +6.6 point differential",
+          "Rudy Gobert collected 20 rebounds in the first meeting"
         ],
         "weaknesses": [
-          "João Gomes serves the final match of his suspension",
-          "Leon Goretzka and Amadou Onana remain injured",
-          "Alysson and Victor Lindelöf face late fitness checks"
+          "Six players ruled out, including Anthony Edwards and Jonathan Kuminga",
+          "Committed 21 turnovers in the first meeting",
+          "Only 10-8 at home this season"
         ]
       },
       "redTeam": {
-        "name": "Liverpool",
+        "name": "Denver Nuggets",
         "strengths": [
-          "Fifth with 30 points, two ahead of Villa",
-          "Ronald Araújo returns from suspension",
-          "Giovanni Leoni is back in the matchday squad"
+          "Won four straight before the loss to Minnesota",
+          "Nikola Jokic and Jamal Murray remain available",
+          "Take better care of the ball than Minnesota"
         ],
         "weaknesses": [
-          "Illness has spread through the squad, with Van Dijk and Gravenberch in doubt",
-          "Milos Kerkez is suspended",
-          "Iraola has criticised Liverpool's recent wastefulness in front of goal"
+          "Rui Hachimura and Derrick Jones Jr. are out, thinning the wing rotation",
+          "Seventh in the West at 18-13",
+          "Allowed 114.2 points per game, far more than Minnesota"
         ]
       },
-      "summary": "Kick-off: 30 December, 21:15 CET. Aston Villa arrive with three consecutive league wins and a 13-match unbeaten Premier League run, while Liverpool come to Villa Park after a week disrupted by illness. The consensus sees an even contest, but Liverpool's availability problems give the hosts the clearer path to victory.",
+      "summary": "Kick-off: 31 December, 22:00 CET. Minnesota host Denver three days after beating them 113-101 by dominating the boards, and the visitors' wing rotation has thinned further since then. Although the consensus marginally favours Denver, Minnesota's defensive and rebounding advantages make the rematch lean towards the home side.",
       "evaluation": {
-        "modelScore": 63,
-        "marketImpliedProb": 38,
-        "modelProjectedProb": 44,
-        "valueDelta": "+6%",
+        "modelScore": 61,
+        "marketImpliedProb": 45,
+        "modelProjectedProb": 56,
+        "valueDelta": "+11%",
         "stakesTier": "High",
-        "stakesNote": "Fifth-placed Liverpool (30 points) visit sixth-placed Villa (28) in a direct fight for a top-four position before the new year.",
-        "conditionNote": "Liverpool miss suspended Milos Kerkez plus Conor Bradley, Wataru Endo and Hugo Ekitike; Van Dijk, Gravenberch, Barcola and Gakpo are doubtful after a squad illness outbreak, while Araújo returns. Villa are without suspended João Gomes and injured Goretzka and Onana, with Alysson and Lindelöf late calls.",
-        "offFieldNote": "Villa winger Alysson missed the Boxing Day win for personal reasons and is a late decision; Liverpool have no verified off-field or personal disruptions.",
+        "stakesNote": "Northwest Division rivals: fourth-placed Minnesota (22-12) host seventh-placed Denver (18-13), with Denver only narrowly ahead of a crowded group chasing the playoff places.",
+        "conditionNote": "Both teams last played on 28 December and have had equal rest. Minnesota are without Anthony Edwards, Jonathan Kuminga, Joan Beringer, Jaylen Clark, Bones Hyland and Terrence Shannon Jr.; Denver miss Rui Hachimura, Derrick Jones Jr., Spencer Jones and Trevon Brazile.",
+        "offFieldNote": "Denver missed DeMar DeRozan for personal reasons in Monday's meeting between the teams.",
         "riskFlags": [
-          "Villa's own midfield is thinned by Gomes's suspension and Goretzka's injury",
-          "Several ill Liverpool players could return in time for kick-off",
-          "A tight top-six meeting carries a meaningful draw probability"
+          "Minnesota must create scoring without Anthony Edwards and Jonathan Kuminga",
+          "Denver can force turnovers after Minnesota gave the ball away 21 times on Monday",
+          "Nikola Jokic can still control stretches of the game inside"
         ],
-        "logicVerdict": "Villa's sustained league momentum meets a Liverpool side whose preparation has been disrupted by illness and which also loses Kerkez to suspension. That asymmetry favours the home side more than the near-even consensus suggests.",
+        "logicVerdict": "Minnesota's rebounding edge already decided the first meeting, and Denver now lack two wings who would normally match up with Jaden McDaniels. That makes Minnesota more likely to win than the consensus indicates.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 68,
+            "score": 52,
             "weight": 25,
-            "advantage": "green",
-            "detail": "Liverpool have been disrupted by illness and miss Kerkez, whereas Villa remain competitive despite missing Gomes and Goretzka."
+            "advantage": "even",
+            "detail": "Both rotations are depleted, with equal rest since Monday, but Denver have lost additional wing defenders since their defeat."
           },
           {
             "key": "form_tactics",
             "label": "Form & Tactics",
-            "score": 76,
+            "score": 68,
             "weight": 25,
             "advantage": "green",
-            "detail": "Villa have won three straight league games and are unbeaten in 13; Liverpool have drawn two of their last three league outings."
+            "detail": "Minnesota won 113-101 at Denver, outrebounded the Nuggets 56-37 and concede far fewer points per game over the season."
           },
           {
             "key": "stakes",
@@ -90,113 +90,112 @@
             "score": 53,
             "weight": 20,
             "advantage": "even",
-            "detail": "Both sides are directly contesting a top-four place, with Liverpool two points ahead of Villa."
+            "detail": "Both Northwest Division teams are fighting for Western Conference position, with Minnesota three places above Denver."
           },
           {
             "key": "off_field",
             "label": "Off-Field & Personal",
-            "score": 46,
+            "score": 50,
             "weight": 15,
             "advantage": "even",
-            "detail": "Villa may again be without Alysson, who missed the previous match for personal reasons."
+            "detail": "DeMar DeRozan missed Monday's meeting for personal reasons; no current disruption is confirmed for either side."
           },
           {
             "key": "market_edge",
             "label": "Model vs Consensus",
-            "score": 66,
+            "score": 83,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model projects 44% for Villa versus a 38% consensus baseline."
+            "detail": "Model projects 56% for Minnesota Timberwolves versus a 45% consensus baseline."
           }
         ]
       }
     },
     {
-      "id": "epl-cov-bre-20261230",
-      "sport": "football",
-      "league": "Premier League",
-      "leagueBadge": "EPL",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "venue": "Coventry Building Society Arena, Coventry",
+      "id": "nba-okc-mia-20261231",
+      "sport": "basketball",
+      "league": "NBA",
+      "leagueBadge": "NBA",
+      "kickoff": "2027-01-01T01:00:00Z",
+      "venue": "Paycom Center, Oklahoma City",
       "homeTeam": {
-        "name": "Coventry City",
-        "shortName": "COV",
-        "formIndex": 35
+        "name": "Oklahoma City Thunder",
+        "shortName": "OKC",
+        "formIndex": 79
       },
       "awayTeam": {
-        "name": "Brentford",
-        "shortName": "BRE",
-        "formIndex": 62
+        "name": "Miami Heat",
+        "shortName": "MIA",
+        "formIndex": 32
       },
-      "projectedWinner": "away",
-      "edgeConfidence": 60,
-      "edgeIndex": 1.74,
+      "projectedWinner": "home",
+      "edgeConfidence": 61,
+      "edgeIndex": 1.79,
       "greenTeam": {
-        "name": "Brentford",
+        "name": "Oklahoma City Thunder",
         "strengths": [
-          "Seventh with 26 points and only 17 goals conceded in 17 league games",
-          "Goalkeeper Caoimhín Kelleher returns after serving his suspension",
-          "Four days of rest since the 0-0 draw at Ipswich"
+          "Won four straight and eight of their last ten",
+          "9-5 at home this season",
+          "Shai Gilgeous-Alexander has averaged 32.3 points over the last five games"
         ],
         "weaknesses": [
-          "Mathias Jensen misses out with a knock",
-          "Collins, Hickey and Wilson are not yet ready for selection",
-          "Winless in the last two league games, losing 4-1 at home to Newcastle before drawing at Ipswich"
+          "Without Chet Holmgren, Jalen Williams, Ajay Mitchell, Cason Wallace and Thomas Sorber",
+          "Lost the first meeting to Miami, when both teams missed star players"
         ]
       },
       "redTeam": {
-        "name": "Coventry City",
+        "name": "Miami Heat",
         "strengths": [
-          "Desperate to build a buffer above the relegation zone",
-          "Home crowd for Coventry's final match of 2026",
-          "Held Bournemouth to a 1-1 draw on 19 December"
+          "No players listed on the latest injury report",
+          "Full-strength frontcourt with Giannis Antetokounmpo and Bam Adebayo",
+          "Third in the East at 20-13"
         ],
         "weaknesses": [
-          "Conceded nine goals across their last two home games",
-          "Taiwo Awoniyi, Haji Wright and Josh Eccles are out; Caleb Yirenkyi is suspended",
-          "Only one win in their last five league matches"
+          "Lost four consecutive games",
+          "Allowed 128 points per game over their last five",
+          "7-8 away from home"
         ]
       },
-      "summary": "Kick-off: 30 December, 20:30 CET. Coventry have conceded 37 league goals, including nine in their last two home matches, and lose several attacking and midfield options tonight. Brentford, seventh in the table, regain their first-choice goalkeeper and should control this matchup.",
+      "summary": "Kick-off: 1 January, 02:00 CET. Oklahoma City arrive on a four-game winning run while Miami have lost four straight amid serious defensive problems. The Thunder's long injury list keeps the consensus close, but Miami's current defensive form gives the hosts a stronger chance than that consensus suggests.",
       "evaluation": {
-        "modelScore": 61,
-        "marketImpliedProb": 55,
-        "modelProjectedProb": 60,
-        "valueDelta": "+5%",
-        "stakesTier": "Moderate",
-        "stakesNote": "Seventh-placed Brentford are pursuing European qualification, while 16th-placed Coventry sit just three points above the relegation zone.",
-        "conditionNote": "Coventry are without Awoniyi, Haji Wright and Eccles through injury and Yirenkyi through suspension, with Jack Rudoni also under assessment. Brentford miss Jensen, Collins, Hickey, Wilson, Schuster and Rico Henry, but Kelleher returns; Brentford have had four days off since their last match and Coventry three.",
+        "modelScore": 59,
+        "marketImpliedProb": 54,
+        "modelProjectedProb": 61,
+        "valueDelta": "+7%",
+        "stakesTier": "High",
+        "stakesNote": "Eighth-placed Oklahoma City (19-14) are trying to secure a direct Western playoff position, while third-placed Miami (20-13) want to stop a slide that threatens their standing in the East.",
+        "conditionNote": "Both teams played on 29 December. Oklahoma City remain without Chet Holmgren, Jalen Williams, Ajay Mitchell, Cason Wallace and Thomas Sorber; Miami have no injury designations on the latest report and travel west from Dallas.",
         "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
         "riskFlags": [
-          "Brentford's own list of defensive absentees is lengthy",
-          "Coventry's survival needs could produce an unusually aggressive home performance",
-          "Brentford lost 4-1 at home to Newcastle in their recent run"
+          "Miami are fully available and can punish Oklahoma City's depleted frontcourt",
+          "Oklahoma City's winning run included several weaker opponents",
+          "A desperate Miami side may correct its perimeter defence"
         ],
-        "logicVerdict": "Coventry's defensive problems and depleted attack outweigh Brentford's own absences, and Kelleher's return restores stability in goal.",
+        "logicVerdict": "Miami's perimeter defence has collapsed over four consecutive defeats, whereas Oklahoma City have stabilised despite their absences. Home court and that contrast in form outweigh Miami's advantage in availability.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 61,
+            "score": 40,
             "weight": 25,
-            "advantage": "green",
-            "detail": "Coventry miss Awoniyi, Wright, Eccles and suspended Yirenkyi; Brentford have several defenders out but regain Kelleher and have an extra rest day."
+            "advantage": "red",
+            "detail": "Miami are fully available while Oklahoma City miss five key rotation players, although both teams have equal rest."
           },
           {
             "key": "form_tactics",
             "label": "Form & Tactics",
-            "score": 72,
+            "score": 78,
             "weight": 25,
             "advantage": "green",
-            "detail": "Brentford have conceded 17 league goals; Coventry have conceded 37, including nine in their last two home games."
+            "detail": "Oklahoma City have won four straight; over the last five Miami allowed 128 points per game and lost their last four."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
-            "score": 52,
+            "score": 58,
             "weight": 20,
-            "advantage": "even",
-            "detail": "Coventry's survival fight gives them urgency, while Brentford want to protect seventh place and their European hopes."
+            "advantage": "green",
+            "detail": "Eighth-placed Oklahoma City need to protect a direct playoff place, while Miami are also under pressure to end their losing run."
           },
           {
             "key": "off_field",
@@ -209,108 +208,213 @@
           {
             "key": "market_edge",
             "label": "Model vs Consensus",
-            "score": 66,
+            "score": 71,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model projects 60% for Brentford versus a 55% consensus baseline."
+            "detail": "Model projects 61% for Oklahoma City Thunder versus a 54% consensus baseline."
           }
         ]
       }
     },
     {
-      "id": "epl-ful-ars-20261230",
-      "sport": "football",
-      "league": "Premier League",
-      "leagueBadge": "EPL",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "venue": "Craven Cottage, London",
+      "id": "nba-ind-orl-20261231",
+      "sport": "basketball",
+      "league": "NBA",
+      "leagueBadge": "NBA",
+      "kickoff": "2026-12-31T20:00:00Z",
+      "venue": "Gainbridge Fieldhouse, Indianapolis",
       "homeTeam": {
-        "name": "Fulham",
-        "shortName": "FUL",
-        "formIndex": 25
+        "name": "Indiana Pacers",
+        "shortName": "IND",
+        "formIndex": 72
       },
       "awayTeam": {
-        "name": "Arsenal",
-        "shortName": "ARS",
-        "formIndex": 76
+        "name": "Orlando Magic",
+        "shortName": "ORL",
+        "formIndex": 48
       },
-      "projectedWinner": "away",
-      "edgeConfidence": 68,
-      "edgeIndex": 1.54,
+      "projectedWinner": "home",
+      "edgeConfidence": 62,
+      "edgeIndex": 1.69,
       "greenTeam": {
-        "name": "Arsenal",
+        "name": "Indiana Pacers",
         "strengths": [
-          "League leaders on 38 points, three ahead of Manchester City",
-          "Near-full squad, with Timber apparently avoiding injury",
-          "Fulham have won only one of their last 16 meetings against Arsenal"
+          "9-4 during December",
+          "Came from 23 points down to beat the LA Clippers 120-118 on Tuesday",
+          "Pascal Siakam scored 26 points in his return"
         ],
         "weaknesses": [
-          "Bukayo Saka remains doubtful with a thigh injury",
-          "Four consecutive draws in away league games",
-          "Fulham's relegation fight makes this a highly motivated London derby"
+          "Tyrese Haliburton, Quenton Jackson and Ben Sheppard are out",
+          "Only 7-7 at home",
+          "Ninth in the East at 15-18"
         ]
       },
       "redTeam": {
-        "name": "Fulham",
+        "name": "Orlando Magic",
         "strengths": [
-          "Home advantage in a West London derby",
-          "High motivation to escape the relegation zone",
-          "Arsenal have repeatedly dropped points away from home"
+          "17-15 overall and 12-6 on the road",
+          "Sixth place in the East, three places above Indiana",
+          "Desmond Bane and Jalen Suggs are probable starters"
         ],
         "weaknesses": [
-          "Three straight league defeats by a combined 9-0",
-          "Winless in nine league games and 18th in the table",
-          "Manager Álvaro Arbeloa is under serious pressure"
+          "Paolo Banchero and Franz Wagner are both out",
+          "Lost 102-79 at Charlotte, shooting 4-for-32 from three",
+          "Six players ruled out in total"
         ]
       },
-      "summary": "Kick-off: 30 December, 20:30 CET. League leaders Arsenal visit Craven Cottage with a chance to extend their advantage after Manchester City dropped points. Fulham have lost their last three league games without scoring, and public pressure on head coach Álvaro Arbeloa adds to their instability.",
+      "summary": "Kick-off: 31 December, 21:00 CET. Indiana continue their homestand after a dramatic comeback win, while Orlando arrive without both Paolo Banchero and Franz Wagner. The Magic have the better road record, but their latest offensive collapse leaves Indiana with the clearer route to victory.",
       "evaluation": {
-        "modelScore": 70,
-        "marketImpliedProb": 62,
-        "modelProjectedProb": 68,
-        "valueDelta": "+6%",
+        "modelScore": 63,
+        "marketImpliedProb": 57,
+        "modelProjectedProb": 62,
+        "valueDelta": "+5%",
         "stakesTier": "High",
-        "stakesNote": "Arsenal can build on a three-point lead at the top after Manchester City drew 0-0 at Everton, while 18th-placed Fulham are fighting to leave the relegation zone.",
-        "conditionNote": "Arsenal's only main first-team doubt is Bukayo Saka, who has been out since mid-October, and Jurriën Timber appears to have avoided injury. Fulham are without Sessegnon, Oscar Bobb, Josh King and Benjamin Lecomte; Arsenal last played on 27 December and Fulham on 26 December.",
-        "offFieldNote": "The Guardian reported that Fulham have considered Vítor Pereira as a replacement for Álvaro Arbeloa after supporters called for the head coach to be dismissed following the 4-0 home defeat to Brighton.",
+        "stakesNote": "Ninth-placed Indiana (15-18) host sixth-placed Orlando (17-15) and also need to stay ahead of Charlotte, who are only half a game behind the Pacers.",
+        "conditionNote": "Both teams played on Tuesday. Orlando are without Banchero, Wagner, Goga Bitadze, Jonathan Isaac, Izaiyah Nelson and Noah Penda; Indiana miss Haliburton, Jackson and Sheppard, with T.J. McConnell questionable.",
+        "offFieldNote": "Pascal Siakam returned on Tuesday from a one-game absence for personal reasons and scored 26 points; no further disruption is reported.",
         "riskFlags": [
-          "Arsenal have drawn their last four away league matches",
-          "Saka's absence reduces Arsenal's attacking options",
-          "Fulham could rally in a must-win relegation derby"
+          "Orlando's 79-point outing may prove an isolated shooting failure",
+          "Orlando are 12-6 away from home this season",
+          "T.J. McConnell is questionable with a hamstring issue"
         ],
-        "logicVerdict": "Arsenal can respond immediately to Manchester City's dropped points, while Fulham's goalless losing run and coaching uncertainty make a home recovery unlikely.",
+        "logicVerdict": "Indiana's December momentum and Siakam's return coincide with Orlando losing both of its main forwards. Without Banchero and Wagner, Orlando struggled to generate offence in their previous game.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 64,
+            "score": 66,
             "weight": 25,
             "advantage": "green",
-            "detail": "Bukayo Saka is Arsenal's only major doubt among regular starters, while Fulham are without Sessegnon, Bobb and Josh King."
+            "detail": "Orlando miss six players including Banchero and Wagner, a heavier loss than Indiana's absences, although Indiana also lack Haliburton."
           },
           {
             "key": "form_tactics",
             "label": "Form & Tactics",
-            "score": 80,
+            "score": 72,
             "weight": 25,
             "advantage": "green",
-            "detail": "Fulham have lost three straight league games 9-0 on aggregate and are winless in nine; Arsenal sit top of the table."
+            "detail": "Indiana are 9-4 in December and just completed a 23-point comeback, while Orlando scored only 79 points at Charlotte."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
-            "score": 62,
+            "score": 53,
             "weight": 20,
-            "advantage": "green",
-            "detail": "With Manchester City held on Tuesday, Arsenal can extend their title lead tonight."
+            "advantage": "even",
+            "detail": "Indiana are defending a place above the surging Hornets, and Orlando want to protect their sixth position in the East."
           },
           {
             "key": "off_field",
             "label": "Off-Field & Personal",
-            "score": 75,
+            "score": 54,
+            "weight": 15,
+            "advantage": "even",
+            "detail": "Pascal Siakam is back for Indiana after missing one game for personal reasons."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 65,
             "weight": 15,
             "advantage": "green",
-            "detail": "Fulham head coach Álvaro Arbeloa is under pressure after reports that the club has identified possible replacements."
+            "detail": "Model projects 62% for Indiana Pacers versus a 57% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nba-sac-bkn-20261231",
+      "sport": "basketball",
+      "league": "NBA",
+      "leagueBadge": "NBA",
+      "kickoff": "2026-12-31T23:00:00Z",
+      "venue": "Golden 1 Center, Sacramento",
+      "homeTeam": {
+        "name": "Sacramento Kings",
+        "shortName": "SAC",
+        "formIndex": 18
+      },
+      "awayTeam": {
+        "name": "Brooklyn Nets",
+        "shortName": "BKN",
+        "formIndex": 42
+      },
+      "projectedWinner": "away",
+      "edgeConfidence": 67,
+      "edgeIndex": 1.58,
+      "greenTeam": {
+        "name": "Brooklyn Nets",
+        "strengths": [
+          "Julius Randle scored 26 points in the last game",
+          "Only Nolan Traoré is out through injury among the main roster",
+          "8-2 against teams with bottom-ten net ratings"
+        ],
+        "weaknesses": [
+          "Lost the first two games of a five-game West Coast trip",
+          "12-21 overall",
+          "Last away win came on 14 December"
+        ]
+      },
+      "redTeam": {
+        "name": "Sacramento Kings",
+        "strengths": [
+          "Finish a four-game homestand and have motivation to respond",
+          "Darius Acuff Jr. scored 28 and 37 points in the first two games of the homestand"
+        ],
+        "weaknesses": [
+          "4-27 overall and 2-16 at home",
+          "Lost five straight, most recently 128-85 to Philadelphia",
+          "Playing under an interim coach after firing Doug Christie"
+        ]
+      },
+      "summary": "Kick-off: 1 January, 00:00 CET. Brooklyn's two-game road losing streak looks minor beside Sacramento's five straight defeats and 2-16 home record. With a healthier roster and a Kings team still struggling under an interim coach, the Nets should take the third game of their western trip.",
+      "evaluation": {
+        "modelScore": 66,
+        "marketImpliedProb": 61,
+        "modelProjectedProb": 67,
+        "valueDelta": "+6%",
+        "stakesTier": "Low",
+        "stakesNote": "Brooklyn are 13th in the East and Sacramento last in the West, so immediate playoff consequences are limited; fatigue from Brooklyn's road trip is the more relevant concern.",
+        "conditionNote": "Both teams played on Tuesday. Brooklyn are on a five-game road trip but only Nolan Traoré is injured beyond two-way assignments; Sacramento are without Gabe Vincent, Leaky Black and Ben Simmons, with De'Andre Hunter and Keegan Murray questionable.",
+        "offFieldNote": "Sacramento fired Doug Christie earlier in the season, and interim coach Mike Woodson publicly criticised his starters after Tuesday's 43-point defeat.",
+        "riskFlags": [
+          "Brooklyn have lost both games of their current road trip",
+          "Sacramento could respond strongly at home after the public criticism",
+          "Hunter and Murray may return for the Kings"
+        ],
+        "logicVerdict": "Sacramento have a 2-16 home record and an unsettled coaching situation, while Brooklyn arrive with almost their entire main roster available. The gap is wider than Brooklyn's recent road results suggest.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 68,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Brooklyn's main roster is healthier, though they are midway through a western road trip; Sacramento have several injured or questionable players."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 76,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Sacramento have lost five straight and are 2-16 at home, while Brooklyn are 8-2 against teams in the bottom ten by net rating."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 48,
+            "weight": 20,
+            "advantage": "even",
+            "detail": "Neither team is close to the playoff places, and Sacramento have a strong urge to respond after a 43-point home defeat."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 68,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Sacramento are under interim coach Mike Woodson after dismissing Doug Christie, and Woodson sharply criticised his starters."
           },
           {
             "key": "market_edge",
@@ -318,13 +422,559 @@
             "score": 68,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model projects 68% for Arsenal versus a 62% consensus baseline."
+            "detail": "Model projects 67% for Brooklyn Nets versus a 61% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ksa-itt-taa-20261231",
+      "sport": "football",
+      "league": "Saudi Pro League",
+      "leagueBadge": "SPL",
+      "kickoff": "2026-12-31T17:00:00Z",
+      "venue": "Prince Abdullah Al-Faisal Stadium, Jeddah",
+      "homeTeam": {
+        "name": "Al Ittihad",
+        "shortName": "ITT",
+        "formIndex": 68
+      },
+      "awayTeam": {
+        "name": "Al Taawoun",
+        "shortName": "TAA",
+        "formIndex": 60
+      },
+      "projectedWinner": "home",
+      "edgeConfidence": 68,
+      "edgeIndex": 1.51,
+      "greenTeam": {
+        "name": "Al Ittihad",
+        "strengths": [
+          "Unbeaten at home in the league: five wins and three draws",
+          "Won the last four meetings against Al Taawoun",
+          "Youssef En-Nesyri has 14 goals in all competitions"
+        ],
+        "weaknesses": [
+          "Drew three of four December league matches before today",
+          "Mukhtar Ali and Hamed Al-Ghamdi are unavailable",
+          "Conceded four goals in a 4-4 draw with Al Shabab last time out"
+        ]
+      },
+      "redTeam": {
+        "name": "Al Taawoun",
+        "strengths": [
+          "Took seven points from nine available in their last three league games",
+          "Beat Al Faysali 2-0 last time out, with two goals from Younes El Bahraoui"
+        ],
+        "weaknesses": [
+          "16th with only 11 league goals scored",
+          "Just two points from eight away games and no away wins",
+          "Bassam Al Hurayji is suspended"
+        ]
+      },
+      "summary": "Kick-off: 31 December, 18:00 CET. Al Ittihad return from the break unbeaten at home this season and have won four consecutive meetings with Al Taawoun. The visitors have improved recently, but their inability to win away and their lack of goals leave the hosts as the stronger side in Jeddah.",
+      "evaluation": {
+        "modelScore": 58,
+        "marketImpliedProb": 62,
+        "modelProjectedProb": 68,
+        "valueDelta": "+6%",
+        "stakesTier": "High",
+        "stakesNote": "Fifth-placed Al Ittihad (33 points) want to close the gap to the top four, while 16th-placed Al Taawoun (12 points) need every point in their fight against relegation.",
+        "conditionNote": "Both sides return after a break in the league schedule. Al Ittihad miss Mukhtar Ali and Hamed Al-Ghamdi, with Hassan Kadesh short of full fitness; Al Taawoun are without Fahad Al-Rashidi, Saif Rajab and suspended Bassam Al Hurayji.",
+        "offFieldNote": "Al Ittihad coach Jens Wissing said Georginio Wijnaldum is out of the side for technical reasons and told him he was not mentally ready for recent matches.",
+        "riskFlags": [
+          "Al Ittihad's frequent draws remain a concern, including three in four December league games",
+          "Al Taawoun have improved over their last three matches",
+          "The absence of Mukhtar Ali weakens the hosts' midfield balance"
+        ],
+        "logicVerdict": "Al Ittihad's unbeaten home record and recent dominance over these opponents meet a side that has not won away all season. The hosts' own absences limit the margin, but the overall balance still favours them.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 48,
+            "weight": 25,
+            "advantage": "even",
+            "detail": "Al Ittihad are without Mukhtar Ali and several players are short of fitness, while Al Taawoun also miss two injured players and a suspended one."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 74,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Al Ittihad are unbeaten at home and have won four straight against Al Taawoun, who have taken only two points from eight away games."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 52,
+            "weight": 20,
+            "advantage": "even",
+            "detail": "Al Ittihad are chasing a top-four place and Al Taawoun are fighting relegation, giving both teams strong motivation."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 45,
+            "weight": 15,
+            "advantage": "even",
+            "detail": "Wijnaldum remains outside Al Ittihad's plans after his coach explained that the midfielder felt mentally unready."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 68,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Model projects 68% for Al Ittihad versus a 62% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nba-atl-mil-20261231",
+      "sport": "basketball",
+      "league": "NBA",
+      "leagueBadge": "NBA",
+      "kickoff": "2026-12-31T20:00:00Z",
+      "venue": "State Farm Arena, Atlanta",
+      "homeTeam": {
+        "name": "Atlanta Hawks",
+        "shortName": "ATL",
+        "formIndex": 64
+      },
+      "awayTeam": {
+        "name": "Milwaukee Bucks",
+        "shortName": "MIL",
+        "formIndex": 12
+      },
+      "projectedWinner": "home",
+      "edgeConfidence": 83,
+      "edgeIndex": 1.22,
+      "greenTeam": {
+        "name": "Atlanta Hawks",
+        "strengths": [
+          "Fifth in the East at 19-13 and 9-7 at home",
+          "Won three straight against Milwaukee",
+          "Dyson Daniels leads the league with 3.0 steals per game"
+        ],
+        "weaknesses": [
+          "Jalen Johnson is out with an ankle sprain",
+          "Inconsistent recently, including a 132-96 loss to San Antonio",
+          "Aaron Wiggins and Mouhamed Gueye are also unavailable"
+        ]
+      },
+      "redTeam": {
+        "name": "Milwaukee Bucks",
+        "strengths": [
+          "Rookie Brayden Burries scored 24 points in the last game"
+        ],
+        "weaknesses": [
+          "Lost 11 consecutive games and only 1-16 away",
+          "Myles Turner, Kyle Kuzma, Jaime Jaquez Jr. and Ryan Rollins are out",
+          "Worst net rating in the league over the last ten games"
+        ]
+      },
+      "summary": "Kick-off: 31 December, 21:00 CET. Atlanta host a Milwaukee side on an 11-game losing streak that is further weakened by injuries. The Hawks are missing Jalen Johnson, which limits any claim beyond an already high consensus, but they remain by far the stronger team.",
+      "evaluation": {
+        "modelScore": 69,
+        "marketImpliedProb": 79,
+        "modelProjectedProb": 83,
+        "valueDelta": "+4%",
+        "stakesTier": "Moderate",
+        "stakesNote": "Fifth-placed Atlanta (19-13) are protecting a top-six Eastern place, whereas Milwaukee (5-29) are last in the East and looking simply to end their losing run.",
+        "conditionNote": "Both teams played on Tuesday. Milwaukee are without Myles Turner, Kyle Kuzma, Jaime Jaquez Jr. and Ryan Rollins; Atlanta miss Jalen Johnson, Aaron Wiggins, Mouhamed Gueye, Asa Newell and Henri Veesaar, while CJ McCollum returned on Tuesday.",
+        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+        "riskFlags": [
+          "Atlanta are still without Jalen Johnson",
+          "Atlanta's recent performances have been uneven",
+          "The short price leaves little room for additional value"
+        ],
+        "logicVerdict": "Atlanta's perimeter pressure targets a Milwaukee offence with no consistent rhythm, and Milwaukee lack several important players. The projection stays close to consensus because Atlanta also have notable absences.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 74,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Milwaukee miss four major rotation players including Myles Turner, while Atlanta are also reduced by the absence of Jalen Johnson."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 88,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Milwaukee have lost 11 straight and were last in net rating over the past ten games; Atlanta have won three consecutive meetings."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 60,
+            "weight": 20,
+            "advantage": "green",
+            "detail": "Atlanta have more to gain as a top-six contender in the East, while Milwaukee are well adrift in last place."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 50,
+            "weight": 15,
+            "advantage": "even",
+            "detail": "No verified off-field or personal disruptions reported for either side."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 62,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Model projects 83% for Atlanta Hawks versus a 79% consensus baseline."
           }
         ]
       }
     }
   ],
   "history": [
+    {
+      "slateDate": "2026-12-30",
+      "title": "Wednesday Deep-Edge Slate",
+      "generatedAt": "2026-12-30T13:26:24Z",
+      "matchups": [
+        {
+          "id": "epl-avl-liv-20261230",
+          "sport": "football",
+          "league": "Premier League",
+          "leagueBadge": "EPL",
+          "kickoff": "2026-12-30T20:15:00Z",
+          "venue": "Villa Park, Birmingham",
+          "homeTeam": {
+            "name": "Aston Villa",
+            "shortName": "AVL",
+            "formIndex": 78
+          },
+          "awayTeam": {
+            "name": "Liverpool",
+            "shortName": "LIV",
+            "formIndex": 57
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 44,
+          "edgeIndex": 2.5,
+          "greenTeam": {
+            "name": "Aston Villa",
+            "strengths": [
+              "Three straight league wins: 6-0 at Coventry, 2-0 at Chelsea and 2-0 at home to Leeds",
+              "Unbeaten in 13 Premier League matches",
+              "Stable squad and dugout after Unai Emery's new five-year contract"
+            ],
+            "weaknesses": [
+              "João Gomes serves the final match of his suspension",
+              "Leon Goretzka and Amadou Onana remain injured",
+              "Alysson and Victor Lindelöf face late fitness checks"
+            ]
+          },
+          "redTeam": {
+            "name": "Liverpool",
+            "strengths": [
+              "Fifth with 30 points, two ahead of Villa",
+              "Ronald Araújo returns from suspension",
+              "Giovanni Leoni is back in the matchday squad"
+            ],
+            "weaknesses": [
+              "Illness has spread through the squad, with Van Dijk and Gravenberch in doubt",
+              "Milos Kerkez is suspended",
+              "Iraola has criticised Liverpool's recent wastefulness in front of goal"
+            ]
+          },
+          "summary": "Kick-off: 30 December, 21:15 CET. Aston Villa arrive with three consecutive league wins and a 13-match unbeaten Premier League run, while Liverpool come to Villa Park after a week disrupted by illness. The consensus sees an even contest, but Liverpool's availability problems give the hosts the clearer path to victory.",
+          "evaluation": {
+            "modelScore": 63,
+            "marketImpliedProb": 38,
+            "modelProjectedProb": 44,
+            "valueDelta": "+6%",
+            "stakesTier": "High",
+            "stakesNote": "Fifth-placed Liverpool (30 points) visit sixth-placed Villa (28) in a direct fight for a top-four position before the new year.",
+            "conditionNote": "Liverpool miss suspended Milos Kerkez plus Conor Bradley, Wataru Endo and Hugo Ekitike; Van Dijk, Gravenberch, Barcola and Gakpo are doubtful after a squad illness outbreak, while Araújo returns. Villa are without suspended João Gomes and injured Goretzka and Onana, with Alysson and Lindelöf late calls.",
+            "offFieldNote": "Villa winger Alysson missed the Boxing Day win for personal reasons and is a late decision; Liverpool have no verified off-field or personal disruptions.",
+            "riskFlags": [
+              "Villa's own midfield is thinned by Gomes's suspension and Goretzka's injury",
+              "Several ill Liverpool players could return in time for kick-off",
+              "A tight top-six meeting carries a meaningful draw probability"
+            ],
+            "logicVerdict": "Villa's sustained league momentum meets a Liverpool side whose preparation has been disrupted by illness and which also loses Kerkez to suspension. That asymmetry favours the home side more than the near-even consensus suggests.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 68,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Liverpool have been disrupted by illness and miss Kerkez, whereas Villa remain competitive despite missing Gomes and Goretzka."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 76,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Villa have won three straight league games and are unbeaten in 13; Liverpool have drawn two of their last three league outings."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 53,
+                "weight": 20,
+                "advantage": "even",
+                "detail": "Both sides are directly contesting a top-four place, with Liverpool two points ahead of Villa."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 46,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "Villa may again be without Alysson, who missed the previous match for personal reasons."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 66,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 44% for Villa versus a 38% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "away",
+          "homeScore": 2,
+          "awayScore": 5,
+          "outcome": "miss"
+        },
+        {
+          "id": "epl-cov-bre-20261230",
+          "sport": "football",
+          "league": "Premier League",
+          "leagueBadge": "EPL",
+          "kickoff": "2026-12-30T19:30:00Z",
+          "venue": "Coventry Building Society Arena, Coventry",
+          "homeTeam": {
+            "name": "Coventry City",
+            "shortName": "COV",
+            "formIndex": 35
+          },
+          "awayTeam": {
+            "name": "Brentford",
+            "shortName": "BRE",
+            "formIndex": 62
+          },
+          "projectedWinner": "away",
+          "edgeConfidence": 60,
+          "edgeIndex": 1.74,
+          "greenTeam": {
+            "name": "Brentford",
+            "strengths": [
+              "Seventh with 26 points and only 17 goals conceded in 17 league games",
+              "Goalkeeper Caoimhín Kelleher returns after serving his suspension",
+              "Four days of rest since the 0-0 draw at Ipswich"
+            ],
+            "weaknesses": [
+              "Mathias Jensen misses out with a knock",
+              "Collins, Hickey and Wilson are not yet ready for selection",
+              "Winless in the last two league games, losing 4-1 at home to Newcastle before drawing at Ipswich"
+            ]
+          },
+          "redTeam": {
+            "name": "Coventry City",
+            "strengths": [
+              "Desperate to build a buffer above the relegation zone",
+              "Home crowd for Coventry's final match of 2026",
+              "Held Bournemouth to a 1-1 draw on 19 December"
+            ],
+            "weaknesses": [
+              "Conceded nine goals across their last two home games",
+              "Taiwo Awoniyi, Haji Wright and Josh Eccles are out; Caleb Yirenkyi is suspended",
+              "Only one win in their last five league matches"
+            ]
+          },
+          "summary": "Kick-off: 30 December, 20:30 CET. Coventry have conceded 37 league goals, including nine in their last two home matches, and lose several attacking and midfield options tonight. Brentford, seventh in the table, regain their first-choice goalkeeper and should control this matchup.",
+          "evaluation": {
+            "modelScore": 61,
+            "marketImpliedProb": 55,
+            "modelProjectedProb": 60,
+            "valueDelta": "+5%",
+            "stakesTier": "Moderate",
+            "stakesNote": "Seventh-placed Brentford are pursuing European qualification, while 16th-placed Coventry sit just three points above the relegation zone.",
+            "conditionNote": "Coventry are without Awoniyi, Haji Wright and Eccles through injury and Yirenkyi through suspension, with Jack Rudoni also under assessment. Brentford miss Jensen, Collins, Hickey, Wilson, Schuster and Rico Henry, but Kelleher returns; Brentford have had four days off since their last match and Coventry three.",
+            "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+            "riskFlags": [
+              "Brentford's own list of defensive absentees is lengthy",
+              "Coventry's survival needs could produce an unusually aggressive home performance",
+              "Brentford lost 4-1 at home to Newcastle in their recent run"
+            ],
+            "logicVerdict": "Coventry's defensive problems and depleted attack outweigh Brentford's own absences, and Kelleher's return restores stability in goal.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 61,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Coventry miss Awoniyi, Wright, Eccles and suspended Yirenkyi; Brentford have several defenders out but regain Kelleher and have an extra rest day."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 72,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Brentford have conceded 17 league goals; Coventry have conceded 37, including nine in their last two home games."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 52,
+                "weight": 20,
+                "advantage": "even",
+                "detail": "Coventry's survival fight gives them urgency, while Brentford want to protect seventh place and their European hopes."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 50,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "No verified off-field or personal disruptions reported for either side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 66,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 60% for Brentford versus a 55% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "away",
+          "homeScore": 1,
+          "awayScore": 3,
+          "outcome": "hit"
+        },
+        {
+          "id": "epl-ful-ars-20261230",
+          "sport": "football",
+          "league": "Premier League",
+          "leagueBadge": "EPL",
+          "kickoff": "2026-12-30T19:30:00Z",
+          "venue": "Craven Cottage, London",
+          "homeTeam": {
+            "name": "Fulham",
+            "shortName": "FUL",
+            "formIndex": 25
+          },
+          "awayTeam": {
+            "name": "Arsenal",
+            "shortName": "ARS",
+            "formIndex": 76
+          },
+          "projectedWinner": "away",
+          "edgeConfidence": 68,
+          "edgeIndex": 1.54,
+          "greenTeam": {
+            "name": "Arsenal",
+            "strengths": [
+              "League leaders on 38 points, three ahead of Manchester City",
+              "Near-full squad, with Timber apparently avoiding injury",
+              "Fulham have won only one of their last 16 meetings against Arsenal"
+            ],
+            "weaknesses": [
+              "Bukayo Saka remains doubtful with a thigh injury",
+              "Four consecutive draws in away league games",
+              "Fulham's relegation fight makes this a highly motivated London derby"
+            ]
+          },
+          "redTeam": {
+            "name": "Fulham",
+            "strengths": [
+              "Home advantage in a West London derby",
+              "High motivation to escape the relegation zone",
+              "Arsenal have repeatedly dropped points away from home"
+            ],
+            "weaknesses": [
+              "Three straight league defeats by a combined 9-0",
+              "Winless in nine league games and 18th in the table",
+              "Manager Álvaro Arbeloa is under serious pressure"
+            ]
+          },
+          "summary": "Kick-off: 30 December, 20:30 CET. League leaders Arsenal visit Craven Cottage with a chance to extend their advantage after Manchester City dropped points. Fulham have lost their last three league games without scoring, and public pressure on head coach Álvaro Arbeloa adds to their instability.",
+          "evaluation": {
+            "modelScore": 70,
+            "marketImpliedProb": 62,
+            "modelProjectedProb": 68,
+            "valueDelta": "+6%",
+            "stakesTier": "High",
+            "stakesNote": "Arsenal can build on a three-point lead at the top after Manchester City drew 0-0 at Everton, while 18th-placed Fulham are fighting to leave the relegation zone.",
+            "conditionNote": "Arsenal's only main first-team doubt is Bukayo Saka, who has been out since mid-October, and Jurriën Timber appears to have avoided injury. Fulham are without Sessegnon, Oscar Bobb, Josh King and Benjamin Lecomte; Arsenal last played on 27 December and Fulham on 26 December.",
+            "offFieldNote": "The Guardian reported that Fulham have considered Vítor Pereira as a replacement for Álvaro Arbeloa after supporters called for the head coach to be dismissed following the 4-0 home defeat to Brighton.",
+            "riskFlags": [
+              "Arsenal have drawn their last four away league matches",
+              "Saka's absence reduces Arsenal's attacking options",
+              "Fulham could rally in a must-win relegation derby"
+            ],
+            "logicVerdict": "Arsenal can respond immediately to Manchester City's dropped points, while Fulham's goalless losing run and coaching uncertainty make a home recovery unlikely.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 64,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Bukayo Saka is Arsenal's only major doubt among regular starters, while Fulham are without Sessegnon, Bobb and Josh King."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 80,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Fulham have lost three straight league games 9-0 on aggregate and are winless in nine; Arsenal sit top of the table."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 62,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "With Manchester City held on Tuesday, Arsenal can extend their title lead tonight."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 75,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Fulham head coach Álvaro Arbeloa is under pressure after reports that the club has identified possible replacements."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 68,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 68% for Arsenal versus a 62% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "away",
+          "homeScore": 1,
+          "awayScore": 2,
+          "outcome": "hit"
+        }
+      ]
+    },
     {
       "slateDate": "2026-12-29",
       "title": "Tuesday Deep-Edge Slate",
