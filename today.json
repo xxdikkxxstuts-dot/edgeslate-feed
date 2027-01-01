@@ -1,201 +1,414 @@
 {
   "schemaVersion": 2,
-  "slateDate": "2026-12-31",
-  "generatedAt": "2026-12-31T06:58:46Z",
-  "title": "Thursday Deep-Edge Slate",
+  "slateDate": "2027-01-01",
+  "generatedAt": "2027-01-01T07:00:00Z",
+  "title": "Friday Deep-Edge Slate",
   "methodologyVersion": "EdgeModel v2.0",
   "matchups": [
     {
-      "id": "nba-min-den-20261231",
-      "sport": "basketball",
-      "league": "NBA",
-      "leagueBadge": "NBA",
-      "kickoff": "2026-12-31T21:00:00Z",
-      "venue": "Target Center, Minneapolis",
+      "id": "epl-lee-eve-20270101",
+      "sport": "football",
+      "league": "Premier League",
+      "leagueBadge": "EPL",
+      "kickoff": "2027-01-01T20:00:00Z",
+      "venue": "Elland Road, Leeds",
       "homeTeam": {
-        "name": "Minnesota Timberwolves",
-        "shortName": "MIN",
-        "formIndex": 66
+        "name": "Leeds United",
+        "shortName": "LEE",
+        "formIndex": 76
       },
       "awayTeam": {
-        "name": "Denver Nuggets",
-        "shortName": "DEN",
-        "formIndex": 65
+        "name": "Everton",
+        "shortName": "EVE",
+        "formIndex": 34
       },
       "projectedWinner": "home",
-      "edgeConfidence": 56,
-      "edgeIndex": 2.12,
+      "edgeConfidence": 58,
+      "edgeIndex": 1.83,
       "greenTeam": {
-        "name": "Minnesota Timberwolves",
+        "name": "Leeds United",
         "strengths": [
-          "Beat Denver 113-101 on Monday and won the rebounding battle 56-37",
-          "Fourth in the West at 22-12 with a +6.6 point differential",
-          "Rudy Gobert collected 20 rebounds in the first meeting"
+          "Fifth in the Premier League with 30 points and a +13 goal difference",
+          "Won 5-0 at Hull on 29 December and 3-0 at home to Fulham on 19 December",
+          "Near-full squad, with only Brenden Aaronson and Mateo Joseph listed out"
         ],
         "weaknesses": [
-          "Six players ruled out, including Anthony Edwards and Jonathan Kuminga",
-          "Committed 21 turnovers in the first meeting",
-          "Only 10-8 at home this season"
+          "Lost 2-0 at Aston Villa on Boxing Day",
+          "Quick turnaround means Daniel Farke will make late selection calls",
+          "Everton lead the recent head-to-head series 2-1-2"
         ]
       },
       "redTeam": {
-        "name": "Denver Nuggets",
+        "name": "Everton",
         "strengths": [
-          "Won four straight before the loss to Minnesota",
-          "Nikola Jokic and Jamal Murray remain available",
-          "Take better care of the ball than Minnesota"
+          "Held Manchester City 0-0 on 29 December",
+          "Jack Grealish returns after being ineligible against City",
+          "Christian Nørgaard is the only confirmed absentee"
         ],
         "weaknesses": [
-          "Rui Hachimura and Derrick Jones Jr. are out, thinning the wing rotation",
-          "Seventh in the West at 18-13",
-          "Allowed 114.2 points per game, far more than Minnesota"
+          "No league win in their last four matches",
+          "Scored two goals across their last four league matches",
+          "14th with 19 points and a -7 goal difference"
         ]
       },
-      "summary": "Kick-off: 31 December, 22:00 CET. Minnesota host Denver three days after beating them 113-101 by dominating the boards, and the visitors' wing rotation has thinned further since then. Although the consensus marginally favours Denver, Minnesota's defensive and rebounding advantages make the rematch lean towards the home side.",
+      "summary": "Kick-off: 1 January, 21:00 CET. Fifth-placed Leeds host an Everton side without a league win in four matches and with just two goals in that run. Leeds' home form and near-full squad give them a clear structural edge over a visitor that has leaned on defensive resilience.",
       "evaluation": {
-        "modelScore": 61,
-        "marketImpliedProb": 45,
-        "modelProjectedProb": 56,
-        "valueDelta": "+11%",
+        "modelScore": 62,
+        "marketImpliedProb": 52,
+        "modelProjectedProb": 58,
+        "valueDelta": "+6%",
         "stakesTier": "High",
-        "stakesNote": "Northwest Division rivals: fourth-placed Minnesota (22-12) host seventh-placed Denver (18-13), with Denver only narrowly ahead of a crowded group chasing the playoff places.",
-        "conditionNote": "Both teams last played on 28 December and have had equal rest. Minnesota are without Anthony Edwards, Jonathan Kuminga, Joan Beringer, Jaylen Clark, Bones Hyland and Terrence Shannon Jr.; Denver miss Rui Hachimura, Derrick Jones Jr., Spencer Jones and Trevon Brazile.",
-        "offFieldNote": "Denver missed DeMar DeRozan for personal reasons in Monday's meeting between the teams.",
+        "stakesNote": "Leeds are chasing European qualification from fifth place, while 14th-placed Everton are trying to stay clear of the relegation zone.",
+        "conditionNote": "Both sides played on 29 December, so rest is equal. Leeds are without Brenden Aaronson and Mateo Joseph; Everton miss Christian Nørgaard after Achilles surgery, while Harrison Armstrong is fit after cramp.",
+        "offFieldNote": "Everton manager David Moyes has said he hopes to add players in January, and recent reports say club leadership still backs him; no verified personal disruptions reported for either side.",
         "riskFlags": [
-          "Minnesota must create scoring without Anthony Edwards and Jonathan Kuminga",
-          "Denver can force turnovers after Minnesota gave the ball away 21 times on Monday",
-          "Nikola Jokic can still control stretches of the game inside"
+          "Everton kept a clean sheet against Manchester City in their last match",
+          "Leeds selection calls after a short turnaround",
+          "Grealish's return adds creativity to Everton's attack"
         ],
-        "logicVerdict": "Minnesota's rebounding edge already decided the first meeting, and Denver now lack two wings who would normally match up with Jaden McDaniels. That makes Minnesota more likely to win than the consensus indicates.",
+        "logicVerdict": "Leeds combine better form at both ends with a near-complete squad, while Everton's attack has stalled. That gap looks larger than the consensus baseline suggests.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 52,
+            "score": 55,
             "weight": 25,
             "advantage": "even",
-            "detail": "Both rotations are depleted, with equal rest since Monday, but Denver have lost additional wing defenders since their defeat."
+            "detail": "Rest is equal after both played on 29 December, and neither side has a major new absence."
           },
           {
             "key": "form_tactics",
             "label": "Form & Tactics",
-            "score": 68,
+            "score": 72,
             "weight": 25,
             "advantage": "green",
-            "detail": "Minnesota won 113-101 at Denver, outrebounded the Nuggets 56-37 and concede far fewer points per game over the season."
+            "detail": "Leeds scored eight goals in their last two wins, while Everton have scored twice in their last four league matches."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
-            "score": 53,
+            "score": 60,
             "weight": 20,
-            "advantage": "even",
-            "detail": "Both Northwest Division teams are fighting for Western Conference position, with Minnesota three places above Denver."
+            "advantage": "green",
+            "detail": "A European push for Leeds carries more urgency than Everton's mid-table cushion above the drop zone."
           },
           {
             "key": "off_field",
             "label": "Off-Field & Personal",
-            "score": 50,
+            "score": 52,
             "weight": 15,
             "advantage": "even",
-            "detail": "DeMar DeRozan missed Monday's meeting for personal reasons; no current disruption is confirmed for either side."
+            "detail": "Everton's January recruitment talk is a minor distraction; there are no verified personal absences."
           },
           {
             "key": "market_edge",
             "label": "Model vs Consensus",
-            "score": 83,
+            "score": 70,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model projects 56% for Minnesota Timberwolves versus a 45% consensus baseline."
+            "detail": "Model projects 58% for Leeds United versus a 52% consensus baseline."
           }
         ]
       }
     },
     {
-      "id": "nba-okc-mia-20261231",
-      "sport": "basketball",
-      "league": "NBA",
-      "leagueBadge": "NBA",
-      "kickoff": "2027-01-01T01:00:00Z",
-      "venue": "Paycom Center, Oklahoma City",
+      "id": "efl-bir-por-20270101",
+      "sport": "football",
+      "league": "EFL Championship",
+      "leagueBadge": "EFL CH",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "venue": "St Andrew's Stadium, Birmingham",
       "homeTeam": {
-        "name": "Oklahoma City Thunder",
-        "shortName": "OKC",
-        "formIndex": 79
+        "name": "Birmingham City",
+        "shortName": "BIR",
+        "formIndex": 58
       },
       "awayTeam": {
-        "name": "Miami Heat",
-        "shortName": "MIA",
-        "formIndex": 32
+        "name": "Portsmouth",
+        "shortName": "POR",
+        "formIndex": 30
       },
       "projectedWinner": "home",
-      "edgeConfidence": 61,
-      "edgeIndex": 1.79,
+      "edgeConfidence": 59,
+      "edgeIndex": 1.77,
       "greenTeam": {
-        "name": "Oklahoma City Thunder",
+        "name": "Birmingham City",
         "strengths": [
-          "Won four straight and eight of their last ten",
-          "9-5 at home this season",
-          "Shai Gilgeous-Alexander has averaged 32.3 points over the last five games"
+          "Fifth in the Championship with 39 points and a +12 goal difference",
+          "Scored two or more goals in nine of their last ten home matches",
+          "Won 1-0 at Portsmouth on 12 December"
         ],
         "weaknesses": [
-          "Without Chet Holmgren, Jalen Williams, Ajay Mitchell, Cason Wallace and Thomas Sorber",
-          "Lost the first meeting to Miami, when both teams missed star players"
+          "Four home matches without a win",
+          "Lost 4-3 at home to Cardiff on 29 December",
+          "Ethan Laird and Marc Leonard remain sidelined"
         ]
       },
       "redTeam": {
-        "name": "Miami Heat",
+        "name": "Portsmouth",
         "strengths": [
-          "No players listed on the latest injury report",
-          "Full-strength frontcourt with Giannis Antetokounmpo and Bam Adebayo",
-          "Third in the East at 20-13"
+          "Led 2-1 at Millwall before conceding late",
+          "Won 1-0 at Preston on 9 December",
+          "Scored six goals across their last two matches"
         ],
         "weaknesses": [
-          "Lost four consecutive games",
-          "Allowed 128 points per game over their last five",
-          "7-8 away from home"
+          "Five defeats in their last seven matches",
+          "Long injury list, including Colby Bishop, Marko Milovanovic and Thomas Waddingham",
+          "Conceded late goals in each of their last two matches"
         ]
       },
-      "summary": "Kick-off: 1 January, 02:00 CET. Oklahoma City arrive on a four-game winning run while Miami have lost four straight amid serious defensive problems. The Thunder's long injury list keeps the consensus close, but Miami's current defensive form gives the hosts a stronger chance than that consensus suggests.",
+      "summary": "Kick-off: 1 January, 16:00 CET. Promotion-chasing Birmingham host a Portsmouth side that has lost five of seven and has a long injury list. Birmingham's home scoring record outweighs their recent defensive lapses.",
       "evaluation": {
-        "modelScore": 59,
+        "modelScore": 61,
         "marketImpliedProb": 54,
-        "modelProjectedProb": 61,
-        "valueDelta": "+7%",
+        "modelProjectedProb": 59,
+        "valueDelta": "+5%",
         "stakesTier": "High",
-        "stakesNote": "Eighth-placed Oklahoma City (19-14) are trying to secure a direct Western playoff position, while third-placed Miami (20-13) want to stop a slide that threatens their standing in the East.",
-        "conditionNote": "Both teams played on 29 December. Oklahoma City remain without Chet Holmgren, Jalen Williams, Ajay Mitchell, Cason Wallace and Thomas Sorber; Miami have no injury designations on the latest report and travel west from Dallas.",
-        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+        "stakesNote": "Fifth-placed Birmingham need points to stay in the promotion race, while 17th-placed Portsmouth are trying to stop a slide toward the lower half.",
+        "conditionNote": "Both sides played on 29 December. Portsmouth list around ten absentees, including Bishop, Milovanovic, Waddingham and Ogilvie, and have doubts over Iyad Mohamed and Marlon Pack; Birmingham are without Laird and Leonard.",
+        "offFieldNote": "Local reports describe growing fan pressure on Portsmouth head coach John Mousinho; no verified personal disruptions reported for either side.",
         "riskFlags": [
-          "Miami are fully available and can punish Oklahoma City's depleted frontcourt",
-          "Oklahoma City's winning run included several weaker opponents",
-          "A desperate Miami side may correct its perimeter defence"
+          "Birmingham have gone four home matches without a win",
+          "Birmingham conceded four at home to Cardiff",
+          "Portsmouth have scored six goals in two matches"
         ],
-        "logicVerdict": "Miami's perimeter defence has collapsed over four consecutive defeats, whereas Oklahoma City have stabilised despite their absences. Home court and that contrast in form outweigh Miami's advantage in availability.",
+        "logicVerdict": "Portsmouth's injury crisis and repeated late collapses leave them poorly equipped for a Birmingham side that usually scores freely at St Andrew's. The depth gap pushes the projection above the consensus baseline.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 40,
+            "score": 68,
             "weight": 25,
-            "advantage": "red",
-            "detail": "Miami are fully available while Oklahoma City miss five key rotation players, although both teams have equal rest."
+            "advantage": "green",
+            "detail": "Portsmouth have around ten players out, while Birmingham's absences are limited to Laird and Leonard."
           },
           {
             "key": "form_tactics",
             "label": "Form & Tactics",
-            "score": 78,
+            "score": 57,
             "weight": 25,
             "advantage": "green",
-            "detail": "Oklahoma City have won four straight; over the last five Miami allowed 128 points per game and lost their last four."
+            "detail": "Birmingham's home scoring record offsets their four-match home winless run; Portsmouth have lost five of seven."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
-            "score": 58,
+            "score": 60,
             "weight": 20,
             "advantage": "green",
-            "detail": "Eighth-placed Oklahoma City need to protect a direct playoff place, while Miami are also under pressure to end their losing run."
+            "detail": "Birmingham are fighting for promotion, while Portsmouth are mid-table with a cushion above the bottom three."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 53,
+            "weight": 15,
+            "advantage": "even",
+            "detail": "Portsmouth face fan criticism of Mousinho; there are no verified personal absences."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 66,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Model projects 59% for Birmingham City versus a 54% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "efl-brc-whu-20270101",
+      "sport": "football",
+      "league": "EFL Championship",
+      "leagueBadge": "EFL CH",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "venue": "Ashton Gate, Bristol",
+      "homeTeam": {
+        "name": "Bristol City",
+        "shortName": "BRC",
+        "formIndex": 12
+      },
+      "awayTeam": {
+        "name": "West Ham United",
+        "shortName": "WHU",
+        "formIndex": 72
+      },
+      "projectedWinner": "away",
+      "edgeConfidence": 61,
+      "edgeIndex": 1.69,
+      "greenTeam": {
+        "name": "West Ham United",
+        "strengths": [
+          "Four unbeaten, including a 3-0 win at Southampton on 29 December",
+          "Beat Bristol City 2-0 on 12 December",
+          "Best goal difference in the top six, at +19"
+        ],
+        "weaknesses": [
+          "Lost 2-0 at home to Middlesbrough on 8 December",
+          "Drew 1-1 with Norwich on Boxing Day",
+          "Long trip west on a holiday weekend with travel disruption"
+        ]
+      },
+      "redTeam": {
+        "name": "Bristol City",
+        "strengths": [
+          "New head coach Aaron Ramsey takes charge for the first time",
+          "Home crowd ready to back a fresh start",
+          "Drew 1-1 at QPR on Boxing Day"
+        ],
+        "weaknesses": [
+          "Eleven league matches without a win since 31 October",
+          "23rd with 20 points and a -24 goal difference",
+          "Gibson Yah is out, and Cameron Pring, Scott Twine and Lorent Tolaj are also sidelined"
+        ]
+      },
+      "summary": "Kick-off: 1 January, 16:00 CET. West Ham are unbeaten in four and visit a Bristol City side that has gone 11 league matches without a win and sits 23rd. Aaron Ramsey's debut adds uncertainty, but the quality gap between the squads is wide.",
+      "evaluation": {
+        "modelScore": 62,
+        "marketImpliedProb": 57,
+        "modelProjectedProb": 61,
+        "valueDelta": "+4%",
+        "stakesTier": "High",
+        "stakesNote": "Sixth-placed West Ham are pushing for promotion, while 23rd-placed Bristol City are in the relegation zone and starting again under a new head coach.",
+        "conditionNote": "Both sides played on 29 December. Bristol City lose Gibson Yah and remain without Cameron Pring, Scott Twine and Lorent Tolaj; no new West Ham absences have been reported.",
+        "offFieldNote": "Bristol City appointed Aaron Ramsey as head coach on 30 December, three weeks after Michael Skubala was dismissed; no verified personal disruptions reported for either side.",
+        "riskFlags": [
+          "A new head coach can lift Bristol City's performance",
+          "West Ham have drawn with Norwich and lost to Middlesbrough in December",
+          "Holiday travel disruption on the way to Bristol"
+        ],
+        "logicVerdict": "Bristol City have lost four of five, scoring two and conceding 13, and their injury list is growing. One training session under Ramsey is unlikely to close that gap, so the model stays above the consensus baseline.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 62,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Bristol City have lost Yah and three other players, while West Ham travel without new reported absences."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 74,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "West Ham are unbeaten in four with a +19 goal difference; Bristol City have scored two and conceded 13 in five."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 62,
+            "weight": 20,
+            "advantage": "green",
+            "detail": "Both sides have a lot to play for, but West Ham's promotion push is set against Bristol's transition under a new coach."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 40,
+            "weight": 15,
+            "advantage": "red",
+            "detail": "Ramsey's appointment brings a fresh dressing-room reset for the hosts, which works slightly against the projection."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 64,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Model projects 61% for West Ham United versus a 57% consensus baseline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "efl-mid-pne-20270101",
+      "sport": "football",
+      "league": "EFL Championship",
+      "leagueBadge": "EFL CH",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "venue": "Riverside Stadium, Middlesbrough",
+      "homeTeam": {
+        "name": "Middlesbrough",
+        "shortName": "MID",
+        "formIndex": 80
+      },
+      "awayTeam": {
+        "name": "Preston North End",
+        "shortName": "PNE",
+        "formIndex": 28
+      },
+      "projectedWinner": "home",
+      "edgeConfidence": 75,
+      "edgeIndex": 1.32,
+      "greenTeam": {
+        "name": "Middlesbrough",
+        "strengths": [
+          "Top of the Championship with 48 points, three clear of second place",
+          "Best home record in the division: nine wins and three draws from 12",
+          "Four wins in their last five, including 3-1 at Preston on 12 December"
+        ],
+        "weaknesses": [
+          "Lost 1-0 at Sheffield United on Boxing Day",
+          "Needed a late surge to beat Bolton 3-2 on 29 December",
+          "Conceded in three of their last five matches"
+        ]
+      },
+      "redTeam": {
+        "name": "Preston North End",
+        "strengths": [
+          "Won 6-0 at West Brom on 29 December",
+          "Ten points from 12 away matches",
+          "Two points behind 21st place"
+        ],
+        "weaknesses": [
+          "Bottom of the Championship with 19 points",
+          "Ended a six-match winless run only in their last game",
+          "Have not won at Middlesbrough since November 2021"
+        ]
+      },
+      "summary": "Kick-off: 1 January, 16:00 CET. Leaders Middlesbrough are unbeaten at home this season and host bottom-placed Preston, who they beat 3-1 three weeks ago. Preston's 6-0 win at West Brom is a warning, but Middlesbrough have the stronger squad and home record.",
+      "evaluation": {
+        "modelScore": 61,
+        "marketImpliedProb": 72,
+        "modelProjectedProb": 75,
+        "valueDelta": "+3%",
+        "stakesTier": "Critical",
+        "stakesNote": "Middlesbrough are defending a three-point lead at the top, while Preston are bottom and fighting to escape the relegation zone.",
+        "conditionNote": "Both sides played on 29 December, so rest is equal. Preston's Harry Clarke remains unavailable; no major new Middlesbrough absences have been reported.",
+        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+        "riskFlags": [
+          "Preston scored six goals in their last match",
+          "Preston have taken ten points from 12 away matches",
+          "Middlesbrough lost their last away match"
+        ],
+        "logicVerdict": "Middlesbrough's unbeaten home record and their recent win at Preston point to a clear gap in quality. The model rates them slightly above an already high consensus baseline.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 55,
+            "weight": 25,
+            "advantage": "even",
+            "detail": "Rest is equal after both played on 29 December; Preston remain without Harry Clarke."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 74,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Middlesbrough are unbeaten at home and won 3-1 at Preston on 12 December."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 62,
+            "weight": 20,
+            "advantage": "green",
+            "detail": "Middlesbrough are protecting a three-point lead at the top; Preston's survival need is also urgent."
           },
           {
             "key": "off_field",
@@ -208,414 +421,100 @@
           {
             "key": "market_edge",
             "label": "Model vs Consensus",
-            "score": 71,
+            "score": 58,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model projects 61% for Oklahoma City Thunder versus a 54% consensus baseline."
+            "detail": "Model projects 75% for Middlesbrough versus a 72% consensus baseline."
           }
         ]
       }
     },
     {
-      "id": "nba-ind-orl-20261231",
+      "id": "nba-tor-lac-20270101",
       "sport": "basketball",
       "league": "NBA",
       "leagueBadge": "NBA",
-      "kickoff": "2026-12-31T20:00:00Z",
-      "venue": "Gainbridge Fieldhouse, Indianapolis",
+      "kickoff": "2027-01-02T00:30:00Z",
+      "venue": "Scotiabank Arena, Toronto",
       "homeTeam": {
-        "name": "Indiana Pacers",
-        "shortName": "IND",
-        "formIndex": 72
-      },
-      "awayTeam": {
-        "name": "Orlando Magic",
-        "shortName": "ORL",
+        "name": "Toronto Raptors",
+        "shortName": "TOR",
         "formIndex": 48
       },
-      "projectedWinner": "home",
-      "edgeConfidence": 62,
-      "edgeIndex": 1.69,
-      "greenTeam": {
-        "name": "Indiana Pacers",
-        "strengths": [
-          "9-4 during December",
-          "Came from 23 points down to beat the LA Clippers 120-118 on Tuesday",
-          "Pascal Siakam scored 26 points in his return"
-        ],
-        "weaknesses": [
-          "Tyrese Haliburton, Quenton Jackson and Ben Sheppard are out",
-          "Only 7-7 at home",
-          "Ninth in the East at 15-18"
-        ]
-      },
-      "redTeam": {
-        "name": "Orlando Magic",
-        "strengths": [
-          "17-15 overall and 12-6 on the road",
-          "Sixth place in the East, three places above Indiana",
-          "Desmond Bane and Jalen Suggs are probable starters"
-        ],
-        "weaknesses": [
-          "Paolo Banchero and Franz Wagner are both out",
-          "Lost 102-79 at Charlotte, shooting 4-for-32 from three",
-          "Six players ruled out in total"
-        ]
-      },
-      "summary": "Kick-off: 31 December, 21:00 CET. Indiana continue their homestand after a dramatic comeback win, while Orlando arrive without both Paolo Banchero and Franz Wagner. The Magic have the better road record, but their latest offensive collapse leaves Indiana with the clearer route to victory.",
-      "evaluation": {
-        "modelScore": 63,
-        "marketImpliedProb": 57,
-        "modelProjectedProb": 62,
-        "valueDelta": "+5%",
-        "stakesTier": "High",
-        "stakesNote": "Ninth-placed Indiana (15-18) host sixth-placed Orlando (17-15) and also need to stay ahead of Charlotte, who are only half a game behind the Pacers.",
-        "conditionNote": "Both teams played on Tuesday. Orlando are without Banchero, Wagner, Goga Bitadze, Jonathan Isaac, Izaiyah Nelson and Noah Penda; Indiana miss Haliburton, Jackson and Sheppard, with T.J. McConnell questionable.",
-        "offFieldNote": "Pascal Siakam returned on Tuesday from a one-game absence for personal reasons and scored 26 points; no further disruption is reported.",
-        "riskFlags": [
-          "Orlando's 79-point outing may prove an isolated shooting failure",
-          "Orlando are 12-6 away from home this season",
-          "T.J. McConnell is questionable with a hamstring issue"
-        ],
-        "logicVerdict": "Indiana's December momentum and Siakam's return coincide with Orlando losing both of its main forwards. Without Banchero and Wagner, Orlando struggled to generate offence in their previous game.",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 66,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Orlando miss six players including Banchero and Wagner, a heavier loss than Indiana's absences, although Indiana also lack Haliburton."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 72,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Indiana are 9-4 in December and just completed a 23-point comeback, while Orlando scored only 79 points at Charlotte."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 53,
-            "weight": 20,
-            "advantage": "even",
-            "detail": "Indiana are defending a place above the surging Hornets, and Orlando want to protect their sixth position in the East."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 54,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "Pascal Siakam is back for Indiana after missing one game for personal reasons."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 65,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "Model projects 62% for Indiana Pacers versus a 57% consensus baseline."
-          }
-        ]
-      }
-    },
-    {
-      "id": "nba-sac-bkn-20261231",
-      "sport": "basketball",
-      "league": "NBA",
-      "leagueBadge": "NBA",
-      "kickoff": "2026-12-31T23:00:00Z",
-      "venue": "Golden 1 Center, Sacramento",
-      "homeTeam": {
-        "name": "Sacramento Kings",
-        "shortName": "SAC",
-        "formIndex": 18
-      },
       "awayTeam": {
-        "name": "Brooklyn Nets",
-        "shortName": "BKN",
-        "formIndex": 42
-      },
-      "projectedWinner": "away",
-      "edgeConfidence": 67,
-      "edgeIndex": 1.58,
-      "greenTeam": {
-        "name": "Brooklyn Nets",
-        "strengths": [
-          "Julius Randle scored 26 points in the last game",
-          "Only Nolan Traoré is out through injury among the main roster",
-          "8-2 against teams with bottom-ten net ratings"
-        ],
-        "weaknesses": [
-          "Lost the first two games of a five-game West Coast trip",
-          "12-21 overall",
-          "Last away win came on 14 December"
-        ]
-      },
-      "redTeam": {
-        "name": "Sacramento Kings",
-        "strengths": [
-          "Finish a four-game homestand and have motivation to respond",
-          "Darius Acuff Jr. scored 28 and 37 points in the first two games of the homestand"
-        ],
-        "weaknesses": [
-          "4-27 overall and 2-16 at home",
-          "Lost five straight, most recently 128-85 to Philadelphia",
-          "Playing under an interim coach after firing Doug Christie"
-        ]
-      },
-      "summary": "Kick-off: 1 January, 00:00 CET. Brooklyn's two-game road losing streak looks minor beside Sacramento's five straight defeats and 2-16 home record. With a healthier roster and a Kings team still struggling under an interim coach, the Nets should take the third game of their western trip.",
-      "evaluation": {
-        "modelScore": 66,
-        "marketImpliedProb": 61,
-        "modelProjectedProb": 67,
-        "valueDelta": "+6%",
-        "stakesTier": "Low",
-        "stakesNote": "Brooklyn are 13th in the East and Sacramento last in the West, so immediate playoff consequences are limited; fatigue from Brooklyn's road trip is the more relevant concern.",
-        "conditionNote": "Both teams played on Tuesday. Brooklyn are on a five-game road trip but only Nolan Traoré is injured beyond two-way assignments; Sacramento are without Gabe Vincent, Leaky Black and Ben Simmons, with De'Andre Hunter and Keegan Murray questionable.",
-        "offFieldNote": "Sacramento fired Doug Christie earlier in the season, and interim coach Mike Woodson publicly criticised his starters after Tuesday's 43-point defeat.",
-        "riskFlags": [
-          "Brooklyn have lost both games of their current road trip",
-          "Sacramento could respond strongly at home after the public criticism",
-          "Hunter and Murray may return for the Kings"
-        ],
-        "logicVerdict": "Sacramento have a 2-16 home record and an unsettled coaching situation, while Brooklyn arrive with almost their entire main roster available. The gap is wider than Brooklyn's recent road results suggest.",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 68,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Brooklyn's main roster is healthier, though they are midway through a western road trip; Sacramento have several injured or questionable players."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 76,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Sacramento have lost five straight and are 2-16 at home, while Brooklyn are 8-2 against teams in the bottom ten by net rating."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 48,
-            "weight": 20,
-            "advantage": "even",
-            "detail": "Neither team is close to the playoff places, and Sacramento have a strong urge to respond after a 43-point home defeat."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 68,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "Sacramento are under interim coach Mike Woodson after dismissing Doug Christie, and Woodson sharply criticised his starters."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 68,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "Model projects 67% for Brooklyn Nets versus a 61% consensus baseline."
-          }
-        ]
-      }
-    },
-    {
-      "id": "ksa-itt-taa-20261231",
-      "sport": "football",
-      "league": "Saudi Pro League",
-      "leagueBadge": "SPL",
-      "kickoff": "2026-12-31T17:00:00Z",
-      "venue": "Prince Abdullah Al-Faisal Stadium, Jeddah",
-      "homeTeam": {
-        "name": "Al Ittihad",
-        "shortName": "ITT",
-        "formIndex": 68
-      },
-      "awayTeam": {
-        "name": "Al Taawoun",
-        "shortName": "TAA",
-        "formIndex": 60
+        "name": "LA Clippers",
+        "shortName": "LAC",
+        "formIndex": 14
       },
       "projectedWinner": "home",
-      "edgeConfidence": 68,
-      "edgeIndex": 1.51,
+      "edgeConfidence": 77,
+      "edgeIndex": 1.31,
       "greenTeam": {
-        "name": "Al Ittihad",
+        "name": "Toronto Raptors",
         "strengths": [
-          "Unbeaten at home in the league: five wins and three draws",
-          "Won the last four meetings against Al Taawoun",
-          "Youssef En-Nesyri has 14 goals in all competitions"
+          "Won their last two, including 113-100 over Washington on 31 December",
+          "Stay at home for the second game of their back-to-back",
+          "Won the first meeting with the Clippers this season"
         ],
         "weaknesses": [
-          "Drew three of four December league matches before today",
-          "Mukhtar Ali and Hamed Al-Ghamdi are unavailable",
-          "Conceded four goals in a 4-4 draw with Al Shabab last time out"
+          "Scottie Barnes and Kawhi Leonard are out",
+          "Immanuel Quickley and Jakob Poeltl are questionable",
+          "Only 14-19 overall"
         ]
       },
       "redTeam": {
-        "name": "Al Taawoun",
+        "name": "LA Clippers",
         "strengths": [
-          "Took seven points from nine available in their last three league games",
-          "Beat Al Faysali 2-0 last time out, with two goals from Younes El Bahraoui"
+          "Darius Garland scored 23 on his return on 31 December",
+          "Lost by two points to both Philadelphia and Indiana",
+          "Nothing to lose at 6-27"
         ],
         "weaknesses": [
-          "16th with only 11 league goals scored",
-          "Just two points from eight away games and no away wins",
-          "Bassam Al Hurayji is suspended"
+          "Lost four straight",
+          "Played at Cleveland on 31 December and travelled to Toronto for a back-to-back",
+          "Bradley Beal is out, and Garland has a sprained ankle"
         ]
       },
-      "summary": "Kick-off: 31 December, 18:00 CET. Al Ittihad return from the break unbeaten at home this season and have won four consecutive meetings with Al Taawoun. The visitors have improved recently, but their inability to win away and their lack of goals leave the hosts as the stronger side in Jeddah.",
+      "summary": "Tip-off: 2 January, 01:30 CET. Toronto host a 6-27 Clippers side that has lost four straight and arrives on the second night of a road back-to-back. Toronto are also on a back-to-back, but at home, and both teams have key absences.",
       "evaluation": {
-        "modelScore": 58,
-        "marketImpliedProb": 62,
-        "modelProjectedProb": 68,
-        "valueDelta": "+6%",
-        "stakesTier": "High",
-        "stakesNote": "Fifth-placed Al Ittihad (33 points) want to close the gap to the top four, while 16th-placed Al Taawoun (12 points) need every point in their fight against relegation.",
-        "conditionNote": "Both sides return after a break in the league schedule. Al Ittihad miss Mukhtar Ali and Hamed Al-Ghamdi, with Hassan Kadesh short of full fitness; Al Taawoun are without Fahad Al-Rashidi, Saif Rajab and suspended Bassam Al Hurayji.",
-        "offFieldNote": "Al Ittihad coach Jens Wissing said Georginio Wijnaldum is out of the side for technical reasons and told him he was not mentally ready for recent matches.",
-        "riskFlags": [
-          "Al Ittihad's frequent draws remain a concern, including three in four December league games",
-          "Al Taawoun have improved over their last three matches",
-          "The absence of Mukhtar Ali weakens the hosts' midfield balance"
-        ],
-        "logicVerdict": "Al Ittihad's unbeaten home record and recent dominance over these opponents meet a side that has not won away all season. The hosts' own absences limit the margin, but the overall balance still favours them.",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 48,
-            "weight": 25,
-            "advantage": "even",
-            "detail": "Al Ittihad are without Mukhtar Ali and several players are short of fitness, while Al Taawoun also miss two injured players and a suspended one."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 74,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Al Ittihad are unbeaten at home and have won four straight against Al Taawoun, who have taken only two points from eight away games."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 52,
-            "weight": 20,
-            "advantage": "even",
-            "detail": "Al Ittihad are chasing a top-four place and Al Taawoun are fighting relegation, giving both teams strong motivation."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 45,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "Wijnaldum remains outside Al Ittihad's plans after his coach explained that the midfielder felt mentally unready."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 68,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "Model projects 68% for Al Ittihad versus a 62% consensus baseline."
-          }
-        ]
-      }
-    },
-    {
-      "id": "nba-atl-mil-20261231",
-      "sport": "basketball",
-      "league": "NBA",
-      "leagueBadge": "NBA",
-      "kickoff": "2026-12-31T20:00:00Z",
-      "venue": "State Farm Arena, Atlanta",
-      "homeTeam": {
-        "name": "Atlanta Hawks",
-        "shortName": "ATL",
-        "formIndex": 64
-      },
-      "awayTeam": {
-        "name": "Milwaukee Bucks",
-        "shortName": "MIL",
-        "formIndex": 12
-      },
-      "projectedWinner": "home",
-      "edgeConfidence": 83,
-      "edgeIndex": 1.22,
-      "greenTeam": {
-        "name": "Atlanta Hawks",
-        "strengths": [
-          "Fifth in the East at 19-13 and 9-7 at home",
-          "Won three straight against Milwaukee",
-          "Dyson Daniels leads the league with 3.0 steals per game"
-        ],
-        "weaknesses": [
-          "Jalen Johnson is out with an ankle sprain",
-          "Inconsistent recently, including a 132-96 loss to San Antonio",
-          "Aaron Wiggins and Mouhamed Gueye are also unavailable"
-        ]
-      },
-      "redTeam": {
-        "name": "Milwaukee Bucks",
-        "strengths": [
-          "Rookie Brayden Burries scored 24 points in the last game"
-        ],
-        "weaknesses": [
-          "Lost 11 consecutive games and only 1-16 away",
-          "Myles Turner, Kyle Kuzma, Jaime Jaquez Jr. and Ryan Rollins are out",
-          "Worst net rating in the league over the last ten games"
-        ]
-      },
-      "summary": "Kick-off: 31 December, 21:00 CET. Atlanta host a Milwaukee side on an 11-game losing streak that is further weakened by injuries. The Hawks are missing Jalen Johnson, which limits any claim beyond an already high consensus, but they remain by far the stronger team.",
-      "evaluation": {
-        "modelScore": 69,
-        "marketImpliedProb": 79,
-        "modelProjectedProb": 83,
+        "modelScore": 60,
+        "marketImpliedProb": 73,
+        "modelProjectedProb": 77,
         "valueDelta": "+4%",
         "stakesTier": "Moderate",
-        "stakesNote": "Fifth-placed Atlanta (19-13) are protecting a top-six Eastern place, whereas Milwaukee (5-29) are last in the East and looking simply to end their losing run.",
-        "conditionNote": "Both teams played on Tuesday. Milwaukee are without Myles Turner, Kyle Kuzma, Jaime Jaquez Jr. and Ryan Rollins; Atlanta miss Jalen Johnson, Aaron Wiggins, Mouhamed Gueye, Asa Newell and Henri Veesaar, while CJ McCollum returned on Tuesday.",
+        "stakesNote": "Eleventh-placed Toronto need wins to stay in the East play-in race, while the 6-27 Clippers are far out of contention.",
+        "conditionNote": "Both teams played on 31 December. The Clippers travelled from Cleveland, Bradley Beal is out, and Darius Garland has an ankle sprain. Toronto are without Scottie Barnes, Kawhi Leonard and Trayce Jackson-Davis, while Immanuel Quickley and Jakob Poeltl are questionable.",
         "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
         "riskFlags": [
-          "Atlanta are still without Jalen Johnson",
-          "Atlanta's recent performances have been uneven",
-          "The short price leaves little room for additional value"
+          "Quickley and Poeltl are both questionable",
+          "The Clippers lost three close games recently",
+          "Toronto have not won three straight all season"
         ],
-        "logicVerdict": "Atlanta's perimeter pressure targets a Milwaukee offence with no consistent rhythm, and Milwaukee lack several important players. The projection stays close to consensus because Atlanta also have notable absences.",
+        "logicVerdict": "The Clippers are in the weaker spot: they travelled overnight after a loss and are playing through ankle and shoulder problems. Toronto's home back-to-back and play-in push tilt the projection further their way than the consensus baseline.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 74,
+            "score": 62,
             "weight": 25,
             "advantage": "green",
-            "detail": "Milwaukee miss four major rotation players including Myles Turner, while Atlanta are also reduced by the absence of Jalen Johnson."
+            "detail": "Both teams are on a back-to-back, but the Clippers travelled and are playing through Garland's ankle sprain and Beal's absence."
           },
           {
             "key": "form_tactics",
             "label": "Form & Tactics",
-            "score": 88,
+            "score": 60,
             "weight": 25,
             "advantage": "green",
-            "detail": "Milwaukee have lost 11 straight and were last in net rating over the past ten games; Atlanta have won three consecutive meetings."
+            "detail": "Toronto have won two straight, while the Clippers have lost four in a row and are 6-27."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
-            "score": 60,
+            "score": 64,
             "weight": 20,
             "advantage": "green",
-            "detail": "Atlanta have more to gain as a top-six contender in the East, while Milwaukee are well adrift in last place."
+            "detail": "Toronto's play-in push carries more weight than the Clippers' lost season."
           },
           {
             "key": "off_field",
@@ -631,13 +530,675 @@
             "score": 62,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model projects 83% for Atlanta Hawks versus a 79% consensus baseline."
+            "detail": "Model projects 77% for Toronto Raptors versus a 73% consensus baseline."
           }
         ]
       }
     }
   ],
   "history": [
+    {
+      "slateDate": "2026-12-31",
+      "title": "Thursday Deep-Edge Slate",
+      "generatedAt": "2026-12-31T06:58:46Z",
+      "matchups": [
+        {
+          "id": "nba-min-den-20261231",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2026-12-31T21:00:00Z",
+          "venue": "Target Center, Minneapolis",
+          "homeTeam": {
+            "name": "Minnesota Timberwolves",
+            "shortName": "MIN",
+            "formIndex": 66
+          },
+          "awayTeam": {
+            "name": "Denver Nuggets",
+            "shortName": "DEN",
+            "formIndex": 65
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 56,
+          "edgeIndex": 2.12,
+          "greenTeam": {
+            "name": "Minnesota Timberwolves",
+            "strengths": [
+              "Beat Denver 113-101 on Monday and won the rebounding battle 56-37",
+              "Fourth in the West at 22-12 with a +6.6 point differential",
+              "Rudy Gobert collected 20 rebounds in the first meeting"
+            ],
+            "weaknesses": [
+              "Six players ruled out, including Anthony Edwards and Jonathan Kuminga",
+              "Committed 21 turnovers in the first meeting",
+              "Only 10-8 at home this season"
+            ]
+          },
+          "redTeam": {
+            "name": "Denver Nuggets",
+            "strengths": [
+              "Won four straight before the loss to Minnesota",
+              "Nikola Jokic and Jamal Murray remain available",
+              "Take better care of the ball than Minnesota"
+            ],
+            "weaknesses": [
+              "Rui Hachimura and Derrick Jones Jr. are out, thinning the wing rotation",
+              "Seventh in the West at 18-13",
+              "Allowed 114.2 points per game, far more than Minnesota"
+            ]
+          },
+          "summary": "Kick-off: 31 December, 22:00 CET. Minnesota host Denver three days after beating them 113-101 by dominating the boards, and the visitors' wing rotation has thinned further since then. Although the consensus marginally favours Denver, Minnesota's defensive and rebounding advantages make the rematch lean towards the home side.",
+          "evaluation": {
+            "modelScore": 61,
+            "marketImpliedProb": 45,
+            "modelProjectedProb": 56,
+            "valueDelta": "+11%",
+            "stakesTier": "High",
+            "stakesNote": "Northwest Division rivals: fourth-placed Minnesota (22-12) host seventh-placed Denver (18-13), with Denver only narrowly ahead of a crowded group chasing the playoff places.",
+            "conditionNote": "Both teams last played on 28 December and have had equal rest. Minnesota are without Anthony Edwards, Jonathan Kuminga, Joan Beringer, Jaylen Clark, Bones Hyland and Terrence Shannon Jr.; Denver miss Rui Hachimura, Derrick Jones Jr., Spencer Jones and Trevon Brazile.",
+            "offFieldNote": "Denver missed DeMar DeRozan for personal reasons in Monday's meeting between the teams.",
+            "riskFlags": [
+              "Minnesota must create scoring without Anthony Edwards and Jonathan Kuminga",
+              "Denver can force turnovers after Minnesota gave the ball away 21 times on Monday",
+              "Nikola Jokic can still control stretches of the game inside"
+            ],
+            "logicVerdict": "Minnesota's rebounding edge already decided the first meeting, and Denver now lack two wings who would normally match up with Jaden McDaniels. That makes Minnesota more likely to win than the consensus indicates.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 52,
+                "weight": 25,
+                "advantage": "even",
+                "detail": "Both rotations are depleted, with equal rest since Monday, but Denver have lost additional wing defenders since their defeat."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 68,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Minnesota won 113-101 at Denver, outrebounded the Nuggets 56-37 and concede far fewer points per game over the season."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 53,
+                "weight": 20,
+                "advantage": "even",
+                "detail": "Both Northwest Division teams are fighting for Western Conference position, with Minnesota three places above Denver."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 50,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "DeMar DeRozan missed Monday's meeting for personal reasons; no current disruption is confirmed for either side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 83,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 56% for Minnesota Timberwolves versus a 45% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "away",
+          "homeScore": 114,
+          "awayScore": 123,
+          "outcome": "miss"
+        },
+        {
+          "id": "nba-okc-mia-20261231",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2027-01-01T01:00:00Z",
+          "venue": "Paycom Center, Oklahoma City",
+          "homeTeam": {
+            "name": "Oklahoma City Thunder",
+            "shortName": "OKC",
+            "formIndex": 79
+          },
+          "awayTeam": {
+            "name": "Miami Heat",
+            "shortName": "MIA",
+            "formIndex": 32
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 61,
+          "edgeIndex": 1.79,
+          "greenTeam": {
+            "name": "Oklahoma City Thunder",
+            "strengths": [
+              "Won four straight and eight of their last ten",
+              "9-5 at home this season",
+              "Shai Gilgeous-Alexander has averaged 32.3 points over the last five games"
+            ],
+            "weaknesses": [
+              "Without Chet Holmgren, Jalen Williams, Ajay Mitchell, Cason Wallace and Thomas Sorber",
+              "Lost the first meeting to Miami, when both teams missed star players"
+            ]
+          },
+          "redTeam": {
+            "name": "Miami Heat",
+            "strengths": [
+              "No players listed on the latest injury report",
+              "Full-strength frontcourt with Giannis Antetokounmpo and Bam Adebayo",
+              "Third in the East at 20-13"
+            ],
+            "weaknesses": [
+              "Lost four consecutive games",
+              "Allowed 128 points per game over their last five",
+              "7-8 away from home"
+            ]
+          },
+          "summary": "Kick-off: 1 January, 02:00 CET. Oklahoma City arrive on a four-game winning run while Miami have lost four straight amid serious defensive problems. The Thunder's long injury list keeps the consensus close, but Miami's current defensive form gives the hosts a stronger chance than that consensus suggests.",
+          "evaluation": {
+            "modelScore": 59,
+            "marketImpliedProb": 54,
+            "modelProjectedProb": 61,
+            "valueDelta": "+7%",
+            "stakesTier": "High",
+            "stakesNote": "Eighth-placed Oklahoma City (19-14) are trying to secure a direct Western playoff position, while third-placed Miami (20-13) want to stop a slide that threatens their standing in the East.",
+            "conditionNote": "Both teams played on 29 December. Oklahoma City remain without Chet Holmgren, Jalen Williams, Ajay Mitchell, Cason Wallace and Thomas Sorber; Miami have no injury designations on the latest report and travel west from Dallas.",
+            "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+            "riskFlags": [
+              "Miami are fully available and can punish Oklahoma City's depleted frontcourt",
+              "Oklahoma City's winning run included several weaker opponents",
+              "A desperate Miami side may correct its perimeter defence"
+            ],
+            "logicVerdict": "Miami's perimeter defence has collapsed over four consecutive defeats, whereas Oklahoma City have stabilised despite their absences. Home court and that contrast in form outweigh Miami's advantage in availability.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 40,
+                "weight": 25,
+                "advantage": "red",
+                "detail": "Miami are fully available while Oklahoma City miss five key rotation players, although both teams have equal rest."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 78,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Oklahoma City have won four straight; over the last five Miami allowed 128 points per game and lost their last four."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 58,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Eighth-placed Oklahoma City need to protect a direct playoff place, while Miami are also under pressure to end their losing run."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 50,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "No verified off-field or personal disruptions reported for either side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 71,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 61% for Oklahoma City Thunder versus a 54% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 114,
+          "awayScore": 109,
+          "outcome": "hit"
+        },
+        {
+          "id": "nba-ind-orl-20261231",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2026-12-31T20:00:00Z",
+          "venue": "Gainbridge Fieldhouse, Indianapolis",
+          "homeTeam": {
+            "name": "Indiana Pacers",
+            "shortName": "IND",
+            "formIndex": 72
+          },
+          "awayTeam": {
+            "name": "Orlando Magic",
+            "shortName": "ORL",
+            "formIndex": 48
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 62,
+          "edgeIndex": 1.69,
+          "greenTeam": {
+            "name": "Indiana Pacers",
+            "strengths": [
+              "9-4 during December",
+              "Came from 23 points down to beat the LA Clippers 120-118 on Tuesday",
+              "Pascal Siakam scored 26 points in his return"
+            ],
+            "weaknesses": [
+              "Tyrese Haliburton, Quenton Jackson and Ben Sheppard are out",
+              "Only 7-7 at home",
+              "Ninth in the East at 15-18"
+            ]
+          },
+          "redTeam": {
+            "name": "Orlando Magic",
+            "strengths": [
+              "17-15 overall and 12-6 on the road",
+              "Sixth place in the East, three places above Indiana",
+              "Desmond Bane and Jalen Suggs are probable starters"
+            ],
+            "weaknesses": [
+              "Paolo Banchero and Franz Wagner are both out",
+              "Lost 102-79 at Charlotte, shooting 4-for-32 from three",
+              "Six players ruled out in total"
+            ]
+          },
+          "summary": "Kick-off: 31 December, 21:00 CET. Indiana continue their homestand after a dramatic comeback win, while Orlando arrive without both Paolo Banchero and Franz Wagner. The Magic have the better road record, but their latest offensive collapse leaves Indiana with the clearer route to victory.",
+          "evaluation": {
+            "modelScore": 63,
+            "marketImpliedProb": 57,
+            "modelProjectedProb": 62,
+            "valueDelta": "+5%",
+            "stakesTier": "High",
+            "stakesNote": "Ninth-placed Indiana (15-18) host sixth-placed Orlando (17-15) and also need to stay ahead of Charlotte, who are only half a game behind the Pacers.",
+            "conditionNote": "Both teams played on Tuesday. Orlando are without Banchero, Wagner, Goga Bitadze, Jonathan Isaac, Izaiyah Nelson and Noah Penda; Indiana miss Haliburton, Jackson and Sheppard, with T.J. McConnell questionable.",
+            "offFieldNote": "Pascal Siakam returned on Tuesday from a one-game absence for personal reasons and scored 26 points; no further disruption is reported.",
+            "riskFlags": [
+              "Orlando's 79-point outing may prove an isolated shooting failure",
+              "Orlando are 12-6 away from home this season",
+              "T.J. McConnell is questionable with a hamstring issue"
+            ],
+            "logicVerdict": "Indiana's December momentum and Siakam's return coincide with Orlando losing both of its main forwards. Without Banchero and Wagner, Orlando struggled to generate offence in their previous game.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 66,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Orlando miss six players including Banchero and Wagner, a heavier loss than Indiana's absences, although Indiana also lack Haliburton."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 72,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Indiana are 9-4 in December and just completed a 23-point comeback, while Orlando scored only 79 points at Charlotte."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 53,
+                "weight": 20,
+                "advantage": "even",
+                "detail": "Indiana are defending a place above the surging Hornets, and Orlando want to protect their sixth position in the East."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 54,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "Pascal Siakam is back for Indiana after missing one game for personal reasons."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 65,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 62% for Indiana Pacers versus a 57% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "away",
+          "homeScore": 110,
+          "awayScore": 135,
+          "outcome": "miss"
+        },
+        {
+          "id": "nba-sac-bkn-20261231",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2026-12-31T23:00:00Z",
+          "venue": "Golden 1 Center, Sacramento",
+          "homeTeam": {
+            "name": "Sacramento Kings",
+            "shortName": "SAC",
+            "formIndex": 18
+          },
+          "awayTeam": {
+            "name": "Brooklyn Nets",
+            "shortName": "BKN",
+            "formIndex": 42
+          },
+          "projectedWinner": "away",
+          "edgeConfidence": 67,
+          "edgeIndex": 1.58,
+          "greenTeam": {
+            "name": "Brooklyn Nets",
+            "strengths": [
+              "Julius Randle scored 26 points in the last game",
+              "Only Nolan Traoré is out through injury among the main roster",
+              "8-2 against teams with bottom-ten net ratings"
+            ],
+            "weaknesses": [
+              "Lost the first two games of a five-game West Coast trip",
+              "12-21 overall",
+              "Last away win came on 14 December"
+            ]
+          },
+          "redTeam": {
+            "name": "Sacramento Kings",
+            "strengths": [
+              "Finish a four-game homestand and have motivation to respond",
+              "Darius Acuff Jr. scored 28 and 37 points in the first two games of the homestand"
+            ],
+            "weaknesses": [
+              "4-27 overall and 2-16 at home",
+              "Lost five straight, most recently 128-85 to Philadelphia",
+              "Playing under an interim coach after firing Doug Christie"
+            ]
+          },
+          "summary": "Kick-off: 1 January, 00:00 CET. Brooklyn's two-game road losing streak looks minor beside Sacramento's five straight defeats and 2-16 home record. With a healthier roster and a Kings team still struggling under an interim coach, the Nets should take the third game of their western trip.",
+          "evaluation": {
+            "modelScore": 66,
+            "marketImpliedProb": 61,
+            "modelProjectedProb": 67,
+            "valueDelta": "+6%",
+            "stakesTier": "Low",
+            "stakesNote": "Brooklyn are 13th in the East and Sacramento last in the West, so immediate playoff consequences are limited; fatigue from Brooklyn's road trip is the more relevant concern.",
+            "conditionNote": "Both teams played on Tuesday. Brooklyn are on a five-game road trip but only Nolan Traoré is injured beyond two-way assignments; Sacramento are without Gabe Vincent, Leaky Black and Ben Simmons, with De'Andre Hunter and Keegan Murray questionable.",
+            "offFieldNote": "Sacramento fired Doug Christie earlier in the season, and interim coach Mike Woodson publicly criticised his starters after Tuesday's 43-point defeat.",
+            "riskFlags": [
+              "Brooklyn have lost both games of their current road trip",
+              "Sacramento could respond strongly at home after the public criticism",
+              "Hunter and Murray may return for the Kings"
+            ],
+            "logicVerdict": "Sacramento have a 2-16 home record and an unsettled coaching situation, while Brooklyn arrive with almost their entire main roster available. The gap is wider than Brooklyn's recent road results suggest.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 68,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Brooklyn's main roster is healthier, though they are midway through a western road trip; Sacramento have several injured or questionable players."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 76,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Sacramento have lost five straight and are 2-16 at home, while Brooklyn are 8-2 against teams in the bottom ten by net rating."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 48,
+                "weight": 20,
+                "advantage": "even",
+                "detail": "Neither team is close to the playoff places, and Sacramento have a strong urge to respond after a 43-point home defeat."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 68,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Sacramento are under interim coach Mike Woodson after dismissing Doug Christie, and Woodson sharply criticised his starters."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 68,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 67% for Brooklyn Nets versus a 61% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "away",
+          "homeScore": 105,
+          "awayScore": 129,
+          "outcome": "hit"
+        },
+        {
+          "id": "ksa-itt-taa-20261231",
+          "sport": "football",
+          "league": "Saudi Pro League",
+          "leagueBadge": "SPL",
+          "kickoff": "2026-12-31T17:00:00Z",
+          "venue": "Prince Abdullah Al-Faisal Stadium, Jeddah",
+          "homeTeam": {
+            "name": "Al Ittihad",
+            "shortName": "ITT",
+            "formIndex": 68
+          },
+          "awayTeam": {
+            "name": "Al Taawoun",
+            "shortName": "TAA",
+            "formIndex": 60
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 68,
+          "edgeIndex": 1.51,
+          "greenTeam": {
+            "name": "Al Ittihad",
+            "strengths": [
+              "Unbeaten at home in the league: five wins and three draws",
+              "Won the last four meetings against Al Taawoun",
+              "Youssef En-Nesyri has 14 goals in all competitions"
+            ],
+            "weaknesses": [
+              "Drew three of four December league matches before today",
+              "Mukhtar Ali and Hamed Al-Ghamdi are unavailable",
+              "Conceded four goals in a 4-4 draw with Al Shabab last time out"
+            ]
+          },
+          "redTeam": {
+            "name": "Al Taawoun",
+            "strengths": [
+              "Took seven points from nine available in their last three league games",
+              "Beat Al Faysali 2-0 last time out, with two goals from Younes El Bahraoui"
+            ],
+            "weaknesses": [
+              "16th with only 11 league goals scored",
+              "Just two points from eight away games and no away wins",
+              "Bassam Al Hurayji is suspended"
+            ]
+          },
+          "summary": "Kick-off: 31 December, 18:00 CET. Al Ittihad return from the break unbeaten at home this season and have won four consecutive meetings with Al Taawoun. The visitors have improved recently, but their inability to win away and their lack of goals leave the hosts as the stronger side in Jeddah.",
+          "evaluation": {
+            "modelScore": 58,
+            "marketImpliedProb": 62,
+            "modelProjectedProb": 68,
+            "valueDelta": "+6%",
+            "stakesTier": "High",
+            "stakesNote": "Fifth-placed Al Ittihad (33 points) want to close the gap to the top four, while 16th-placed Al Taawoun (12 points) need every point in their fight against relegation.",
+            "conditionNote": "Both sides return after a break in the league schedule. Al Ittihad miss Mukhtar Ali and Hamed Al-Ghamdi, with Hassan Kadesh short of full fitness; Al Taawoun are without Fahad Al-Rashidi, Saif Rajab and suspended Bassam Al Hurayji.",
+            "offFieldNote": "Al Ittihad coach Jens Wissing said Georginio Wijnaldum is out of the side for technical reasons and told him he was not mentally ready for recent matches.",
+            "riskFlags": [
+              "Al Ittihad's frequent draws remain a concern, including three in four December league games",
+              "Al Taawoun have improved over their last three matches",
+              "The absence of Mukhtar Ali weakens the hosts' midfield balance"
+            ],
+            "logicVerdict": "Al Ittihad's unbeaten home record and recent dominance over these opponents meet a side that has not won away all season. The hosts' own absences limit the margin, but the overall balance still favours them.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 48,
+                "weight": 25,
+                "advantage": "even",
+                "detail": "Al Ittihad are without Mukhtar Ali and several players are short of fitness, while Al Taawoun also miss two injured players and a suspended one."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 74,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Al Ittihad are unbeaten at home and have won four straight against Al Taawoun, who have taken only two points from eight away games."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 52,
+                "weight": 20,
+                "advantage": "even",
+                "detail": "Al Ittihad are chasing a top-four place and Al Taawoun are fighting relegation, giving both teams strong motivation."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 45,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "Wijnaldum remains outside Al Ittihad's plans after his coach explained that the midfielder felt mentally unready."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 68,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 68% for Al Ittihad versus a 62% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "draw",
+          "homeScore": 2,
+          "awayScore": 2,
+          "outcome": "miss"
+        },
+        {
+          "id": "nba-atl-mil-20261231",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2026-12-31T20:00:00Z",
+          "venue": "State Farm Arena, Atlanta",
+          "homeTeam": {
+            "name": "Atlanta Hawks",
+            "shortName": "ATL",
+            "formIndex": 64
+          },
+          "awayTeam": {
+            "name": "Milwaukee Bucks",
+            "shortName": "MIL",
+            "formIndex": 12
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 83,
+          "edgeIndex": 1.22,
+          "greenTeam": {
+            "name": "Atlanta Hawks",
+            "strengths": [
+              "Fifth in the East at 19-13 and 9-7 at home",
+              "Won three straight against Milwaukee",
+              "Dyson Daniels leads the league with 3.0 steals per game"
+            ],
+            "weaknesses": [
+              "Jalen Johnson is out with an ankle sprain",
+              "Inconsistent recently, including a 132-96 loss to San Antonio",
+              "Aaron Wiggins and Mouhamed Gueye are also unavailable"
+            ]
+          },
+          "redTeam": {
+            "name": "Milwaukee Bucks",
+            "strengths": [
+              "Rookie Brayden Burries scored 24 points in the last game"
+            ],
+            "weaknesses": [
+              "Lost 11 consecutive games and only 1-16 away",
+              "Myles Turner, Kyle Kuzma, Jaime Jaquez Jr. and Ryan Rollins are out",
+              "Worst net rating in the league over the last ten games"
+            ]
+          },
+          "summary": "Kick-off: 31 December, 21:00 CET. Atlanta host a Milwaukee side on an 11-game losing streak that is further weakened by injuries. The Hawks are missing Jalen Johnson, which limits any claim beyond an already high consensus, but they remain by far the stronger team.",
+          "evaluation": {
+            "modelScore": 69,
+            "marketImpliedProb": 79,
+            "modelProjectedProb": 83,
+            "valueDelta": "+4%",
+            "stakesTier": "Moderate",
+            "stakesNote": "Fifth-placed Atlanta (19-13) are protecting a top-six Eastern place, whereas Milwaukee (5-29) are last in the East and looking simply to end their losing run.",
+            "conditionNote": "Both teams played on Tuesday. Milwaukee are without Myles Turner, Kyle Kuzma, Jaime Jaquez Jr. and Ryan Rollins; Atlanta miss Jalen Johnson, Aaron Wiggins, Mouhamed Gueye, Asa Newell and Henri Veesaar, while CJ McCollum returned on Tuesday.",
+            "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+            "riskFlags": [
+              "Atlanta are still without Jalen Johnson",
+              "Atlanta's recent performances have been uneven",
+              "The short price leaves little room for additional value"
+            ],
+            "logicVerdict": "Atlanta's perimeter pressure targets a Milwaukee offence with no consistent rhythm, and Milwaukee lack several important players. The projection stays close to consensus because Atlanta also have notable absences.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 74,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Milwaukee miss four major rotation players including Myles Turner, while Atlanta are also reduced by the absence of Jalen Johnson."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 88,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Milwaukee have lost 11 straight and were last in net rating over the past ten games; Atlanta have won three consecutive meetings."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 60,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Atlanta have more to gain as a top-six contender in the East, while Milwaukee are well adrift in last place."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 50,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "No verified off-field or personal disruptions reported for either side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 62,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 83% for Atlanta Hawks versus a 79% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 128,
+          "awayScore": 111,
+          "outcome": "hit"
+        }
+      ]
+    },
     {
       "slateDate": "2026-12-30",
       "title": "Wednesday Deep-Edge Slate",
