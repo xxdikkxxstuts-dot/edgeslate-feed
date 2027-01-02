@@ -1,178 +1,284 @@
 {
   "schemaVersion": 2,
-  "slateDate": "2027-01-01",
-  "generatedAt": "2027-01-01T07:00:00Z",
-  "title": "Friday Deep-Edge Slate",
+  "slateDate": "2027-01-02",
+  "generatedAt": "2027-01-02T07:02:31Z",
+  "title": "Saturday Deep-Edge Slate",
   "methodologyVersion": "EdgeModel v2.0",
   "matchups": [
     {
-      "id": "epl-lee-eve-20270101",
+      "id": "ita-fio-laz-20270102",
       "sport": "football",
-      "league": "Premier League",
-      "leagueBadge": "EPL",
-      "kickoff": "2027-01-01T20:00:00Z",
-      "venue": "Elland Road, Leeds",
+      "league": "Serie A",
+      "leagueBadge": "SERIE A",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "venue": "Stadio Artemio Franchi, Florence",
       "homeTeam": {
-        "name": "Leeds United",
-        "shortName": "LEE",
-        "formIndex": 76
+        "name": "Fiorentina",
+        "shortName": "FIO",
+        "formIndex": 32
       },
       "awayTeam": {
-        "name": "Everton",
-        "shortName": "EVE",
-        "formIndex": 34
+        "name": "Lazio",
+        "shortName": "LAZ",
+        "formIndex": 90
       },
-      "projectedWinner": "home",
-      "edgeConfidence": 58,
-      "edgeIndex": 1.83,
+      "projectedWinner": "away",
+      "edgeConfidence": 60,
+      "edgeIndex": 1.95,
       "greenTeam": {
-        "name": "Leeds United",
+        "name": "Lazio",
         "strengths": [
-          "Fifth in the Premier League with 30 points and a +13 goal difference",
-          "Won 5-0 at Hull on 29 December and 3-0 at home to Fulham on 19 December",
-          "Near-full squad, with only Brenden Aaronson and Mateo Joseph listed out"
+          "Unbeaten Serie A leaders with 42 points from 16 matches",
+          "Won the Supercoppa Italiana by beating Inter 2-1 in Milan on 22 December",
+          "Scored 40 league goals and conceded only 15"
         ],
         "weaknesses": [
-          "Lost 2-0 at Aston Villa on Boxing Day",
-          "Quick turnaround means Daniel Farke will make late selection calls",
-          "Everton lead the recent head-to-head series 2-1-2"
+          "Lost four of their last five league meetings with Fiorentina",
+          "Centre-backs Josip Sutalo and Danilo Doekhi are injured",
+          "Fiorentina have won their last three home games against Lazio"
         ]
       },
       "redTeam": {
-        "name": "Everton",
+        "name": "Fiorentina",
         "strengths": [
-          "Held Manchester City 0-0 on 29 December",
-          "Jack Grealish returns after being ineligible against City",
-          "Christian Nørgaard is the only confirmed absentee"
+          "Beat Juventus in December and recently reached the Coppa Italia quarter-finals",
+          "Mateo Pellegrino scored in each of his last three home matches",
+          "Won their last three home meetings with Lazio"
         ],
         "weaknesses": [
-          "No league win in their last four matches",
-          "Scored two goals across their last four league matches",
-          "14th with 19 points and a -7 goal difference"
+          "Seventeenth in Serie A with 12 points",
+          "Conceded 34 league goals and have yet to keep a clean sheet",
+          "Only one Serie A home win this season"
         ]
       },
-      "summary": "Kick-off: 1 January, 21:00 CET. Fifth-placed Leeds host an Everton side without a league win in four matches and with just two goals in that run. Leeds' home form and near-full squad give them a clear structural edge over a visitor that has leaned on defensive resilience.",
+      "summary": "Kick-off: 2 January, 15:00 CET. Unbeaten leaders Lazio return from the winter break to face a Fiorentina side sitting 17th with the league's most fragile defence. Fiorentina's strong recent record against Lazio in Florence is the main counterargument, but the gap in current quality is substantial.",
       "evaluation": {
-        "modelScore": 62,
-        "marketImpliedProb": 52,
-        "modelProjectedProb": 58,
-        "valueDelta": "+6%",
+        "modelScore": 68,
+        "marketImpliedProb": 47,
+        "modelProjectedProb": 60,
+        "valueDelta": "+13%",
         "stakesTier": "High",
-        "stakesNote": "Leeds are chasing European qualification from fifth place, while 14th-placed Everton are trying to stay clear of the relegation zone.",
-        "conditionNote": "Both sides played on 29 December, so rest is equal. Leeds are without Brenden Aaronson and Mateo Joseph; Everton miss Christian Nørgaard after Achilles surgery, while Harrison Armstrong is fit after cramp.",
-        "offFieldNote": "Everton manager David Moyes has said he hopes to add players in January, and recent reports say club leadership still backs him; no verified personal disruptions reported for either side.",
+        "stakesNote": "Lazio lead Inter by five points and are pursuing a surprise title, while Fiorentina sit just above the relegation zone and urgently need home points.",
+        "conditionNote": "Both teams are rested after the winter break; Fiorentina last played on 20 December and Lazio on 22 December. Lazio are without Sutalo and Doekhi, and Matteo Cancellieri was a doubt; Fiorentina miss Fabiano Parisi and Victor Valdepenas, and Christ Oulai serves a suspension.",
+        "offFieldNote": "Franco Mastantuono's loan from Real Madrid may end early, and reports on 1 January described a Fiorentina fan protest and a meeting between president Giuseppe Commisso and the squad.",
         "riskFlags": [
-          "Everton kept a clean sheet against Manchester City in their last match",
-          "Leeds selection calls after a short turnaround",
-          "Grealish's return adds creativity to Everton's attack"
+          "Fiorentina have won three straight home games against Lazio",
+          "Lazio's defence is missing two centre-backs",
+          "Fiorentina's survival pressure could produce a stronger home performance"
         ],
-        "logicVerdict": "Leeds combine better form at both ends with a near-complete squad, while Everton's attack has stalled. That gap looks larger than the consensus baseline suggests.",
+        "logicVerdict": "Lazio lead the league and have been unbeaten for 17 matches across competitions, whereas Fiorentina have conceded more than two goals per Serie A home game. Their recent head-to-head history in Florence appears to make the consensus too cautious about Lazio.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 55,
+            "score": 56,
             "weight": 25,
-            "advantage": "even",
-            "detail": "Rest is equal after both played on 29 December, and neither side has a major new absence."
+            "advantage": "green",
+            "detail": "Both sides return rested from the winter break; Fiorentina lose their suspended midfielder Oulai and two defenders, while Lazio are without two centre-backs."
           },
           {
             "key": "form_tactics",
             "label": "Form & Tactics",
-            "score": 72,
+            "score": 82,
             "weight": 25,
             "advantage": "green",
-            "detail": "Leeds scored eight goals in their last two wins, while Everton have scored twice in their last four league matches."
+            "detail": "Lazio have scored 40 league goals and conceded 15, while Fiorentina have taken just 12 points and kept no clean sheets."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
-            "score": 60,
+            "score": 66,
             "weight": 20,
             "advantage": "green",
-            "detail": "A European push for Leeds carries more urgency than Everton's mid-table cushion above the drop zone."
+            "detail": "Lazio are defending a five-point lead at the top, but Fiorentina are highly motivated by a relegation fight."
           },
           {
             "key": "off_field",
             "label": "Off-Field & Personal",
-            "score": 52,
+            "score": 62,
             "weight": 15,
-            "advantage": "even",
-            "detail": "Everton's January recruitment talk is a minor distraction; there are no verified personal absences."
+            "advantage": "green",
+            "detail": "Reported fan unrest and uncertainty over Mastantuono's loan affect Fiorentina, with no comparable disruption reported at Lazio."
           },
           {
             "key": "market_edge",
             "label": "Model vs Consensus",
-            "score": 70,
+            "score": 76,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model projects 58% for Leeds United versus a 52% consensus baseline."
+            "detail": "The model gives Lazio 60%, well above the 47% consensus baseline, despite Fiorentina's favourable recent record in this fixture."
           }
         ]
       }
     },
     {
-      "id": "efl-bir-por-20270101",
+      "id": "epl-nfo-ful-20270102",
       "sport": "football",
-      "league": "EFL Championship",
-      "leagueBadge": "EFL CH",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "venue": "St Andrew's Stadium, Birmingham",
+      "league": "Premier League",
+      "leagueBadge": "EPL",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "venue": "The City Ground, Nottingham",
       "homeTeam": {
-        "name": "Birmingham City",
-        "shortName": "BIR",
-        "formIndex": 58
+        "name": "Nottingham Forest",
+        "shortName": "NFO",
+        "formIndex": 64
       },
       "awayTeam": {
-        "name": "Portsmouth",
-        "shortName": "POR",
-        "formIndex": 30
+        "name": "Fulham",
+        "shortName": "FUL",
+        "formIndex": 22
       },
       "projectedWinner": "home",
-      "edgeConfidence": 59,
-      "edgeIndex": 1.77,
+      "edgeConfidence": 58,
+      "edgeIndex": 1.91,
       "greenTeam": {
-        "name": "Birmingham City",
+        "name": "Nottingham Forest",
         "strengths": [
-          "Fifth in the Championship with 39 points and a +12 goal difference",
-          "Scored two or more goals in nine of their last ten home matches",
-          "Won 1-0 at Portsmouth on 12 December"
+          "Unbeaten in their last four home matches, with wins over Manchester City, Chelsea and Everton",
+          "Only one defeat in their last seven Premier League matches",
+          "Liam Delap has scored in his last three league games at the City Ground"
         ],
         "weaknesses": [
-          "Four home matches without a win",
-          "Lost 4-3 at home to Cardiff on 29 December",
-          "Ethan Laird and Marc Leonard remain sidelined"
+          "Won only one of eight Premier League meetings with Fulham",
+          "Several doubtful players, including Dan Ndoye",
+          "Six points above Fulham, so the gap in the table is not large"
         ]
       },
       "redTeam": {
-        "name": "Portsmouth",
+        "name": "Fulham",
         "strengths": [
-          "Led 2-1 at Millwall before conceding late",
-          "Won 1-0 at Preston on 9 December",
-          "Scored six goals across their last two matches"
+          "Won six of eight Premier League meetings with Nottingham Forest",
+          "Took three points away at Coventry and earned points at Aston Villa, Manchester City and Tottenham this season",
+          "Calvin Bassey ended their goal drought against Arsenal"
         ],
         "weaknesses": [
-          "Five defeats in their last seven matches",
-          "Long injury list, including Colby Bishop, Marko Milovanovic and Thomas Waddingham",
-          "Conceded late goals in each of their last two matches"
+          "Lost four consecutive Premier League matches",
+          "Eighteenth with 13 points and only two league wins",
+          "Won just two of their last 19 Premier League away matches"
         ]
       },
-      "summary": "Kick-off: 1 January, 16:00 CET. Promotion-chasing Birmingham host a Portsmouth side that has lost five of seven and has a long injury list. Birmingham's home scoring record outweighs their recent defensive lapses.",
+      "summary": "Kick-off: 2 January, 16:00 CET. Nottingham Forest welcome Fulham to the City Ground, where Forest are unbeaten in four matches, against a side that has lost four league games in a row. Forest's defensive doubts and Fulham's excellent head-to-head record keep the projection measured.",
       "evaluation": {
-        "modelScore": 61,
-        "marketImpliedProb": 54,
-        "modelProjectedProb": 59,
-        "valueDelta": "+5%",
+        "modelScore": 62,
+        "marketImpliedProb": 50,
+        "modelProjectedProb": 58,
+        "valueDelta": "+8%",
         "stakesTier": "High",
-        "stakesNote": "Fifth-placed Birmingham need points to stay in the promotion race, while 17th-placed Portsmouth are trying to stop a slide toward the lower half.",
-        "conditionNote": "Both sides played on 29 December. Portsmouth list around ten absentees, including Bishop, Milovanovic, Waddingham and Ogilvie, and have doubts over Iyad Mohamed and Marlon Pack; Birmingham are without Laird and Leonard.",
-        "offFieldNote": "Local reports describe growing fan pressure on Portsmouth head coach John Mousinho; no verified personal disruptions reported for either side.",
+        "stakesNote": "Fulham are 18th and need points to escape the relegation zone, while 13th-placed Forest want to build further distance from the bottom three.",
+        "conditionNote": "Both teams played on 30 December, leaving equal rest. Forest miss Savona with a knee injury, and Ndoye, Muñoz, Milenkovic and Diomande are doubtful; Fulham miss Sessegnon, King, Bobb and Lecomte.",
+        "offFieldNote": "Fulham manager Álvaro Arbeloa is under pressure, with reports that the club has been linked with potential replacements but expects him to remain for this match; Oliver Glasner has also publicly called for January reinforcements at Forest.",
         "riskFlags": [
-          "Birmingham have gone four home matches without a win",
-          "Birmingham conceded four at home to Cardiff",
-          "Portsmouth have scored six goals in two matches"
+          "Fulham have won six of eight Premier League meetings with Forest",
+          "Forest could be missing several defenders and Dan Ndoye",
+          "Fulham's relegation pressure may force a response"
         ],
-        "logicVerdict": "Portsmouth's injury crisis and repeated late collapses leave them poorly equipped for a Birmingham side that usually scores freely at St Andrew's. The depth gap pushes the projection above the consensus baseline.",
+        "logicVerdict": "Forest have recovered their home form and have been resilient over the past seven league matches, while Fulham arrive after four straight defeats under a manager facing scrutiny. The historical head-to-head record should count for less than the current difference in form.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 52,
+            "weight": 25,
+            "advantage": "even",
+            "detail": "Rest is equal after both played on 30 December, and both sides have notable injury concerns."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 74,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Forest are unbeaten in four home games, whereas Fulham have lost four league matches in succession."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 48,
+            "weight": 20,
+            "advantage": "even",
+            "detail": "Fulham's position in the relegation zone gives the visitors slightly greater urgency than 13th-placed Forest."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 64,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Fulham face uncertainty over Arbeloa's future, while Forest's reported concern is Glasner's request for January reinforcements."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 72,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "The model rates Forest at 58% against a 50% consensus baseline, weighting current home form above historical head-to-head results."
+          }
+        ]
+      }
+    },
+    {
+      "id": "epl-bha-mun-20270102",
+      "sport": "football",
+      "league": "Premier League",
+      "leagueBadge": "EPL",
+      "kickoff": "2027-01-02T12:30:00Z",
+      "venue": "American Express Stadium, Falmer",
+      "homeTeam": {
+        "name": "Brighton & Hove Albion",
+        "shortName": "BHA",
+        "formIndex": 82
+      },
+      "awayTeam": {
+        "name": "Manchester United",
+        "shortName": "MAN",
+        "formIndex": 55
+      },
+      "projectedWinner": "home",
+      "edgeConfidence": 61,
+      "edgeIndex": 1.74,
+      "greenTeam": {
+        "name": "Brighton & Hove Albion",
+        "strengths": [
+          "Third in the Premier League with 34 points and only 12 goals conceded",
+          "Unbeaten in their last five matches, including consecutive 4-0 league wins",
+          "Have had one more day of rest than Manchester United"
+        ],
+        "weaknesses": [
+          "Lewis Dunk, Kaoru Mitoma, Ferguson and Yalcouyé are injured",
+          "Drew 1-1 at Tottenham on 29 December",
+          "Brighton's defensive form faces a Manchester United side that has kept two straight clean sheets"
+        ]
+      },
+      "redTeam": {
+        "name": "Manchester United",
+        "strengths": [
+          "Won their last two league matches 2-0 against Nottingham Forest and Sunderland",
+          "Delivered consecutive clean sheets under Mauricio Pochettino",
+          "Bruno Fernandes leads the team with eight goals"
+        ],
+        "weaknesses": [
+          "Fifteenth with 17 points and 35 goals conceded",
+          "Six players listed as injured, including Sesko, Mount and Ugarte",
+          "Santos is suspended for this match"
+        ]
+      },
+      "summary": "Kick-off: 2 January, 13:30 CET. Third-placed Brighton host Manchester United after conceding only 12 goals in 18 league matches. United arrive in better form than their league position suggests, but their lengthy injury list and shorter rest favour Brighton.",
+      "evaluation": {
+        "modelScore": 64,
+        "marketImpliedProb": 54,
+        "modelProjectedProb": 61,
+        "valueDelta": "+7%",
+        "stakesTier": "High",
+        "stakesNote": "Brighton are one point behind Manchester City and need a win after Leeds moved to within one point of them, while Manchester United are fighting to move away from the relegation zone.",
+        "conditionNote": "Brighton last played on 29 December and Manchester United on 30 December. Brighton miss Dunk, Mitoma, Yalcouyé and Ferguson; United miss Mount, Ugarte, Yoro, Baleba, Sesko and De Ligt, Santos is suspended, and Martínez and Cunha are doubtful.",
+        "offFieldNote": "Mauricio Pochettino has said Manchester United are working on several January transfer targets; no verified personal disruptions reported for either side.",
+        "riskFlags": [
+          "Manchester United have won two consecutive matches with clean sheets",
+          "Early 13:30 CET kick-off during a congested holiday period",
+          "Brighton lack Lewis Dunk and Kaoru Mitoma"
+        ],
+        "logicVerdict": "Brighton's defensive record and additional rest outweigh the improvement shown by Manchester United over their last two matches. United's depleted squad makes it harder for them to sustain that improvement away from home.",
         "factors": [
           {
             "key": "condition",
@@ -180,31 +286,137 @@
             "score": 68,
             "weight": 25,
             "advantage": "green",
-            "detail": "Portsmouth have around ten players out, while Birmingham's absences are limited to Laird and Leonard."
+            "detail": "Brighton have an extra day of rest, and Manchester United have six injured players plus a suspended Santos."
           },
           {
             "key": "form_tactics",
             "label": "Form & Tactics",
-            "score": 57,
+            "score": 72,
             "weight": 25,
             "advantage": "green",
-            "detail": "Birmingham's home scoring record offsets their four-match home winless run; Portsmouth have lost five of seven."
+            "detail": "Brighton are unbeaten in five and have conceded only 12 league goals, against 35 conceded by Manchester United."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
-            "score": 60,
+            "score": 55,
             "weight": 20,
-            "advantage": "green",
-            "detail": "Birmingham are fighting for promotion, while Portsmouth are mid-table with a cushion above the bottom three."
+            "advantage": "even",
+            "detail": "Brighton need points to maintain their place in the top four, while Manchester United are equally motivated to escape the lower reaches of the table."
           },
           {
             "key": "off_field",
             "label": "Off-Field & Personal",
-            "score": 53,
+            "score": 52,
             "weight": 15,
             "advantage": "even",
-            "detail": "Portsmouth face fan criticism of Mousinho; there are no verified personal absences."
+            "detail": "Manchester United are discussing January transfers during a difficult season; Brighton present a stable public picture and no personal disruptions are reported."
+          },
+          {
+            "key": "market_edge",
+            "label": "Model vs Consensus",
+            "score": 68,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "The model projects Brighton at 61%, compared with a 54% consensus baseline, reflecting United's availability problems."
+          }
+        ]
+      }
+    },
+    {
+      "id": "lig1-lor-aux-20270102",
+      "sport": "football",
+      "league": "Ligue 1",
+      "leagueBadge": "LIGUE 1",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "venue": "Stade du Moustoir - Yves Allainmat, Lorient",
+      "homeTeam": {
+        "name": "Lorient",
+        "shortName": "LOR",
+        "formIndex": 78
+      },
+      "awayTeam": {
+        "name": "AJ Auxerre",
+        "shortName": "AUX",
+        "formIndex": 36
+      },
+      "projectedWinner": "home",
+      "edgeConfidence": 62,
+      "edgeIndex": 1.69,
+      "greenTeam": {
+        "name": "Lorient",
+        "strengths": [
+          "Won their last three competitive matches",
+          "Best defensive rate in Ligue 1, with 11 goals conceded in 14 matches",
+          "Near-full squad, with Nathaniel Adjei returning"
+        ],
+        "weaknesses": [
+          "Scored only 14 league goals, joint second-fewest in Ligue 1",
+          "Auxerre have taken points in nine of their last 10 visits to Lorient",
+          "Ibrahima Baldé remains unavailable with a heel problem"
+        ]
+      },
+      "redTeam": {
+        "name": "AJ Auxerre",
+        "strengths": [
+          "Advanced in the Coupe de France on penalties despite a 0-0 draw with sixth-tier COSNE",
+          "Avoided defeat in four of their last five competitive away matches before the break",
+          "Have taken points in nine of their last 10 visits to Stade du Moustoir"
+        ],
+        "weaknesses": [
+          "Sixteenth in the relegation playoff position with 13 points",
+          "Winless in seven successive Ligue 1 matches",
+          "Several injuries, including long-term absences for Assane Diousse and Bryan Okoh"
+        ]
+      },
+      "summary": "Kick-off: 2 January, 21:00 CET. Lorient return from the winter break on three consecutive wins and meet Auxerre, who occupy the relegation playoff place and have not won in seven league matches. Lorient's limited scoring means a goalless or low-scoring draw remains the clearest upset route.",
+      "evaluation": {
+        "modelScore": 66,
+        "marketImpliedProb": 56,
+        "modelProjectedProb": 62,
+        "valueDelta": "+6%",
+        "stakesTier": "High",
+        "stakesNote": "Lorient are one point below a European place, while Auxerre need to climb out of the 16th-place relegation playoff position.",
+        "conditionNote": "Both teams are well rested after last playing on 18 and 19 December respectively. Lorient miss Ibrahima Baldé and Mohamed Bamba, with Adjei back; Auxerre miss Diousse and Okoh, while Sekou Fofana, Lamine Sy, Kevin Danois and Romain Faivre also had fitness issues before the match week.",
+        "offFieldNote": "Lorient want to loan out Mohamed Bamba and have invited Bandiougou Fadiga to leave, while pressure on Auxerre manager Will Still has grown during the league winless run.",
+        "riskFlags": [
+          "Auxerre have taken points in nine of their last 10 visits to Lorient",
+          "Lorient have scored only 14 league goals, increasing the chance of a draw",
+          "Auxerre's survival needs could produce an immediate response"
+        ],
+        "logicVerdict": "Lorient combine the league's best defensive rate with a nearly complete squad, and Auxerre have created very few clear chances all season. The modest improvement over the consensus recognises that Lorient's own scoring limitations preserve a meaningful draw risk.",
+        "factors": [
+          {
+            "key": "condition",
+            "label": "Condition & Fatigue",
+            "score": 68,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Both teams had the winter break, but Lorient return almost at full strength while Auxerre carry a much longer injury list."
+          },
+          {
+            "key": "form_tactics",
+            "label": "Form & Tactics",
+            "score": 76,
+            "weight": 25,
+            "advantage": "green",
+            "detail": "Lorient have won three straight matches and conceded 11 league goals; Auxerre are without a league win in seven."
+          },
+          {
+            "key": "stakes",
+            "label": "Stakes & Motivation",
+            "score": 56,
+            "weight": 20,
+            "advantage": "green",
+            "detail": "Lorient can move toward European qualification, and Auxerre are similarly motivated because they occupy the relegation playoff spot."
+          },
+          {
+            "key": "off_field",
+            "label": "Off-Field & Personal",
+            "score": 60,
+            "weight": 15,
+            "advantage": "green",
+            "detail": "Auxerre manager Will Still is under growing pressure, while Lorient's reported departures concern fringe players."
           },
           {
             "key": "market_edge",
@@ -212,211 +424,211 @@
             "score": 66,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model projects 59% for Birmingham City versus a 54% consensus baseline."
+            "detail": "The model gives Lorient 62% versus a 56% consensus baseline, retaining a substantial allowance for a low-scoring draw."
           }
         ]
       }
     },
     {
-      "id": "efl-brc-whu-20270101",
-      "sport": "football",
-      "league": "EFL Championship",
-      "leagueBadge": "EFL CH",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "venue": "Ashton Gate, Bristol",
+      "id": "nba-cha-cle-20270102",
+      "sport": "basketball",
+      "league": "NBA",
+      "leagueBadge": "NBA",
+      "kickoff": "2027-01-02T18:00:00Z",
+      "venue": "Spectrum Center, Charlotte",
       "homeTeam": {
-        "name": "Bristol City",
-        "shortName": "BRC",
-        "formIndex": 12
+        "name": "Charlotte Hornets",
+        "shortName": "CHA",
+        "formIndex": 66
       },
       "awayTeam": {
-        "name": "West Ham United",
-        "shortName": "WHU",
-        "formIndex": 72
+        "name": "Cleveland Cavaliers",
+        "shortName": "CLE",
+        "formIndex": 75
       },
       "projectedWinner": "away",
       "edgeConfidence": 61,
-      "edgeIndex": 1.69,
+      "edgeIndex": 1.68,
       "greenTeam": {
-        "name": "West Ham United",
+        "name": "Cleveland Cavaliers",
         "strengths": [
-          "Four unbeaten, including a 3-0 win at Southampton on 29 December",
-          "Beat Bristol City 2-0 on 12 December",
-          "Best goal difference in the top six, at +19"
+          "Won five of their last six games",
+          "Donovan Mitchell scored a season-high 42 points against the Clippers",
+          "One game ahead of Charlotte in the Eastern Conference"
         ],
         "weaknesses": [
-          "Lost 2-0 at home to Middlesbrough on 8 December",
-          "Drew 1-1 with Norwich on Boxing Day",
-          "Long trip west on a holiday weekend with travel disruption"
+          "Road record of 5-10",
+          "Jarrett Allen is questionable with a right knee issue",
+          "Have not held an opponent under 100 points this season"
         ]
       },
       "redTeam": {
-        "name": "Bristol City",
+        "name": "Charlotte Hornets",
         "strengths": [
-          "New head coach Aaron Ramsey takes charge for the first time",
-          "Home crowd ready to back a fresh start",
-          "Drew 1-1 at QPR on Boxing Day"
+          "Won nine of their last 11 games before this matchup",
+          "Beat Cleveland 124-112 on 9 November and grabbed 17 offensive rebounds",
+          "Home record of 9-10"
         ],
         "weaknesses": [
-          "Eleven league matches without a win since 31 October",
-          "23rd with 20 points and a -24 goal difference",
-          "Gibson Yah is out, and Cameron Pring, Scott Twine and Lorent Tolaj are also sidelined"
+          "Lost 115-93 at home to San Antonio on 31 December",
+          "Kon Knueppel and Coby White are out",
+          "Tenth in the Eastern Conference at 14-19"
         ]
       },
-      "summary": "Kick-off: 1 January, 16:00 CET. West Ham are unbeaten in four and visit a Bristol City side that has gone 11 league matches without a win and sits 23rd. Aaron Ramsey's debut adds uncertainty, but the quality gap between the squads is wide.",
+      "summary": "Tip-off: 2 January, 19:00 CET. Cleveland visit Charlotte after a 135-123 win over the Clippers, while the Hornets are looking to bounce back from a heavy loss to San Antonio. Cleveland's current momentum gives them the edge, but their poor road record and Charlotte's earlier win in this matchup limit the projected advantage.",
       "evaluation": {
-        "modelScore": 62,
+        "modelScore": 59,
         "marketImpliedProb": 57,
         "modelProjectedProb": 61,
         "valueDelta": "+4%",
         "stakesTier": "High",
-        "stakesNote": "Sixth-placed West Ham are pushing for promotion, while 23rd-placed Bristol City are in the relegation zone and starting again under a new head coach.",
-        "conditionNote": "Both sides played on 29 December. Bristol City lose Gibson Yah and remain without Cameron Pring, Scott Twine and Lorent Tolaj; no new West Ham absences have been reported.",
-        "offFieldNote": "Bristol City appointed Aaron Ramsey as head coach on 30 December, three weeks after Michael Skubala was dismissed; no verified personal disruptions reported for either side.",
+        "stakesNote": "An Eastern Conference contest between eighth-placed Cleveland (16-18) and tenth-placed Charlotte (14-19), both competing for position around the playoff and play-in cutoffs.",
+        "conditionNote": "Both teams last played on 31 December and have equal rest, although Cleveland must travel for this early afternoon game. Charlotte are without Coby White and Kon Knueppel; Cleveland are without Nae'Qwan Tomlin and Jaylon Tyson according to ESPN, and Jarrett Allen is questionable.",
+        "offFieldNote": "Charlotte's Grant Williams missed the previous game against San Antonio for personal reasons, so his availability could affect the Hornets' rotation.",
         "riskFlags": [
-          "A new head coach can lift Bristol City's performance",
-          "West Ham have drawn with Norwich and lost to Middlesbrough in December",
-          "Holiday travel disruption on the way to Bristol"
+          "Jarrett Allen's knee management could weaken Cleveland's frontcourt",
+          "Cleveland are only 5-10 away from home",
+          "Charlotte grabbed 17 offensive rebounds in the previous meeting"
         ],
-        "logicVerdict": "Bristol City have lost four of five, scoring two and conceding 13, and their injury list is growing. One training session under Ramsey is unlikely to close that gap, so the model stays above the consensus baseline.",
+        "logicVerdict": "Cleveland's offensive form and Charlotte's loss of Coby White support the visitors, but the small gap between the model and the consensus reflects Cleveland's poor away record and the uncertainty around Jarrett Allen.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 62,
+            "score": 58,
             "weight": 25,
             "advantage": "green",
-            "detail": "Bristol City have lost Yah and three other players, while West Ham travel without new reported absences."
+            "detail": "Rest is equal; Charlotte miss two important players in White and Knueppel, while Cleveland are uncertain about Allen and must travel early."
           },
           {
             "key": "form_tactics",
             "label": "Form & Tactics",
-            "score": 74,
+            "score": 66,
             "weight": 25,
             "advantage": "green",
-            "detail": "West Ham are unbeaten in four with a +19 goal difference; Bristol City have scored two and conceded 13 in five."
+            "detail": "Cleveland have won five of six, but Charlotte won nine of their last 11 and beat Cleveland in November."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
-            "score": 62,
+            "score": 54,
             "weight": 20,
-            "advantage": "green",
-            "detail": "Both sides have a lot to play for, but West Ham's promotion push is set against Bristol's transition under a new coach."
+            "advantage": "even",
+            "detail": "Both teams are fighting for Eastern Conference positioning, with Cleveland two wins ahead of Charlotte."
           },
           {
             "key": "off_field",
             "label": "Off-Field & Personal",
-            "score": 40,
+            "score": 55,
             "weight": 15,
-            "advantage": "red",
-            "detail": "Ramsey's appointment brings a fresh dressing-room reset for the hosts, which works slightly against the projection."
+            "advantage": "even",
+            "detail": "Charlotte's rotation may again be affected by Grant Williams following his absence for personal reasons; no verified personal disruptions reported for Cleveland."
           },
           {
             "key": "market_edge",
             "label": "Model vs Consensus",
-            "score": 64,
+            "score": 60,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model projects 61% for West Ham United versus a 57% consensus baseline."
+            "detail": "The model gives Cleveland 61%, slightly above the 57% consensus baseline, after applying a cautious discount for Cleveland's road record."
           }
         ]
       }
     },
     {
-      "id": "efl-mid-pne-20270101",
-      "sport": "football",
-      "league": "EFL Championship",
-      "leagueBadge": "EFL CH",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "venue": "Riverside Stadium, Middlesbrough",
+      "id": "nba-den-nyk-20270102",
+      "sport": "basketball",
+      "league": "NBA",
+      "leagueBadge": "NBA",
+      "kickoff": "2027-01-02T22:00:00Z",
+      "venue": "Ball Arena, Denver",
       "homeTeam": {
-        "name": "Middlesbrough",
-        "shortName": "MID",
-        "formIndex": 80
+        "name": "Denver Nuggets",
+        "shortName": "DEN",
+        "formIndex": 74
       },
       "awayTeam": {
-        "name": "Preston North End",
-        "shortName": "PNE",
-        "formIndex": 28
+        "name": "New York Knicks",
+        "shortName": "NYK",
+        "formIndex": 40
       },
       "projectedWinner": "home",
-      "edgeConfidence": 75,
-      "edgeIndex": 1.32,
+      "edgeConfidence": 66,
+      "edgeIndex": 1.52,
       "greenTeam": {
-        "name": "Middlesbrough",
+        "name": "Denver Nuggets",
         "strengths": [
-          "Top of the Championship with 48 points, three clear of second place",
-          "Best home record in the division: nine wins and three draws from 12",
-          "Four wins in their last five, including 3-1 at Preston on 12 December"
+          "19-13 record and a 123-114 win at Minnesota on 31 December",
+          "Jamal Murray averages 26.5 points and Nikola Jokic 23.4 points, 9.9 rebounds and 8.8 assists",
+          "Home altitude during the Knicks' Western road trip"
         ],
         "weaknesses": [
-          "Lost 1-0 at Sheffield United on Boxing Day",
-          "Needed a late surge to beat Bolton 3-2 on 29 December",
-          "Conceded in three of their last five matches"
+          "Only 6-7 at home this season",
+          "Rui Hachimura, Derrick Jones Jr. and Spencer Jones are out",
+          "Kris Dunn is serving a league suspension"
         ]
       },
       "redTeam": {
-        "name": "Preston North End",
+        "name": "New York Knicks",
         "strengths": [
-          "Won 6-0 at West Brom on 29 December",
-          "Ten points from 12 away matches",
-          "Two points behind 21st place"
+          "Reigning NBA champions at 17-17",
+          "Road record of 9-9, even across the season",
+          "Jalen Brunson averages 25.6 points per game"
         ],
         "weaknesses": [
-          "Bottom of the Championship with 19 points",
-          "Ended a six-match winless run only in their last game",
-          "Have not won at Middlesbrough since November 2021"
+          "Won two of their last six games",
+          "Knicks bench scored only 18 points in the 121-102 loss at Phoenix",
+          "Jordan Clarkson, Miles McBride and Mohamed Diawara are out"
         ]
       },
-      "summary": "Kick-off: 1 January, 16:00 CET. Leaders Middlesbrough are unbeaten at home this season and host bottom-placed Preston, who they beat 3-1 three weeks ago. Preston's 6-0 win at West Brom is a warning, but Middlesbrough have the stronger squad and home record.",
+      "summary": "Tip-off: 2 January, 23:00 CET. Denver host New York at Ball Arena after beating Minnesota, while the Knicks continue a Western road trip following a 19-point loss in Phoenix. Denver are the stronger side, but their mediocre home record and several absences keep the model close to the consensus.",
       "evaluation": {
-        "modelScore": 61,
-        "marketImpliedProb": 72,
-        "modelProjectedProb": 75,
+        "modelScore": 57,
+        "marketImpliedProb": 63,
+        "modelProjectedProb": 66,
         "valueDelta": "+3%",
-        "stakesTier": "Critical",
-        "stakesNote": "Middlesbrough are defending a three-point lead at the top, while Preston are bottom and fighting to escape the relegation zone.",
-        "conditionNote": "Both sides played on 29 December, so rest is equal. Preston's Harry Clarke remains unavailable; no major new Middlesbrough absences have been reported.",
-        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+        "stakesTier": "Moderate",
+        "stakesNote": "A meeting between two recent NBA champions: seventh-placed Denver (19-13) in the West and seventh-placed New York (17-17) in the East, both protecting playoff positions.",
+        "conditionNote": "Both teams last played on 31 December. Denver are without Hachimura, Derrick Jones Jr. and Spencer Jones, and Kris Dunn is suspended; New York are without Clarkson, McBride and Diawara, with OG Anunoby questionable and Landry Shamet doubtful on the official NBA report.",
+        "offFieldNote": "Denver's rotation is still adjusting after the December trade that sent Aaron Gordon to the Clippers; no verified personal disruptions reported for either side.",
         "riskFlags": [
-          "Preston scored six goals in their last match",
-          "Preston have taken ten points from 12 away matches",
-          "Middlesbrough lost their last away match"
+          "Denver are 6-7 at home this season",
+          "Multiple Denver wing absences reduce defensive options",
+          "OG Anunoby could return and strengthen New York's perimeter defence"
         ],
-        "logicVerdict": "Middlesbrough's unbeaten home record and their recent win at Preston point to a clear gap in quality. The model rates them slightly above an already high consensus baseline.",
+        "logicVerdict": "Denver have the better record and more effective primary scorers, while New York's shooting has slumped during its road trip. Denver's own injuries and weak home results prevent a larger upgrade beyond the consensus.",
         "factors": [
           {
             "key": "condition",
             "label": "Condition & Fatigue",
-            "score": 55,
+            "score": 51,
             "weight": 25,
             "advantage": "even",
-            "detail": "Rest is equal after both played on 29 December; Preston remain without Harry Clarke."
+            "detail": "Both teams last played on 31 December and both have several unavailable rotation players."
           },
           {
             "key": "form_tactics",
             "label": "Form & Tactics",
-            "score": 74,
+            "score": 70,
             "weight": 25,
             "advantage": "green",
-            "detail": "Middlesbrough are unbeaten at home and won 3-1 at Preston on 12 December."
+            "detail": "Denver won four of their last five games, while Jalen Brunson made only 40.9% of his field goals over New York's recent six-game stretch."
           },
           {
             "key": "stakes",
             "label": "Stakes & Motivation",
-            "score": 62,
+            "score": 52,
             "weight": 20,
-            "advantage": "green",
-            "detail": "Middlesbrough are protecting a three-point lead at the top; Preston's survival need is also urgent."
+            "advantage": "even",
+            "detail": "Both teams are seventh in their conferences and have similar motivation to protect their playoff standing."
           },
           {
             "key": "off_field",
             "label": "Off-Field & Personal",
-            "score": 50,
+            "score": 49,
             "weight": 15,
             "advantage": "even",
-            "detail": "No verified off-field or personal disruptions reported for either side."
+            "detail": "Denver are adapting roles after December's Aaron Gordon trade; no verified personal disruptions reported for either side."
           },
           {
             "key": "market_edge",
@@ -424,119 +636,570 @@
             "score": 58,
             "weight": 15,
             "advantage": "green",
-            "detail": "Model projects 75% for Middlesbrough versus a 72% consensus baseline."
-          }
-        ]
-      }
-    },
-    {
-      "id": "nba-tor-lac-20270101",
-      "sport": "basketball",
-      "league": "NBA",
-      "leagueBadge": "NBA",
-      "kickoff": "2027-01-02T00:30:00Z",
-      "venue": "Scotiabank Arena, Toronto",
-      "homeTeam": {
-        "name": "Toronto Raptors",
-        "shortName": "TOR",
-        "formIndex": 48
-      },
-      "awayTeam": {
-        "name": "LA Clippers",
-        "shortName": "LAC",
-        "formIndex": 14
-      },
-      "projectedWinner": "home",
-      "edgeConfidence": 77,
-      "edgeIndex": 1.31,
-      "greenTeam": {
-        "name": "Toronto Raptors",
-        "strengths": [
-          "Won their last two, including 113-100 over Washington on 31 December",
-          "Stay at home for the second game of their back-to-back",
-          "Won the first meeting with the Clippers this season"
-        ],
-        "weaknesses": [
-          "Scottie Barnes and Kawhi Leonard are out",
-          "Immanuel Quickley and Jakob Poeltl are questionable",
-          "Only 14-19 overall"
-        ]
-      },
-      "redTeam": {
-        "name": "LA Clippers",
-        "strengths": [
-          "Darius Garland scored 23 on his return on 31 December",
-          "Lost by two points to both Philadelphia and Indiana",
-          "Nothing to lose at 6-27"
-        ],
-        "weaknesses": [
-          "Lost four straight",
-          "Played at Cleveland on 31 December and travelled to Toronto for a back-to-back",
-          "Bradley Beal is out, and Garland has a sprained ankle"
-        ]
-      },
-      "summary": "Tip-off: 2 January, 01:30 CET. Toronto host a 6-27 Clippers side that has lost four straight and arrives on the second night of a road back-to-back. Toronto are also on a back-to-back, but at home, and both teams have key absences.",
-      "evaluation": {
-        "modelScore": 60,
-        "marketImpliedProb": 73,
-        "modelProjectedProb": 77,
-        "valueDelta": "+4%",
-        "stakesTier": "Moderate",
-        "stakesNote": "Eleventh-placed Toronto need wins to stay in the East play-in race, while the 6-27 Clippers are far out of contention.",
-        "conditionNote": "Both teams played on 31 December. The Clippers travelled from Cleveland, Bradley Beal is out, and Darius Garland has an ankle sprain. Toronto are without Scottie Barnes, Kawhi Leonard and Trayce Jackson-Davis, while Immanuel Quickley and Jakob Poeltl are questionable.",
-        "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
-        "riskFlags": [
-          "Quickley and Poeltl are both questionable",
-          "The Clippers lost three close games recently",
-          "Toronto have not won three straight all season"
-        ],
-        "logicVerdict": "The Clippers are in the weaker spot: they travelled overnight after a loss and are playing through ankle and shoulder problems. Toronto's home back-to-back and play-in push tilt the projection further their way than the consensus baseline.",
-        "factors": [
-          {
-            "key": "condition",
-            "label": "Condition & Fatigue",
-            "score": 62,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Both teams are on a back-to-back, but the Clippers travelled and are playing through Garland's ankle sprain and Beal's absence."
-          },
-          {
-            "key": "form_tactics",
-            "label": "Form & Tactics",
-            "score": 60,
-            "weight": 25,
-            "advantage": "green",
-            "detail": "Toronto have won two straight, while the Clippers have lost four in a row and are 6-27."
-          },
-          {
-            "key": "stakes",
-            "label": "Stakes & Motivation",
-            "score": 64,
-            "weight": 20,
-            "advantage": "green",
-            "detail": "Toronto's play-in push carries more weight than the Clippers' lost season."
-          },
-          {
-            "key": "off_field",
-            "label": "Off-Field & Personal",
-            "score": 50,
-            "weight": 15,
-            "advantage": "even",
-            "detail": "No verified off-field or personal disruptions reported for either side."
-          },
-          {
-            "key": "market_edge",
-            "label": "Model vs Consensus",
-            "score": 62,
-            "weight": 15,
-            "advantage": "green",
-            "detail": "Model projects 77% for Toronto Raptors versus a 73% consensus baseline."
+            "detail": "The model gives Denver 66%, close to the 63% consensus baseline, after discounting for Denver's home struggles and injuries."
           }
         ]
       }
     }
   ],
   "history": [
+    {
+      "slateDate": "2027-01-01",
+      "title": "Friday Deep-Edge Slate",
+      "generatedAt": "2027-01-01T07:00:00Z",
+      "matchups": [
+        {
+          "id": "epl-lee-eve-20270101",
+          "sport": "football",
+          "league": "Premier League",
+          "leagueBadge": "EPL",
+          "kickoff": "2027-01-01T20:00:00Z",
+          "venue": "Elland Road, Leeds",
+          "homeTeam": {
+            "name": "Leeds United",
+            "shortName": "LEE",
+            "formIndex": 76
+          },
+          "awayTeam": {
+            "name": "Everton",
+            "shortName": "EVE",
+            "formIndex": 34
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 58,
+          "edgeIndex": 1.83,
+          "greenTeam": {
+            "name": "Leeds United",
+            "strengths": [
+              "Fifth in the Premier League with 30 points and a +13 goal difference",
+              "Won 5-0 at Hull on 29 December and 3-0 at home to Fulham on 19 December",
+              "Near-full squad, with only Brenden Aaronson and Mateo Joseph listed out"
+            ],
+            "weaknesses": [
+              "Lost 2-0 at Aston Villa on Boxing Day",
+              "Quick turnaround means Daniel Farke will make late selection calls",
+              "Everton lead the recent head-to-head series 2-1-2"
+            ]
+          },
+          "redTeam": {
+            "name": "Everton",
+            "strengths": [
+              "Held Manchester City 0-0 on 29 December",
+              "Jack Grealish returns after being ineligible against City",
+              "Christian Nørgaard is the only confirmed absentee"
+            ],
+            "weaknesses": [
+              "No league win in their last four matches",
+              "Scored two goals across their last four league matches",
+              "14th with 19 points and a -7 goal difference"
+            ]
+          },
+          "summary": "Kick-off: 1 January, 21:00 CET. Fifth-placed Leeds host an Everton side without a league win in four matches and with just two goals in that run. Leeds' home form and near-full squad give them a clear structural edge over a visitor that has leaned on defensive resilience.",
+          "evaluation": {
+            "modelScore": 62,
+            "marketImpliedProb": 52,
+            "modelProjectedProb": 58,
+            "valueDelta": "+6%",
+            "stakesTier": "High",
+            "stakesNote": "Leeds are chasing European qualification from fifth place, while 14th-placed Everton are trying to stay clear of the relegation zone.",
+            "conditionNote": "Both sides played on 29 December, so rest is equal. Leeds are without Brenden Aaronson and Mateo Joseph; Everton miss Christian Nørgaard after Achilles surgery, while Harrison Armstrong is fit after cramp.",
+            "offFieldNote": "Everton manager David Moyes has said he hopes to add players in January, and recent reports say club leadership still backs him; no verified personal disruptions reported for either side.",
+            "riskFlags": [
+              "Everton kept a clean sheet against Manchester City in their last match",
+              "Leeds selection calls after a short turnaround",
+              "Grealish's return adds creativity to Everton's attack"
+            ],
+            "logicVerdict": "Leeds combine better form at both ends with a near-complete squad, while Everton's attack has stalled. That gap looks larger than the consensus baseline suggests.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 55,
+                "weight": 25,
+                "advantage": "even",
+                "detail": "Rest is equal after both played on 29 December, and neither side has a major new absence."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 72,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Leeds scored eight goals in their last two wins, while Everton have scored twice in their last four league matches."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 60,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "A European push for Leeds carries more urgency than Everton's mid-table cushion above the drop zone."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 52,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "Everton's January recruitment talk is a minor distraction; there are no verified personal absences."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 70,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 58% for Leeds United versus a 52% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 3,
+          "awayScore": 1,
+          "outcome": "hit"
+        },
+        {
+          "id": "efl-bir-por-20270101",
+          "sport": "football",
+          "league": "EFL Championship",
+          "leagueBadge": "EFL CH",
+          "kickoff": "2027-01-01T15:00:00Z",
+          "venue": "St Andrew's Stadium, Birmingham",
+          "homeTeam": {
+            "name": "Birmingham City",
+            "shortName": "BIR",
+            "formIndex": 58
+          },
+          "awayTeam": {
+            "name": "Portsmouth",
+            "shortName": "POR",
+            "formIndex": 30
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 59,
+          "edgeIndex": 1.77,
+          "greenTeam": {
+            "name": "Birmingham City",
+            "strengths": [
+              "Fifth in the Championship with 39 points and a +12 goal difference",
+              "Scored two or more goals in nine of their last ten home matches",
+              "Won 1-0 at Portsmouth on 12 December"
+            ],
+            "weaknesses": [
+              "Four home matches without a win",
+              "Lost 4-3 at home to Cardiff on 29 December",
+              "Ethan Laird and Marc Leonard remain sidelined"
+            ]
+          },
+          "redTeam": {
+            "name": "Portsmouth",
+            "strengths": [
+              "Led 2-1 at Millwall before conceding late",
+              "Won 1-0 at Preston on 9 December",
+              "Scored six goals across their last two matches"
+            ],
+            "weaknesses": [
+              "Five defeats in their last seven matches",
+              "Long injury list, including Colby Bishop, Marko Milovanovic and Thomas Waddingham",
+              "Conceded late goals in each of their last two matches"
+            ]
+          },
+          "summary": "Kick-off: 1 January, 16:00 CET. Promotion-chasing Birmingham host a Portsmouth side that has lost five of seven and has a long injury list. Birmingham's home scoring record outweighs their recent defensive lapses.",
+          "evaluation": {
+            "modelScore": 61,
+            "marketImpliedProb": 54,
+            "modelProjectedProb": 59,
+            "valueDelta": "+5%",
+            "stakesTier": "High",
+            "stakesNote": "Fifth-placed Birmingham need points to stay in the promotion race, while 17th-placed Portsmouth are trying to stop a slide toward the lower half.",
+            "conditionNote": "Both sides played on 29 December. Portsmouth list around ten absentees, including Bishop, Milovanovic, Waddingham and Ogilvie, and have doubts over Iyad Mohamed and Marlon Pack; Birmingham are without Laird and Leonard.",
+            "offFieldNote": "Local reports describe growing fan pressure on Portsmouth head coach John Mousinho; no verified personal disruptions reported for either side.",
+            "riskFlags": [
+              "Birmingham have gone four home matches without a win",
+              "Birmingham conceded four at home to Cardiff",
+              "Portsmouth have scored six goals in two matches"
+            ],
+            "logicVerdict": "Portsmouth's injury crisis and repeated late collapses leave them poorly equipped for a Birmingham side that usually scores freely at St Andrew's. The depth gap pushes the projection above the consensus baseline.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 68,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Portsmouth have around ten players out, while Birmingham's absences are limited to Laird and Leonard."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 57,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Birmingham's home scoring record offsets their four-match home winless run; Portsmouth have lost five of seven."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 60,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Birmingham are fighting for promotion, while Portsmouth are mid-table with a cushion above the bottom three."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 53,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "Portsmouth face fan criticism of Mousinho; there are no verified personal absences."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 66,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 59% for Birmingham City versus a 54% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 2,
+          "awayScore": 1,
+          "outcome": "hit"
+        },
+        {
+          "id": "efl-brc-whu-20270101",
+          "sport": "football",
+          "league": "EFL Championship",
+          "leagueBadge": "EFL CH",
+          "kickoff": "2027-01-01T15:00:00Z",
+          "venue": "Ashton Gate, Bristol",
+          "homeTeam": {
+            "name": "Bristol City",
+            "shortName": "BRC",
+            "formIndex": 12
+          },
+          "awayTeam": {
+            "name": "West Ham United",
+            "shortName": "WHU",
+            "formIndex": 72
+          },
+          "projectedWinner": "away",
+          "edgeConfidence": 61,
+          "edgeIndex": 1.69,
+          "greenTeam": {
+            "name": "West Ham United",
+            "strengths": [
+              "Four unbeaten, including a 3-0 win at Southampton on 29 December",
+              "Beat Bristol City 2-0 on 12 December",
+              "Best goal difference in the top six, at +19"
+            ],
+            "weaknesses": [
+              "Lost 2-0 at home to Middlesbrough on 8 December",
+              "Drew 1-1 with Norwich on Boxing Day",
+              "Long trip west on a holiday weekend with travel disruption"
+            ]
+          },
+          "redTeam": {
+            "name": "Bristol City",
+            "strengths": [
+              "New head coach Aaron Ramsey takes charge for the first time",
+              "Home crowd ready to back a fresh start",
+              "Drew 1-1 at QPR on Boxing Day"
+            ],
+            "weaknesses": [
+              "Eleven league matches without a win since 31 October",
+              "23rd with 20 points and a -24 goal difference",
+              "Gibson Yah is out, and Cameron Pring, Scott Twine and Lorent Tolaj are also sidelined"
+            ]
+          },
+          "summary": "Kick-off: 1 January, 16:00 CET. West Ham are unbeaten in four and visit a Bristol City side that has gone 11 league matches without a win and sits 23rd. Aaron Ramsey's debut adds uncertainty, but the quality gap between the squads is wide.",
+          "evaluation": {
+            "modelScore": 62,
+            "marketImpliedProb": 57,
+            "modelProjectedProb": 61,
+            "valueDelta": "+4%",
+            "stakesTier": "High",
+            "stakesNote": "Sixth-placed West Ham are pushing for promotion, while 23rd-placed Bristol City are in the relegation zone and starting again under a new head coach.",
+            "conditionNote": "Both sides played on 29 December. Bristol City lose Gibson Yah and remain without Cameron Pring, Scott Twine and Lorent Tolaj; no new West Ham absences have been reported.",
+            "offFieldNote": "Bristol City appointed Aaron Ramsey as head coach on 30 December, three weeks after Michael Skubala was dismissed; no verified personal disruptions reported for either side.",
+            "riskFlags": [
+              "A new head coach can lift Bristol City's performance",
+              "West Ham have drawn with Norwich and lost to Middlesbrough in December",
+              "Holiday travel disruption on the way to Bristol"
+            ],
+            "logicVerdict": "Bristol City have lost four of five, scoring two and conceding 13, and their injury list is growing. One training session under Ramsey is unlikely to close that gap, so the model stays above the consensus baseline.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 62,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Bristol City have lost Yah and three other players, while West Ham travel without new reported absences."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 74,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "West Ham are unbeaten in four with a +19 goal difference; Bristol City have scored two and conceded 13 in five."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 62,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Both sides have a lot to play for, but West Ham's promotion push is set against Bristol's transition under a new coach."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 40,
+                "weight": 15,
+                "advantage": "red",
+                "detail": "Ramsey's appointment brings a fresh dressing-room reset for the hosts, which works slightly against the projection."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 64,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 61% for West Ham United versus a 57% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "away",
+          "homeScore": 1,
+          "awayScore": 2,
+          "outcome": "hit"
+        },
+        {
+          "id": "efl-mid-pne-20270101",
+          "sport": "football",
+          "league": "EFL Championship",
+          "leagueBadge": "EFL CH",
+          "kickoff": "2027-01-01T15:00:00Z",
+          "venue": "Riverside Stadium, Middlesbrough",
+          "homeTeam": {
+            "name": "Middlesbrough",
+            "shortName": "MID",
+            "formIndex": 80
+          },
+          "awayTeam": {
+            "name": "Preston North End",
+            "shortName": "PNE",
+            "formIndex": 28
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 75,
+          "edgeIndex": 1.32,
+          "greenTeam": {
+            "name": "Middlesbrough",
+            "strengths": [
+              "Top of the Championship with 48 points, three clear of second place",
+              "Best home record in the division: nine wins and three draws from 12",
+              "Four wins in their last five, including 3-1 at Preston on 12 December"
+            ],
+            "weaknesses": [
+              "Lost 1-0 at Sheffield United on Boxing Day",
+              "Needed a late surge to beat Bolton 3-2 on 29 December",
+              "Conceded in three of their last five matches"
+            ]
+          },
+          "redTeam": {
+            "name": "Preston North End",
+            "strengths": [
+              "Won 6-0 at West Brom on 29 December",
+              "Ten points from 12 away matches",
+              "Two points behind 21st place"
+            ],
+            "weaknesses": [
+              "Bottom of the Championship with 19 points",
+              "Ended a six-match winless run only in their last game",
+              "Have not won at Middlesbrough since November 2021"
+            ]
+          },
+          "summary": "Kick-off: 1 January, 16:00 CET. Leaders Middlesbrough are unbeaten at home this season and host bottom-placed Preston, who they beat 3-1 three weeks ago. Preston's 6-0 win at West Brom is a warning, but Middlesbrough have the stronger squad and home record.",
+          "evaluation": {
+            "modelScore": 61,
+            "marketImpliedProb": 72,
+            "modelProjectedProb": 75,
+            "valueDelta": "+3%",
+            "stakesTier": "Critical",
+            "stakesNote": "Middlesbrough are defending a three-point lead at the top, while Preston are bottom and fighting to escape the relegation zone.",
+            "conditionNote": "Both sides played on 29 December, so rest is equal. Preston's Harry Clarke remains unavailable; no major new Middlesbrough absences have been reported.",
+            "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+            "riskFlags": [
+              "Preston scored six goals in their last match",
+              "Preston have taken ten points from 12 away matches",
+              "Middlesbrough lost their last away match"
+            ],
+            "logicVerdict": "Middlesbrough's unbeaten home record and their recent win at Preston point to a clear gap in quality. The model rates them slightly above an already high consensus baseline.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 55,
+                "weight": 25,
+                "advantage": "even",
+                "detail": "Rest is equal after both played on 29 December; Preston remain without Harry Clarke."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 74,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Middlesbrough are unbeaten at home and won 3-1 at Preston on 12 December."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 62,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Middlesbrough are protecting a three-point lead at the top; Preston's survival need is also urgent."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 50,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "No verified off-field or personal disruptions reported for either side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 58,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 75% for Middlesbrough versus a 72% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 7,
+          "awayScore": 1,
+          "outcome": "hit"
+        },
+        {
+          "id": "nba-tor-lac-20270101",
+          "sport": "basketball",
+          "league": "NBA",
+          "leagueBadge": "NBA",
+          "kickoff": "2027-01-02T00:30:00Z",
+          "venue": "Scotiabank Arena, Toronto",
+          "homeTeam": {
+            "name": "Toronto Raptors",
+            "shortName": "TOR",
+            "formIndex": 48
+          },
+          "awayTeam": {
+            "name": "LA Clippers",
+            "shortName": "LAC",
+            "formIndex": 14
+          },
+          "projectedWinner": "home",
+          "edgeConfidence": 77,
+          "edgeIndex": 1.31,
+          "greenTeam": {
+            "name": "Toronto Raptors",
+            "strengths": [
+              "Won their last two, including 113-100 over Washington on 31 December",
+              "Stay at home for the second game of their back-to-back",
+              "Won the first meeting with the Clippers this season"
+            ],
+            "weaknesses": [
+              "Scottie Barnes and Kawhi Leonard are out",
+              "Immanuel Quickley and Jakob Poeltl are questionable",
+              "Only 14-19 overall"
+            ]
+          },
+          "redTeam": {
+            "name": "LA Clippers",
+            "strengths": [
+              "Darius Garland scored 23 on his return on 31 December",
+              "Lost by two points to both Philadelphia and Indiana",
+              "Nothing to lose at 6-27"
+            ],
+            "weaknesses": [
+              "Lost four straight",
+              "Played at Cleveland on 31 December and travelled to Toronto for a back-to-back",
+              "Bradley Beal is out, and Garland has a sprained ankle"
+            ]
+          },
+          "summary": "Tip-off: 2 January, 01:30 CET. Toronto host a 6-27 Clippers side that has lost four straight and arrives on the second night of a road back-to-back. Toronto are also on a back-to-back, but at home, and both teams have key absences.",
+          "evaluation": {
+            "modelScore": 60,
+            "marketImpliedProb": 73,
+            "modelProjectedProb": 77,
+            "valueDelta": "+4%",
+            "stakesTier": "Moderate",
+            "stakesNote": "Eleventh-placed Toronto need wins to stay in the East play-in race, while the 6-27 Clippers are far out of contention.",
+            "conditionNote": "Both teams played on 31 December. The Clippers travelled from Cleveland, Bradley Beal is out, and Darius Garland has an ankle sprain. Toronto are without Scottie Barnes, Kawhi Leonard and Trayce Jackson-Davis, while Immanuel Quickley and Jakob Poeltl are questionable.",
+            "offFieldNote": "No verified off-field or personal disruptions reported for either side.",
+            "riskFlags": [
+              "Quickley and Poeltl are both questionable",
+              "The Clippers lost three close games recently",
+              "Toronto have not won three straight all season"
+            ],
+            "logicVerdict": "The Clippers are in the weaker spot: they travelled overnight after a loss and are playing through ankle and shoulder problems. Toronto's home back-to-back and play-in push tilt the projection further their way than the consensus baseline.",
+            "factors": [
+              {
+                "key": "condition",
+                "label": "Condition & Fatigue",
+                "score": 62,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Both teams are on a back-to-back, but the Clippers travelled and are playing through Garland's ankle sprain and Beal's absence."
+              },
+              {
+                "key": "form_tactics",
+                "label": "Form & Tactics",
+                "score": 60,
+                "weight": 25,
+                "advantage": "green",
+                "detail": "Toronto have won two straight, while the Clippers have lost four in a row and are 6-27."
+              },
+              {
+                "key": "stakes",
+                "label": "Stakes & Motivation",
+                "score": 64,
+                "weight": 20,
+                "advantage": "green",
+                "detail": "Toronto's play-in push carries more weight than the Clippers' lost season."
+              },
+              {
+                "key": "off_field",
+                "label": "Off-Field & Personal",
+                "score": 50,
+                "weight": 15,
+                "advantage": "even",
+                "detail": "No verified off-field or personal disruptions reported for either side."
+              },
+              {
+                "key": "market_edge",
+                "label": "Model vs Consensus",
+                "score": 62,
+                "weight": 15,
+                "advantage": "green",
+                "detail": "Model projects 77% for Toronto Raptors versus a 73% consensus baseline."
+              }
+            ]
+          },
+          "actualWinner": "home",
+          "homeScore": 130,
+          "awayScore": 95,
+          "outcome": "hit"
+        }
+      ]
+    },
     {
       "slateDate": "2026-12-31",
       "title": "Thursday Deep-Edge Slate",
